@@ -1,0 +1,16 @@
+{
+  "workspaceRecoveryTitle": "Phục hồi chỉ mục không gian làm việc",
+  "workspaceRecoveryEnable": "Sử dụng chỉ mục không gian làm việc phục hồi",
+  "workspaceRecoveryDisable": "Sử dụng lại chỉ mục gốc",
+  "workspaceRecoveryHint": "Chỉ cục bộ: chuyển sang chỉ mục khôi phục riêng nếu chỉ mục không gian làm việc chính bị hỏng.",
+  "workspaceRecoveryActive": "Sử dụng chỉ mục khôi phục (cả chỉ mục gốc và chỉ mục khôi phục đều được giữ lại).",
+  "workspaceRecoveryWorking": "Đang làm việc…",
+  "workspaceRecoveryEnableBody": "Khởi động lại công cụ cục bộ trên một chỉ mục khôi phục riêng biệt. Chỉ mục, cuộc trò chuyện, plugin và thông tin xác thực ban đầu của bạn vẫn không bị ảnh hưởng.\n\nLần đầu tiên sẽ xây dựng lại danh sách từ các thư mục hiện có: tên cũ, thứ tự và bản lưu trữ không được chuyển sang và các thư mục trống hoặc bị thiếu có thể không xuất hiện. Các nhóm và chân cục bộ được giữ lại.\n\n Lưu ý: cách này khắc phục lỗi mà không sửa chữa chỉ mục gốc.",
+  "workspaceRecoveryDisableBody": "Khởi động lại công cụ cục bộ trên chỉ mục gốc; lỗi trước đó có thể quay trở lại.\n\nChỉ mục khôi phục và các cuộc trò chuyện được tạo trong quá trình khôi phục sẽ được giữ lại nhưng hai chỉ mục này không đồng bộ hóa. Các cuộc trò chuyện mới có thể không xuất hiện trong chỉ mục gốc; bạn có thể chuyển trở lại bất cứ lúc nào.",
+  "workspaceRecoveryEnableStart": "Kích hoạt và khởi động lại",
+  "workspaceRecoveryDisableStart": "Sử dụng bản gốc và khởi động lại",
+  "workspaceRecoveryUnavailable": "Phục hồi chỉ mục không được hỗ trợ trong phiên bản này. Kiểm tra công cụ cục bộ hoặc cập nhật ứng dụng.",
+  "workspaceRecoveryRestartIncomplete": "Đã chuyển chế độ nhưng máy vẫn chưa dừng hẳn. Đợi nó dừng rồi khởi động lại.",
+  "workspaceRecoverySaveFailed": "Không thể lưu chế độ chỉ mục; động cơ chưa được khởi động lại. Kiểm tra trạng thái động cơ và nhật ký.",
+  "workspaceRecoveryFailed": "Hoạt động chưa kết thúc. Kiểm tra trạng thái và nhật ký động cơ; trang này phản ánh chế độ hoạt động."
+}

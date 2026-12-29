@@ -1,0 +1,61 @@
+{
+  "workshopInstalledEmptyTitle": "Chưa có gì từ Workshop",
+  "workshopInstalledEmptyMessage": "Thú cưng và bạn đồng hành bạn có trong Duyệt sẽ hiển thị ở đây.",
+  "workshopInstalledEmptyAction": "Duyệt qua",
+  "workshopInstalledLoadFailedTitle": "Không thể đọc những gì đã được cài đặt",
+  "workshopInstalledLoadStale": "Không thể đọc lại điện thoại này. Hiển thị kết quả cuối cùng.",
+  "workshopInstalledCatalogStale": "Thông tin cập nhật và rút tiền có thể đã lỗi thời.",
+  "workshopInstalledCatalogUnknown": "Thông tin cập nhật và rút tiền hiện không có sẵn.",
+  "workshopInstalledStatusUpdate": "Đã có bản cập nhật",
+  "workshopInstalledStatusWithdrawn": "Phiên bản này đã bị thu hồi",
+  "workshopInstalledStatusOtherOrigin": "Từ một xưởng khác",
+  "workshopInstalledStatusNotListed": "Hiện không có trong Workshop",
+  "workshopInstalledStatusCompanionOff": "Các vật phẩm đi kèm hiện đã bị tắt",
+  "workshopInstalledStatusRewritten": "Khác với phiên bản cùng loại trong Workshop",
+  "workshopInstalledStatusRemoving": "Đang gỡ cài đặt…",
+  "workshopInstalledStatusRemoveFailed": "Không thể gỡ cài đặt",
+  "workshopInstalledStatusRemoved": "Đã gỡ cài đặt",
+  "workshopInstalledIssueBroken": "Gói này bị hỏng",
+  "workshopInstalledIssueUnreadable": "Gói này không thể đọc được",
+  "workshopInstalledIssueRecord": "Bản ghi cài đặt không khớp",
+  "workshopInstalledIssueOther": "Có gì đó không ổn với mục này",
+  "workshopInstalledNoteBroken": "Gói này bị hỏng và có thể không hoạt động.",
+  "workshopInstalledNoteUnreadable": "Không thể đọc tập tin của gói này.",
+  "workshopInstalledNoteRecord": "Bản ghi cài đặt của nó không khớp.",
+  "workshopInstalledNoteOther": "Có gì đó không ổn với mục này và không thể đọc được gì thêm.",
+  "workshopInstalledNoteUntrusted": "Bản ghi cài đặt của nó không thể tin cậy được nên không thể gỡ cài đặt nó từ đây.",
+  "workshopInstalledNoteOtherOrigin": "Cái này đến từ một Workshop khác nên không thể kiểm tra các bản cập nhật của nó ở đây.",
+  "workshopInstalledNoteNotListed": "Workshop hiện không liệt kê nó. Bản sao trên điện thoại này không bị ảnh hưởng.",
+  "workshopInstalledNoteRewritten": "Cùng một phiên bản trong Workshop nhưng có nội dung khác nhau. Bản sao trên điện thoại này không bị thay đổi.",
+  "workshopInstalledNoteMinApp": "Phiên bản hiện có trong Workshop cần có ứng dụng mới hơn.",
+  "workshopInstalledNoteUnavailable": "Hiện tại không thể cài đặt phiên bản hiện có trong Workshop.",
+  "workshopInstalledNoteGone": "Mục này không còn trên điện thoại này.",
+  "workshopInstalledNoteUnread": "Hiện không thể đọc được bản ghi cài đặt trên điện thoại này. Đây là những gì đã có một lúc trước.",
+  "workshopInstalledRemoveFailed": "Không thể gỡ cài đặt. {reason}",
+  "@workshopInstalledRemoveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledFactKind": "loại",
+  "workshopInstalledFactId": "Mã mặt hàng",
+  "workshopInstalledFactOrigin": "Từ",
+  "workshopInstalledFactLocalId": "ID địa phương",
+  "workshopInstalledRemoveTitle": "Gỡ cài đặt \"{title}\"?",
+  "@workshopInstalledRemoveTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledRemoveMessage": "Thao tác này sẽ xóa bản sao trên điện thoại này. Để sử dụng lại, hãy lấy lại từ Workshop.",
+  "workshopInstalledRemoveNoReinstall": "Workshop hiện tại chưa liệt kê nên có thể bạn sẽ không lấy lại được.",
+  "workshopInstalledRemovedRefreshIssue": "Đã gỡ cài đặt nhưng không thể làm mới danh sách. Kéo xuống để làm mới nó.",
+  "workshopInstalledRemovedLocalIssue": "Đã gỡ cài đặt nhưng một số chỗ không bắt kịp. Mở lại ứng dụng để cập nhật chúng.",
+  "workshopInstalledDismissFailure": "Hiểu rồi",
+  "workshopInstalledShareSetup": "Chia sẻ thiết lập của tôi",
+  "workshopInstalledShareSetupHint": "Chia sẻ các mục và plugin Workshop đã cài đặt dưới dạng một mã"
+}

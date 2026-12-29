@@ -1,0 +1,21 @@
+{
+  "agentWelcomeStarting": "Bắt đầu…",
+  "agentIntroClaude": "Một tác nhân mã hóa được cung cấp bởi Claude",
+  "agentIntroCodex": "Tác nhân mã hóa của OpenAI",
+  "agentIntroAgy": "Đại lý mã hóa của Google",
+  "agentIntroPi": "Một tác nhân mã hóa nguồn mở nhẹ",
+  "agentTipDetails": "Nhấn vào tiêu đề ở trên cùng để biết tiến trình, tác nhân phụ và các thay đổi",
+  "agentTipHistory": "Các phiên trước đây nằm trong thanh bên; chạm vào một cái để nhặt nó lên",
+  "agentSuggestExplain": "Giải thích dự án này",
+  "agentSuggestExplainHint": "Cách nó được xây dựng và vận hành",
+  "agentSuggestExplainPrompt": "Đọc dự án trong thư mục này và giải thích nó làm gì, mã được tổ chức như thế nào, nó bắt đầu từ đâu và cách chạy cục bộ.",
+  "agentSuggestFix": "Tìm và sửa lỗi",
+  "agentSuggestFixHint": "Tái tạo, sửa chữa, xác minh",
+  "agentSuggestFixPrompt": "Tìm một lỗi thực sự trong dự án này: chỉ ra cách tái tạo, sửa lỗi, sau đó chạy thử nghiệm hoặc kiểm tra có liên quan để xác nhận rằng lỗi đã được sửa.",
+  "agentSuggestTests": "Thêm bài kiểm tra",
+  "agentSuggestTestsHint": "Họ đang thiếu ở đâu",
+  "agentSuggestTestsPrompt": "Tìm logic quan trọng nhất trong dự án này có ít bài kiểm tra nhất, thêm bài kiểm tra cho nó và làm cho chúng vượt qua.",
+  "agentSuggestChanges": "Xem lại các thay đổi",
+  "agentSuggestChangesHint": "Cam kết và chỉnh sửa cục bộ",
+  "agentSuggestChangesPrompt": "Xem xét các cam kết gần đây và các thay đổi chưa được cam kết của kho lưu trữ này, tổng hợp những gì đang được thực hiện và chỉ ra bất kỳ vấn đề rõ ràng nào."
+}

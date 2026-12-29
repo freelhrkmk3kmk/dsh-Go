@@ -1,0 +1,51 @@
+{
+  "tavernScripts": "Thư viện tập lệnh",
+  "tavernScriptsEmpty": "Chưa có tập lệnh toàn cầu nào",
+  "tavernScriptsEmptyMessage": "Nhập tập lệnh JSON từ Trình trợ giúp Tavern; những cái được bật sẽ chạy trên toàn bộ khung vẽ.",
+  "tavernScriptsImport": "Nhập tập lệnh",
+  "tavernScriptsImported": "{count, plural, =1{Added a script to the library} other{Added {count} scripts to the library}}",
+  "@tavernScriptsImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernScriptsExportAll": "Xuất tất cả",
+  "tavernScriptsOrder": "Sắp xếp lại",
+  "tavernScriptsOrderNote": "Họ chạy từ trên xuống dưới. Kéo tay cầm bên phải để di chuyển một.",
+  "tavernScriptCount": "{count}",
+  "@tavernScriptCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernScriptUnnamed": "Kịch bản không có tiêu đề",
+  "tavernScriptOpenFolder": "Mở thư mục",
+  "tavernScriptExport": "Xuất khẩu",
+  "tavernScriptDelete": "Xóa",
+  "tavernScriptDeleteTitle": "Xóa {name}?",
+  "@tavernScriptDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernScriptDeleteMessage": "Các biến và nút của nó đi cùng với nó. Nó không thể được mang trở lại.",
+  "tavernChatScripts": "Tập lệnh",
+  "tavernChatScriptsNote": "Theo thứ tự họ chạy",
+  "tavernScriptSourceGlobal": "Toàn cầu",
+  "tavernScriptSourcePreset": "cài sẵn",
+  "tavernScriptSourceCard": "Thẻ",
+  "tavernChatScriptsSkipped": "{count, plural, =1{A script didn't run} other{{count} scripts didn't run}}",
+  "@tavernChatScriptsSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

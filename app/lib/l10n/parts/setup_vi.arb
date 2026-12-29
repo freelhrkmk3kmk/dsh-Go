@@ -1,0 +1,13 @@
+{
+  "setupAppearanceTitle": "Chọn một cái nhìn",
+  "setupAppearanceMessage": "Bạn có thể thay đổi điều này bất cứ lúc nào trong Cài đặt",
+  "setupLightMode": "Chế độ nhẹ",
+  "setupCapsulePreparing": "Đang chuẩn bị thời gian chạy",
+  "setupCapsuleProgress": "Thời gian chạy {percent}%",
+  "setupCapsuleProgressSemantics": "Đang chuẩn bị thời gian chạy, {percent}% đã xong",
+  "setupCapsuleReady": "Thời gian chạy đã sẵn sàng",
+  "setupCapsuleFailed": "Cài đặt không thành công",
+  "setupWaitingBody": "Tự tiếp tục khi sẵn sàng",
+  "setupNotifyWhenDone": "Chúng tôi sẽ thông báo cho bạn khi hoàn tất",
+  "setupAwaitSignIn": "Đăng nhập DeepSeek sẽ mở khi sẵn sàng"
+}

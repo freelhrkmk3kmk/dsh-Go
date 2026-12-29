@@ -1,0 +1,27 @@
+{
+  "slimTitle": "Chế độ đơn giản",
+  "slimFooter": "Chỉ những gì trên đó mới hiển thị; mọi thứ bị tắt sẽ rời khỏi ngăn kéo, Cài đặt và mẹo. Dữ liệu của nó vẫn còn và nó sẽ quay trở lại khi bạn bật nó lên. Bỏ phòng đồng hành đi cũng sẽ tắt Ở lại với tôi.",
+  "slimInterfaceValue": "{mode} · Đơn giản",
+  "@slimInterfaceValue": {
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "slimPets": "Thú cưng",
+  "slimWhaleIsland": "Thẻ đảo cá voi",
+  "slimCompanionDetail": "Có người để nói chuyện và nhớ đến bạn",
+  "slimTavernDetail": "Nhập thẻ nhân vật và bắt đầu một câu chuyện",
+  "slimPetsDetail": "Chú thú cưng nhỏ luôn đồng hành cùng bạn trong các cuộc trò chuyện",
+  "slimWhaleIslandDetail": "Hòn đảo 3D độc nhất vô nhị, chỉ của bạn",
+  "slimCommunityDetail": "Diễn đàn và các nhóm",
+  "slimStepTitle": "Giữ nó đơn giản?",
+  "slimStepMessage": "DSH Go làm được rất nhiều việc. Bỏ đi những gì bạn sẽ không sử dụng; thay đổi nó bất cứ lúc nào trong Cài đặt > Giao diện.",
+  "slimStepFull": "Mọi thứ",
+  "slimStepFullDetail": "Mọi tính năng đều ở lại",
+  "slimStepSlimDetail": "Bỏ đi những gì bạn sẽ không sử dụng",
+  "slimPickTitle": "Bạn sẽ không sử dụng cái gì?",
+  "slimPickMessage": "Những cái được đánh dấu sẽ được cất đi cùng với dữ liệu của chúng. Mang chúng trở lại bất kỳ lúc nào trong Cài đặt > Giao diện.",
+  "slimPickConfirm": "Bỏ những thứ này đi"
+}

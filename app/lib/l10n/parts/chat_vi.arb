@@ -1,0 +1,631 @@
+{
+  "chatBackgroundTaskNotice": "Thông báo tác vụ nền",
+  "chatBackgroundTaskMessage": "Thông báo tác vụ nền",
+  "chatHeaderJobs": "{count, plural, =1{1 background job} other{{count} background jobs}}",
+  "chatDeclineQuestion": "Bỏ qua",
+  "chatChats": "Trò chuyện",
+  "chatViewChatDetails": "Xem chi tiết trò chuyện",
+  "chatUnsent": "Chưa gửi",
+  "chatFailedSubmission": "Không thành công · Dữ liệu nhập được giữ nguyên",
+  "chatEditFailedSubmission": "Chỉnh sửa và gửi lại",
+  "chatErrReasoningEffortUnsupported": "Mô hình này không hỗ trợ nỗ lực lập luận đã chọn. Thay đổi nỗ lực hoặc mô hình.",
+  "chatSteerNextStep": "Chỉ đạo · Bước tiếp theo",
+  "chatQueuedAfterTurn": "Đang xếp hàng · Lượt tiếp theo",
+  "chatSteering": "chỉ đạo",
+  "chatQueued": "Đã xếp hàng",
+  "chatStoppingTurn": "Dừng lượt này",
+  "chatSending": "Đang gửi",
+  "chatSendNow": "Gửi ngay bây giờ",
+  "chatSwitchToSteer": "Thay vào đó hãy chỉ đạo",
+  "chatWithdraw": "Hoàn tác",
+  "chatContinuedInNewChat": "Tiếp tục trong một cuộc trò chuyện mới",
+  "chatReadOriginalImageFailed": "Không thể đọc được hình ảnh gốc. Hãy thử lại.",
+  "chatRegenerateFailed": "Không thể tái sinh",
+  "chatRegeneratedInNewChat": "Trả lời tái tạo",
+  "chatRegenerateQueueUnknown": "Không thể kiểm tra cuộc trò chuyện mới để tìm các tin nhắn được xếp hàng đợi được chuyển tiếp, vì vậy lời nhắc của bạn sẽ quay lại hộp để gửi khi sẵn sàng",
+  "chatOpenedInNewChatReattach": "Gửi lưu một phiên bản mới. Thêm tệp đính kèm một lần nữa.",
+  "chatOpenedInNewChat": "Chỉnh sửa. Gửi để lưu phiên bản mới.",
+  "chatForkQueuedLeft": "{left, plural, =1{{message} (1 queued message stayed behind)} other{{message} ({left} queued messages stayed behind)}}",
+  "chatReturnToOriginal": "Quay lại cuộc trò chuyện ban đầu",
+  "chatWaitingCount": "{count, plural, =1{1 item needs approval} other{{count} items need approval}}",
+  "chatWaitingBackToBottom": "{count, plural, =1{1 item needs approval, back to bottom} other{{count} items need approval, back to bottom}}",
+  "chatBackToBottom": "Quay lại phía dưới",
+  "chatCreateFailed": "Không thể tạo cuộc trò chuyện",
+  "chatPresetFallback": "Giá trị đặt trước “{missing}” không được tải nên cuộc trò chuyện này bắt đầu bằng “{used}”",
+  "@chatPresetFallback": {
+    "placeholders": {
+      "missing": {
+        "type": "String"
+      },
+      "used": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPresetFallbackNoDefault": "Không có giá trị đặt trước mặc định nào được đặt nên cuộc trò chuyện này bắt đầu bằng “{used}”",
+  "@chatPresetFallbackNoDefault": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      }
+    }
+  },
+  "chatSendMode": "Chế độ gửi",
+  "chatSteer": "Chỉ đạo",
+  "chatSteerHint": "AI nhìn thấy bước tiếp theo mà không làm gián đoạn",
+  "chatInterruptAndSend": "Ngắt và gửi",
+  "chatInterruptHint": "Dừng tác vụ hiện tại và xử lý việc này trước",
+  "chatQueue": "Hàng đợi",
+  "chatQueueHint": "Gửi sau lượt này",
+  "chatDictateMore": "Tiếp tục nói chuyện",
+  "chatDictateMoreHint": "Lời nói của bạn đi vào bản nháp",
+  "chatKeyContextSemantics": "Bối cảnh {percent} được sử dụng",
+  "@chatKeyContextSemantics": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatWithdrawnEditable": "Hoàn tác. Chỉnh sửa và gửi lại.",
+  "chatWithdrawn": "Hoàn tác",
+  "chatAttachmentLimit": "{count, plural, =1{Up to 1 attachment per message} other{Up to {count} attachments per message}}",
+  "chatAttachmentPermission": "Cần có quyền - kích hoạt nó trong cài đặt hệ thống.",
+  "chatOpenAttachmentFailed": "Không thể mở tệp đính kèm",
+  "chatReadFailed": "Không thể đọc",
+  "chatReadImageFailed": "Không thể đọc hình ảnh",
+  "chatOpenChatFirst": "Trước tiên hãy mở cuộc trò chuyện",
+  "chatTurnCompleted": "Lượt này đã hoàn tất",
+  "chatTurnError": "Đã xảy ra lỗi ở lượt này",
+  "chatAnswerHint": "Nhập câu trả lời của bạn…",
+  "chatAnswerMode": "Gửi văn bản dưới dạng câu trả lời",
+  "chatMessageMode": "Gửi tin nhắn mới",
+  "chatQuestionAnswered": "Đã trả lời",
+  "chatStarting": "Bắt đầu",
+  "chatConnecting": "Đang kết nối",
+  "chatDisconnected": "Đã ngắt kết nối",
+  "chatReconnecting": "Đang kết nối lại",
+  "chatGenerating": "Đang tạo",
+  "chatGoToSettings": "Mở cài đặt",
+  "chatListeningEllipsis": "Đang nghe…",
+  "chatTranscribingEllipsis": "Phiên âm…",
+  "chatConnectToSend": "Kết nối với động cơ để gửi",
+  "chatGeneratingSteerHint": "Đang tạo · Gõ để điều khiển",
+  "chatComposerHint": "Tin nhắn DSH…",
+  "chatStopGenerating": "Dừng tạo",
+  "chatVoiceInput": "Nhập bằng giọng nói",
+  "chatStopVoiceInput": "Dừng nhập bằng giọng nói",
+  "chatGoal": "Mục tiêu",
+  "chatGoalActions": "Hành động mục tiêu",
+  "chatGoalBlocked": "Bị chặn",
+  "chatGoalRoundLimit": "Vòng {rounds} / {max}",
+  "chatGoalRound": "Vòng {rounds}",
+  "chatEditGoal": "Chỉnh sửa mục tiêu",
+  "chatPauseGoal": "Tạm dừng",
+  "chatPauseGoalHint": "Tạm dừng tiến trình tự động",
+  "chatResumeGoal": "Tiếp tục",
+  "chatResumeGoalHint": "Tiếp tục tiến trình tự động",
+  "chatClearGoal": "Mục tiêu rõ ràng",
+  "chatGoalHint": "Bạn muốn hoàn thành việc gì?",
+  "chatClearGoalTitle": "Mục tiêu rõ ràng?",
+  "chatTodoCurrent": "Đang làm việc: {content}",
+  "chatTodoNext": "Tiếp theo: {content}",
+  "chatTodoAllDone": "Tất cả đã xong",
+  "chatTodoSemantics": "Việc cần làm {count}, {label}",
+  "chatCollapseTodos": "Thu gọn danh sách",
+  "chatExpandTodos": "Mở rộng danh sách",
+  "chatDockFolded": "{count, plural, =1{1 status bar stacked} other{{count} status bars stacked}}",
+  "@chatDockFolded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDockSpread": "Mở rộng",
+  "chatDockFold": "Gấp thanh trạng thái",
+  "chatDockNext": "Thẻ tiếp theo",
+  "chatDockPrevious": "Thẻ trước",
+  "chatTodoNotStarted": "Chưa bắt đầu",
+  "chatFile": "tập tin",
+  "chatFolder": "Thư mục",
+  "chatChat": "Trò chuyện",
+  "chatSubagent": "chất phụ",
+  "chatRecent": "Gần đây",
+  "chatMentionSearching": "Đang tìm kiếm…",
+  "chatMentionNoFiles": "Không có tập tin phù hợp",
+  "chatMentionNoMatches": "Không có tệp hoặc cuộc trò chuyện phù hợp",
+  "chatQuote": "Trích dẫn",
+  "chatOpenFolder": "Mở thư mục",
+  "chatJustNow": "Vừa rồi",
+  "chatMentionAgeMinutes": "{count, plural, =1{1 min} other{{count} min}}",
+  "chatMentionAgeHours": "{count, plural, =1{1 h} other{{count} h}}",
+  "chatMentionAgeDays": "{count, plural, =1{1 day} other{{count} days}}",
+  "chatMentionAgeMonths": "{count, plural, =1{1 month} other{{count} months}}",
+  "chatMentionAgeYears": "{count, plural, =1{1 year} other{{count} years}}",
+  "chatMermaidChart": "Biểu đồ nàng tiên cá",
+  "chatPreview": "Xem trước",
+  "chatUnwrapLines": "Bỏ ngắt dòng",
+  "chatWrapLines": "Đường quấn",
+  "chatAlertNote": "Lưu ý",
+  "chatAlertTip": "Mẹo",
+  "chatAlertImportant": "Quan trọng",
+  "chatAlertWarning": "Cảnh báo",
+  "chatAlertCaution": "Thận trọng",
+  "chatImage": "Hình ảnh",
+  "chatImageNotFound": "Không tìm thấy hình ảnh",
+  "chatImageOffline": "Không được kết nối với DSH",
+  "chatImageTooLarge": "Hình ảnh quá lớn",
+  "chatImageReadFailed": "Không thể đọc tập tin",
+  "chatImageDisplayFailed": "Không thể hiển thị",
+  "chatImageTapToView": "Nhấn để xem",
+  "chatImageTapToRetry": "Nhấn để thử lại",
+  "chatImageUnsupportedAddress": "Địa chỉ không được hỗ trợ",
+  "chatMermaidNeedsNetwork": "Cần internet",
+  "chatMermaidSyntaxError": "Cú pháp biểu đồ không hợp lệ",
+  "chatChartPreview": "Xem trước biểu đồ",
+  "chatCopyCode": "Sao chép mã",
+  "chatChartClosed": "Biểu đồ đã đóng",
+  "chatVoiceMicrophoneFailed": "Không thể mở micrô",
+  "chatVoicePermissionOff": "Quyền truy cập micrô bị tắt",
+  "chatVoicePermissionNeeded": "Đầu vào bằng giọng nói cần có quyền truy cập vào micrô",
+  "chatVoiceUnavailable": "Tính năng nhận dạng giọng nói không khả dụng trên điện thoại này",
+  "chatVoiceNotHeard": "Không nắm bắt được điều đó. Hãy thử lại.",
+  "chatVoiceTranscriptionFailed": "Không thể chép lời bản ghi này",
+  "chatVoiceNetworkFailed": "Không thể chép lời. Kiểm tra kết nối của bạn.",
+  "chatVoiceLanguageUnsupported": "Ngôn ngữ này chưa được hỗ trợ",
+  "chatVoiceMicrophoneBusy": "Micrô đang được sử dụng",
+  "chatVoiceBusy": "Nhận dạng giọng nói đang bận. Hãy thử lại sau.",
+  "chatVoiceRecognitionFailed": "Nhận dạng giọng nói không thành công",
+  "chatListening": "Nghe",
+  "chatTranscribing": "Phiên âm",
+  "chatCancelVoiceInput": "Hủy nhập bằng giọng nói",
+  "chatViewTurnTrace": "Xem quỹ đạo rẽ",
+  "chatTokensPerSecond": "{count, plural, =1{About 1 token/s} other{About {count} tokens/s}}",
+  "chatNoTokensStreaming": "No text streaming",
+  "chatCurrentStep": "Bước này {step}",
+  "chatTodoProgress": "Tiến độ việc cần làm {done}/{total}",
+  "chatProgress": "Tiến độ {done}/{total}",
+  "chatApproveCommand": "Cho phép lệnh này?",
+  "chatApproveWrite": "Cho phép ghi tập tin này?",
+  "chatApproveEdit": "Cho phép chỉnh sửa tập tin này?",
+  "chatApproveWebpage": "Cho phép mở trang này?",
+  "chatApproveSearch": "Cho phép tìm kiếm trên web?",
+  "chatApproveTool": "Cho phép “{name}”?",
+  "chatDecline": "Từ chối",
+  "chatAllowOnce": "Cho phép một lần",
+  "chatAllowSimilar": "Cho phép tương tự",
+  "chatAllowSimilarRule": "Cho phép tương tự · {rule}",
+  "chatAllowSessionBypass": "Cho phép tất cả trong cuộc trò chuyện này",
+  "chatAllowForChat": "Cho phép trò chuyện",
+  "chatSaveToDownloads": "Lưu vào phần tải xuống",
+  "chatCopyPath": "Sao chép đường dẫn",
+  "chatOpenInDefaultApp": "Open in default app",
+  "chatDownloadsFolderHint": "Thư mục Tải xuống/DSH-Go",
+  "chatSavedToDownloadsPath": "Đã lưu vào Tải xuống/{path}",
+  "chatSavedToPath": "Đã lưu vào {path}",
+  "chatDeliveredFiles": "{count, plural, =1{Delivered 1 file} other{Delivered {count} files}}",
+  "chatGeneratedFiles": "{count, plural, =1{Generated 1 file} other{Generated {count} files}}",
+  "chatAllFiles": "{count, plural, =1{1 file in total} other{All {count} files}}",
+  "chatCollapseFileList": "Thu gọn danh sách tập tin",
+  "chatExpandAllFiles": "{count, plural, =1{Expand 1 file} other{Expand all {count} files}}",
+  "chatDownloading": "Đang tải xuống…",
+  "chatDownloadingPercent": "Đang tải xuống… {percent}%",
+  "chatOpening": "Khai mạc…",
+  "chatSavingToDownloads": "Đang lưu vào mục Tải xuống…",
+  "chatOpenInPhoneApp": "Mở trong ứng dụng trên điện thoại này",
+  "chatMoreActions": "Thêm hành động",
+  "chatAlreadyInDownloads": "Đã có trong mục Tải xuống trên điện thoại này",
+  "chatArtifactCopyPathOnly": "Kết nối này không thể đọc tập tin. Bạn có thể sao chép đường dẫn.",
+  "chatReplying": "Đang trả lời",
+  "chatInterrupted": "Bị gián đoạn",
+  "chatGallery": "Ảnh",
+  "chatTakePhoto": "Chụp ảnh",
+  "chatAddAttachment": "Thêm hình ảnh hoặc tập tin",
+  "chatRemoveAttachment": "Xóa “{name}”",
+  "chatAutoApproveCommands": "Cho phép lệnh tự động",
+  "chatAutoApproving": "Tự động phê duyệt",
+  "chatViewMoreChanges": "{count, plural, =1{View changes, 1 more file} other{View changes, {count} more files}}",
+  "chatViewChanges": "Xem các thay đổi",
+  "chatChangedFiles": "{count, plural, =1{Changed 1 file} other{Changed {count} files}}",
+  "chatMoreFiles": "{count, plural, =1{1 more file} other{{count} more files}}",
+  "chatFileChangeSemantics": "{path}, {added, plural, =1{1 line added} other{{added} lines added}}, {removed, plural, =1{1 line deleted} other{{removed} lines deleted}}",
+  "chatNewFileSuffix": "Mới",
+  "chatPathCopied": "Đã sao chép đường dẫn",
+  "chatCommandCompacted": "{count, plural, =1{Compacted 1 history item (~{tokens} tokens)} other{Compacted {count} history items (~{tokens} tokens)}}",
+  "chatCommandPermissionChanged": "Đã chuyển sang {name}",
+  "chatCommandCurrentPermission": "Quyền hiện tại: {name}",
+  "chatCommandUnknownPermission": "Không có quyền đặt trước như vậy",
+  "chatCommandFeedbackRequired": "Thêm phản hồi trước khi gửi",
+  "chatCommandFeedbackSubmitted": "Đã gửi phản hồi",
+  "chatCommandNothingToCompact": "Chưa có gì để thu gọn",
+  "chatCommandCompactionCancelled": "Đã hủy nén",
+  "chatCommandCompactionRunning": "Đang nén bối cảnh…",
+  "chatCommandCompactionCancelling": "Hủy bỏ quá trình nén. Đang chờ chủ nhà…",
+  "chatCommandCompactionUnconfirmed": "Không thể xác nhận trạng thái nén ngay bây giờ.",
+  "chatCommandCompactionPrevious": "Kết quả cuối cùng chưa được xác nhận. Hãy kiểm tra cuộc trò chuyện trước.",
+  "chatCommandCompactionCheck": "Kiểm tra trạng thái",
+  "chatCommandCompactionResume": "Tiếp tục",
+  "chatCommandCompactionStorage": "Không thể lưu yêu cầu nén. Không có gì được gửi.",
+  "chatCommandCompactionBusy": "Bận. Hãy thử nén sau.",
+  "chatCommandCompactedSaveFailed": "Đã nén lại nhưng không lưu được",
+  "chatCommandCompactUsage": "/compact không có đối số",
+  "chatCommandHistoryChanged": "Cuộc trò chuyện đã thay đổi. Hãy thử lại.",
+  "chatCommandCompactionFailed": "Không thể thu gọn. Hãy thử lại.",
+  "chatCommandCompactionIncomplete": "Việc nén không đầy đủ. Kiểm tra cuộc trò chuyện.",
+  "chatCommandPlanEnabled": "Đang bật chế độ kế hoạch",
+  "chatCommandPlanEnabling": "Chế độ kế hoạch bắt đầu bước tiếp theo",
+  "chatCommandPlanDisabled": "Tắt chế độ kế hoạch",
+  "chatCommandPlanDisabling": "Chế độ kế hoạch kết thúc bước tiếp theo",
+  "chatCommandPlanCancelled": "Mục nhập chế độ kế hoạch đã bị hủy",
+  "chatCommandPlanInactive": "Chế độ kế hoạch đang tắt",
+  "chatCommandPlanNoAttachments": "Không thể đính kèm tệp khi rời khỏi chế độ gói",
+  "chatCommandNoGoal": "Chưa có bàn thắng",
+  "chatCommandGoalRequired": "Thêm mục tiêu mới trước khi gửi",
+  "chatCommandGoalAttachments": "Gửi tệp đính kèm có mục tiêu",
+  "chatCommandGoalCleared": "Đã xóa mục tiêu",
+  "chatCommandGoalInvalid": "Không thể làm điều đó bây giờ. Kiểm tra mục tiêu.",
+  "chatCommandGoalExists": "Một mục tiêu tồn tại. Chỉnh sửa hoặc xóa nó trước.",
+  "chatCommandGoalCreated": "Đặt mục tiêu",
+  "chatCommandGoalUpdated": "Đã cập nhật mục tiêu",
+  "chatCommandGoalPaused": "Mục tiêu bị tạm dừng",
+  "chatCommandGoalResumed": "Đã tiếp tục mục tiêu",
+  "chatCommandCurrentGoal": "Mục tiêu hiện tại",
+  "chatCommandGoalBlocked": "Cần chú ý",
+  "chatCommandGoalSummary": "{title}<<NL99>>>>{objective}\n>{status} · Vòng {rounds}/{max}",
+  "chatCommandFailed": "Lệnh không thành công",
+  "chatImageStorageDenied": "Không thể lưu. Quyền truy cập bộ nhớ bị tắt.",
+  "chatImageCannotSave": "Không thể lưu hình ảnh này",
+  "chatImageDownloadFailed": "Không thể tải hình ảnh xuống. Hãy thử lại.",
+  "chatImageSaveFailed": "Không thể lưu. Hãy thử lại.",
+  "chatImageSavedToPhotos": "Đã lưu vào Ảnh",
+  "chatShareFailed": "Không thể mở chia sẻ",
+  "chatSubmit": "Gửi",
+  "chatSelectText": "Chọn văn bản",
+  "chatRegenerate": "tái sinh",
+  "chatPreviousReplyVersion": "Phiên bản trả lời trước",
+  "chatNextReplyVersion": "Phiên bản trả lời tiếp theo",
+  "chatBranchFromHere": "Chi nhánh ở đây",
+  "chatEditAndResend": "Chỉnh sửa và gửi lại",
+  "chatRegenerateHint": "Giữ lại câu trả lời gốc và chuyển đổi phiên bản trong cuộc trò chuyện này.",
+  "chatBranchHint": "Tiếp tục trong một cuộc trò chuyện mới. Bản gốc vẫn giữ nguyên.",
+  "chatEditResendHint": "Chỉnh sửa trong trình soạn thảo, sau đó gửi để thêm phiên bản. Thêm tệp đính kèm một lần nữa.",
+  "chatSaveToPhotos": "Lưu vào Ảnh",
+  "chatCopyAll": "Sao chép tất cả",
+  "chatRequestRetrying": "Yêu cầu không thành công, đang thử lại",
+  "chatRequestRetryAttempt": "{count, plural, =1{Request failed, retrying (attempt 1)} other{Request failed, retrying (attempt {count})}}",
+  "chatRequestRetryLimit": "Yêu cầu không thành công, đang thử lại ({count}/{max})",
+  "chatSubscriptionExpired": "{name} đăng nhập đã hết hạn",
+  "chatProviderKeyMissing": "Không có khóa API nào được đặt cho nhà cung cấp này",
+  "chatDeepSeekKeyMissing": "Chưa có khóa API DeepSeek",
+  "chatStillOnApiKeyChannel": "Cuộc trò chuyện này vẫn chạy trên kênh khóa API",
+  "chatUseDeepSeekAccount": "Sử dụng tài khoản DeepSeek",
+  "chatMovedToDeepSeekAccount": "Không có khóa API; đã chuyển sang tài khoản DeepSeek của bạn",
+  "chatOutputLimitReached": "Output limit reached",
+  "chatTurnBlocked": "Lối rẽ này đã bị chặn",
+  "chatTurnEngineRestarted": "Lượt này bị gián đoạn hoặc vẫn đang chạy trong quá trình động cơ khác",
+  "chatSignInAgain": "Đăng nhập lại",
+  "chatQuestionsTitle": "{count, plural, =1{1 question for you} other{{count} questions for you}}",
+  "chatOneQuestion": "Một câu hỏi dành cho bạn",
+  "chatMultipleChoices": "Chọn bất kỳ",
+  "chatCustomAnswer": "Câu trả lời khác",
+  "chatCustomAnswerHint": "Nhập câu trả lời của bạn",
+  "chatQuoteSemantics": "Trích dẫn: {text}",
+  "chatRemoveQuote": "Xóa trích dẫn",
+  "chatReadOnlySubagent": "Đại lý phụ một lần · Chỉ xem",
+  "chatThinkingActive": "suy nghĩ",
+  "chatThinking": "suy nghĩ",
+  "chatTranslate": "Dịch",
+  "chatTranslationUnavailable": "Bản dịch không có sẵn",
+  "chatViewOriginal": "Xem bản gốc",
+  "chatViewTranslation": "Xem bản dịch",
+  "chatTranslating": "Dịch thuật",
+  "chatToolFailures": "{count, plural, =1{{label}, 1 failed} other{{label}, {count} failed}}",
+  "chatToolNeedsApproval": "Cần có sự phê duyệt để chạy",
+  "chatCommand": "Lệnh",
+  "chatToolLineRange": "· Dòng {first}⁠–⁠{last}",
+  "chatParameters": "Thông số",
+  "chatOutput": "đầu ra",
+  "chatResult": "kết quả",
+  "chatError": "Lỗi",
+  "chatChanges": "Thay đổi",
+  "chatContent": "Nội dung",
+  "chatNoOutput": "Không có đầu ra",
+  "chatSearchIncomplete": "Không thể đọc được một số thư mục nên kết quả có thể không đầy đủ",
+  "chatToolDeclined": "Cuộc gọi công cụ này đã bị từ chối",
+  "chatToolRunning": "Đang chạy…",
+  "chatNoDetails": "Chưa có thông tin chi tiết",
+  "chatOutputHiddenLines": "{count, plural, =1{1 line hidden} other{{shown} lines hidden}}",
+  "chatOutputHiddenChars": "{count} ký tự bị ẩn",
+  "chatOutputSummary": "{count, plural, =1{1 line} other{{lines} lines}} · {chars} characters",
+  "chatOutputViewAll": "Xem tất cả",
+  "chatOutputCopyAll": "Sao chép tất cả",
+  "chatOutputCopied": "Sao chép toàn văn",
+  "chatOutputToEnd": "Chuyển đến cuối",
+  "chatOutputToStart": "Quay lại đầu trang",
+  "chatErrApiKey": "Khóa API không hợp lệ hoặc đã hết hạn",
+  "chatErrForbidden": "Thông tin xác thực không có sẵn hoặc quyền bị từ chối",
+  "chatErrBalance": "Số dư không đủ",
+  "chatErrAccountQuota": "Hạn ngạch tài khoản đã sử dụng hết",
+  "chatErrRateLimit": "Quá nhiều yêu cầu. Hãy thử lại sau.",
+  "chatErrContextLength": "Trò chuyện quá lâu. Nếu /compact không thành công, hãy thử một cuộc trò chuyện hoặc mô hình mới.",
+  "chatErrModelUnavailable": "Dịch vụ mẫu tạm thời không khả dụng",
+  "chatErrModelTimeout": "Đã hết thời gian phản hồi của mô hình",
+  "chatErrModelConnection": "Không thể kết nối với dịch vụ mẫu",
+  "chatErrModelEmpty": "Mô hình không trả về nội dung",
+  "chatErrEngineOutdated": "Mô hình này cần một động cơ mới hơn",
+  "chatErrModelUnsupported": "Mẫu này không có sẵn",
+  "chatSwitchModel": "Chuyển đổi mô hình",
+  "chatErrTurn": "Đã xảy ra lỗi ở lượt này",
+  "chatTurnSteps": "{count, plural, =1{1 step} other{{count} steps}}",
+  "chatTurnFootnoteSemantics": "Lần rẽ này: {summary}, xem quỹ đạo rẽ",
+  "chatTurnToolCalls": "{count, plural, =1{1 tool call} other{{count} tool calls}}",
+  "chatTurnMessages": "{count, plural, =1{1 message} other{{count} messages}}",
+  "chatTurnThoughts": "{count, plural, =1{1 thinking block} other{{count} thinking blocks}}",
+  "chatMe": "tôi",
+  "chatGoalSemantics": "Mục tiêu, {objective}",
+  "chatGoalStateSemantics": "Mục tiêu, {objective}, {state}",
+  "chatTodoItemSemantics": "{content}, {state}",
+  "chatMentionSemantics": "{kind}: {label}",
+  "chatArtifactSemantics": "{name}, {description}",
+  "chatTimeline": "Dòng thời gian",
+  "chatTimelineSemantics": "Dòng thời gian: {title}, {percent} xong",
+  "@chatTimelineSemantics": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineTasks": "Nhiệm vụ",
+  "chatTimelineReports": "Báo cáo",
+  "chatTimelineEmpty": "No task tree yet",
+  "chatTimelineBlockedBy": "Bị chặn: {reason}",
+  "@chatTimelineBlockedBy": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineUncertain": "Vẫn chưa chắc chắn",
+  "chatTimelineForYou": "Để bạn làm",
+  "chatTimelineDone": "Xong",
+  "chatTimelineActive": "Đang tiến hành",
+  "chatTimelinePending": "Chưa bắt đầu",
+  "chatTimelineBlocked": "Bị chặn",
+  "chatTimelineReportMinutes": "{minutes} phút",
+  "@chatTimelineReportMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineReportHours": "{hours, plural, =1{1 hour} other{{hours} hours}}",
+  "@chatTimelineReportHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineNow": "bây giờ",
+  "chatTimelineUpdated": "đã cập nhật {when}",
+  "@chatTimelineUpdated": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineShare": "{percent} của nhóm nó",
+  "@chatTimelineShare": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineTaskCount": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "@chatTimelineTaskCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineAsk": "Dành cho bạn",
+  "chatTimelinePaused": "Đã tạm dừng",
+  "chatTimelinePause": "Tạm dừng",
+  "chatTimelineResume": "Tiếp tục",
+  "chatTimelinePausePlan": "Tạm dừng toàn bộ kế hoạch",
+  "chatTimelineResumePlan": "Tiếp tục toàn bộ kế hoạch",
+  "chatTimelinePauseHint": "DSH dừng ở điểm an toàn và giữ nguyên tiến độ đã đạt được",
+  "chatTimelineResumeHint": "DSH tiếp tục ở nơi nó dừng lại",
+  "chatTimelineDiscuss": "Lưu ý",
+  "chatTimelineDiscussHint": "Đã lưu trên dòng thời gian; DSH đọc và trả lời tại điểm an toàn",
+  "chatTimelinePriority": "Ưu tiên",
+  "chatTimelinePriorityNone": "không có",
+  "chatTimelineActions": "Thêm hành động",
+  "chatTimelineAbout": "Giới thiệu về “{title}”",
+  "chatTimelineNoteHint": "DSH nên biết những gì…",
+  "chatTimelineNoteSend": "Gửi",
+  "chatTimelineYou": "bạn",
+  "chatTimelineAsked": "DSH sẽ hành động ở điểm an toàn",
+  "chatTimelineNoted": "Ghi chú được gửi tới DSH",
+  "chatTimelineSavedOnly": "Đã lưu trên dòng thời gian, nhưng DSH không được thông báo. Bạn có thể kể lại sau",
+  "chatTimelineUnavailable": "Người chủ trì này không thể thay đổi dòng thời gian từ điện thoại",
+  "chatTimelineEditFailed": "Điều đó đã không thành công. Thử lại",
+  "chatTimelineReceiptWaiting": "Đang chờ DSH",
+  "chatTimelineReceiptSending": "Đang gửi",
+  "chatTimelineReceiptUnknown": "Có thể chưa đến",
+  "chatTimelineOutcomeApplied": "Xong",
+  "chatTimelineOutcomeCompleted": "Đã hoàn thành",
+  "chatTimelineOutcomeAnswered": "Đã trả lời",
+  "chatTimelineOutcomeUnavailable": "Không thể thực hiện được",
+  "chatTimelineOutcomeSuperseded": "Được thay thế bằng một yêu cầu mới hơn",
+  "chatTimelineMsgControls": "Kiểm soát công việc",
+  "chatTimelineMsgNotes": "Thảo luận",
+  "chatTimelineMsgTask": "Nhiệm vụ",
+  "chatTimelineMsgPlan": "kế hoạch",
+  "chatTimelineMsgLatest": "Cập nhật mới nhất",
+  "chatTimelineMsgDetails": "Chi tiết",
+  "chatTimelineMsgReference": "Trả lời tài liệu tham khảo",
+  "chatTimelineMsgPause": "Tại điểm kiểm tra an toàn, hãy tạm dừng các nhiệm vụ đang hoạt động và đang chờ xử lý trong phạm vi này và ghi lại lý do. Giữ tiến trình đã lưu và các trình chặn hiện có. Tiếp tục công việc được yêu cầu khác nếu có hoặc kết thúc lượt chơi.",
+  "chatTimelineMsgResume": "Tiếp tục công việc đã chọn, duy trì tiến độ. Kiểm tra các phần phụ thuộc bị chặn và kích hoạt một lá đủ điều kiện trước khi làm việc.",
+  "chatTimelineMsgControlReply": "Ghi lại bất kỳ thay đổi trạng thái nhiệm vụ. Sử dụng tham chiếu trả lời với dòng thời gian_reply để báo cáo kết quả hoặc trình chặn.",
+  "chatTimelineMsgNoteRequest": "Tại điểm kiểm tra an toàn, hãy giải quyết tin nhắn của người dùng. Lưu kết quả với dòng thời gian_reply bằng cách sử dụng tham chiếu trả lời, sau đó tiếp tục công việc đang diễn ra.",
+  "chatTimelineMsgUserNote": "Tin nhắn người dùng",
+  "chatTimelineChronicle": "Biên niên sử",
+  "chatTimelineChronicleAll": "Tất cả",
+  "chatTimelineChronicleReports": "Báo cáo",
+  "chatTimelineChronicleMilestones": "Cập nhật nhiệm vụ",
+  "chatTimelineChronicleDiscussions": "Thảo luận",
+  "chatTimelineChronicleEmpty": "Chưa có gì ở đây",
+  "chatTimelineCalls": "{count, plural, =1{1 call} other{{count} calls}}",
+  "@chatTimelineCalls": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineMoved": "{count, plural, =1{1 task moved} other{{count} tasks moved}}",
+  "@chatTimelineMoved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineHiatus": "Nhàn rỗi {span}",
+  "@chatTimelineHiatus": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineShowMore": "{count} thêm",
+  "@chatTimelineShowMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineShowLess": "Hiển thị ít hơn",
+  "chatTimelineReadMore": "Đọc tất cả",
+  "chatTimelineChildReports": "Báo cáo trẻ em",
+  "chatTimelineInspectRollup": "Báo cáo trẻ em ({levels})",
+  "@chatTimelineInspectRollup": {
+    "placeholders": {
+      "levels": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineAwaitingReply": "Đang chờ DSH",
+  "chatTimelineOpenDetails": "Chi tiết",
+  "chatTimelineHistory": "Lịch sử",
+  "chatTimelineRelatedReports": "Báo cáo liên quan",
+  "chatTimelineSubtasks": "Nhiệm vụ phụ",
+  "chatTimelineDescription": "Mô tả",
+  "chatTimelineDetailsText": "Chi tiết",
+  "chatTimelineLatestNote": "Ghi chú mới nhất",
+  "chatTimelineUnits": "Xong",
+  "chatTimelineWeight": "cân nặng",
+  "chatTimelineMode": "Đặt hàng",
+  "chatTimelineSerial": "Từng cái một",
+  "chatTimelineParallel": "Song song",
+  "chatTimelineCreated": "Đã tạo",
+  "chatTimelineLastUpdate": "Đã cập nhật",
+  "chatTimelineActiveWindow": "Đang hoạt động",
+  "chatTimelineCoverage": "bìa",
+  "chatTimelineWorked": "Đã làm việc",
+  "chatTimelineWorkedFor": "đã hoạt động {span}",
+  "@chatTimelineWorkedFor": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineToolCalls": "Cuộc gọi công cụ",
+  "chatTimelineCadence": "nhịp",
+  "chatTimelineProgressLines": "Tiến độ",
+  "chatTimelineWindowTasks": "Nhiệm vụ đã chuyển trong giai đoạn này",
+  "chatTimelineAllNotes": "Tất cả {count} thảo luận",
+  "@chatTimelineAllNotes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineReportError": "Báo cáo mới nhất thất bại: {error}",
+  "@chatTimelineReportError": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineGone": "Điều này không còn trong Dòng thời gian",
+  "chatTimelineRenamed": "Sau đó gọi là “{title}”",
+  "@chatTimelineRenamed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatTimelineMsgReport": "Báo cáo",
+  "chatTimelineMsgProgress": "Tiến độ",
+  "chatTimelineMsgUncertain": "Câu hỏi mở",
+  "chatTimelineMsgUserActions": "Những điều bạn có thể làm",
+  "chatTimelineSpanDays": "{days}d {hours}h",
+  "@chatTimelineSpanDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTimelineSpanDaysOnly": "{days, plural, =1{1 day} other{{days} days}}",
+  "@chatTimelineSpanDaysOnly": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatTimelineAbout": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "chatRetrying": "Đang thử lại…",
+  "chatContinuing": "Tiếp tục…",
+  "chatHtmlPage": "trang web",
+  "chatHtmlFixMessage": "Trang “{title}” gặp lỗi:\n{errors}\n Vui lòng sửa chúng và cung cấp lại HTML hoàn chỉnh.",
+  "@chatHtmlFixMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "errors": {
+        "type": "String"
+      }
+    }
+  }
+}

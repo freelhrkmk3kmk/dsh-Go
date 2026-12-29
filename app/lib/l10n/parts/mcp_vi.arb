@@ -1,0 +1,218 @@
+{
+  "mcpAddTitle": "Thêm máy chủ MCP",
+  "mcpImport": "Nhập từ Codex/Mã Claude",
+  "mcpOff": "Tắt",
+  "mcpUnrecognized": "Mục nhập không được công nhận; chỉnh sửa nó trên máy chủ",
+  "mcpNotEditable": "Một trình kết nối cung cấp máy chủ này nên không thể chỉnh sửa nó ở đây",
+  "mcpEnableFailed": "Không thể bật plugin Trình kết nối",
+  "mcpUnsupported": "DSH của máy chủ này không thể quản lý máy chủ MCP tại đây",
+  "mcpChangedElsewhere": "Máy chủ này vừa được thay đổi ở nơi khác. Đóng nó lại và mở lại",
+  "mcpConflict": "Danh sách máy chủ vừa thay đổi. Thử lại",
+  "mcpSignIn": "Đăng nhập",
+  "mcpNameHint": "Chữ cái, chữ số, - hoặc _, tối đa 32 ký tự",
+  "mcpNameFixed": "Tên không thể thay đổi sau khi lưu",
+  "mcpNameRequired": "Nhập tên",
+  "mcpTransport": "Kết nối",
+  "mcpTransportHttp": "URL từ xa",
+  "mcpTransportStdio": "Lệnh cục bộ",
+  "mcpCommandHelp": "Lệnh chạy trên máy chủ với sự cho phép của bạn, bên ngoài hộp cát",
+  "mcpUrl": "URL",
+  "mcpUrlRequired": "Nhập URL máy chủ",
+  "mcpHeaders": "Tiêu đề",
+  "mcpHeaderAdd": "Thêm tiêu đề",
+  "mcpCommand": "Lệnh",
+  "mcpCommandRequired": "Nhập lệnh",
+  "mcpArg": "Luận cứ {index}",
+  "@mcpArg": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpArgAdd": "Thêm đối số",
+  "mcpEnv": "Biến môi trường",
+  "mcpEnvAdd": "Thêm biến",
+  "mcpCwd": "Thư mục làm việc",
+  "mcpCwdHint": "Trống: mặc định của máy chủ",
+  "mcpRowValue": "Giá trị",
+  "mcpRowSecret": "bí mật",
+  "mcpRowSecretHelp": "Các giá trị được đánh dấu bí mật sẽ được chuyển tới thông tin xác thực của máy chủ; cấu hình chỉ giữ một tài liệu tham khảo",
+  "mcpSecretKept": "Đã lưu. Để trống để giữ nó",
+  "mcpAuth": "Xác thực",
+  "mcpAuthNone": "không có",
+  "mcpAuthToken": "Mã thông báo",
+  "mcpToken": "Mã thông báo mang",
+  "mcpTokenRequired": "Nhập mã thông báo",
+  "mcpClientId": "ID khách hàng (tùy chọn)",
+  "mcpScope": "Phạm vi (tùy chọn)",
+  "mcpOAuthHelp": "Sau khi được lưu và bật, hãy đăng nhập ngay trên trang này",
+  "mcpInheritedNote": "Một plugin bổ sung thêm máy chủ này: nó có thể được chỉnh sửa hoặc tắt, không thể xóa",
+  "mcpDelete": "Xóa máy chủ",
+  "mcpDeleteTitle": "Xóa “{name}”?",
+  "@mcpDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpDeleteBody": "Các bí mật được lưu trữ và cấp OAuth đi kèm với nó",
+  "mcpProblemNameInvalid": "Chỉ sử dụng chữ cái, chữ số, - và _, tối đa 32 ký tự",
+  "mcpProblemNameTaken": "Máy chủ có tên này đã tồn tại (trường hợp - và _ không được tính)",
+  "mcpProblemUrlInvalid": "URL phải bắt đầu bằng http:// hoặc https://",
+  "mcpProblemRowKeyMissing": "Mỗi hàng cần một tên",
+  "mcpProblemRowKeyReserved": "Một hàng không thể được đặt tên __jsExpr",
+  "mcpProblemRowKeyDuplicate": "Hai hàng có chung một tên (viết hoa, - và _ không tính)",
+  "mcpProblemRowSecretMissing": "Một hàng được đánh dấu bí mật cần một giá trị",
+  "mcpProblemAuthorizationHeader": "Với mã thông báo hoặc OAuth, hãy bỏ tiêu đề Ủy quyền",
+  "mcpProblemNameOAuth": "Với OAuth, tên sử dụng chữ cái viết thường, chữ số và - và bắt đầu bằng một chữ cái",
+  "mcpImportTitle": "Nhập máy chủ MCP",
+  "mcpImportNote": "Chỉ có tên và URL hoặc lệnh đi kèm; sau đó đặt tiêu đề, mã thông báo, OAuth và biến môi trường trên máy chủ",
+  "mcpImportMissing": "Không có tập tin nào tại {path}",
+  "@mcpImportMissing": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportUnreadable": "Không thể đọc được {path}",
+  "@mcpImportUnreadable": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportEmpty": "Nó không chứa máy chủ MCP",
+  "mcpImportAction": "{count, plural, =0{Import} =1{Import 1} other{Import {count}}}",
+  "@mcpImportAction": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpImportDone": "{count, plural, =1{Imported 1 server} other{Imported {count} servers}}",
+  "@mcpImportDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mcpImportDisabled": "Tắt nguồn của nó",
+  "mcpImportProject": "Chỉ dự án {project}",
+  "@mcpImportProject": {
+    "placeholders": {
+      "project": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpImportImported": "Đã nhập",
+  "mcpImportSkipped": "Không được nhập: nó đã thay đổi sau khi được đọc",
+  "mcpImportFailedItem": "Chưa xong: {message}",
+  "@mcpImportFailedItem": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedAppEntry": "Ứng dụng Codex cung cấp nó và nó chỉ chạy trong Codex",
+  "mcpBlockedTemplate": "Nó chứa biểu thức ${…} mà DSH không thể giữ được",
+  "mcpBlockedDirectory": "Thư mục dự án của nó không còn tồn tại",
+  "mcpBlockedTransport": "Loại kết nối {detail} không được hỗ trợ",
+  "@mcpBlockedTransport": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedEnvironment": "Nó chạy trong môi trường Codex {detail}, không phải trên máy chủ này",
+  "@mcpBlockedEnvironment": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedEntry": "Cài đặt {detail} bị thiếu hoặc không sử dụng được",
+  "@mcpBlockedEntry": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedNameTaken": "Tên của nó xung đột với máy chủ “{detail}”",
+  "@mcpBlockedNameTaken": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpBlockedDraft": "DSH không chấp nhận cấu hình này:",
+  "connectorsOfficial": "Kết nối chính thức",
+  "connectorFeishu": "Feishu",
+  "connectorWecom": "WeCom",
+  "connectorDingtalk": "DingTalk",
+  "connectorTencentMeeting": "Cuộc họp của Tencent",
+  "connectorTencentDocs": "Tài liệu của Tencent",
+  "connectorFeishuHint": "Sử dụng tài liệu, tin nhắn của Feishu và các tính năng được ủy quyền khác trong cuộc trò chuyện",
+  "connectorWecomHint": "Sử dụng tài liệu, lịch, cuộc họp, việc cần làm và tin nhắn của WeCom trong cuộc trò chuyện",
+  "connectorDingtalkHint": "Sử dụng lịch DingTalk, việc cần làm, tài liệu, bảng AI, trò chuyện nhóm và danh bạ trong cuộc trò chuyện",
+  "connectorTencentMeetingHint": "Sử dụng các cuộc họp, bản ghi âm, biên bản và báo cáo của Cuộc họp Tencent trong các cuộc hội thoại",
+  "connectorNotionHint": "Sử dụng các trang Notion, cơ sở dữ liệu và nội dung được ủy quyền khác trong các cuộc hội thoại",
+  "connectorTencentDocsHint": "Sử dụng nội dung Tencent Docs mà bạn có thể truy cập trong các cuộc trò chuyện",
+  "connectorLinearHint": "Sử dụng các vấn đề, dự án và nhận xét tuyến tính trong các cuộc trò chuyện",
+  "connectorStillRemoving": "{title} vẫn đang bị xóa. Cài đặt nó sau khi hoàn tất",
+  "@connectorStillRemoving": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "mcpHostAdd": "Thêm vào cài đặt máy chủ",
+  "mcpHostAddHint": "Đặt cách tải công cụ, thời gian chờ và kết nối lại",
+  "mcpHostHint": "Máy chủ MCP được ghi trong cài đặt của máy chủ. Những thay đổi được áp dụng cùng một lúc.",
+  "mcpHostPlainValues": "Các tiêu đề và biến môi trường được lưu trữ như trong cài đặt máy chủ, không phải trong kho thông tin xác thực. Đối với mã thông báo, hãy sử dụng Thêm máy chủ MCP.",
+  "mcpHeaderLines": "Mỗi dòng một cái, Tên: giá trị",
+  "mcpArgs": "Đối số",
+  "mcpArgLines": "Một đối số trên mỗi dòng",
+  "mcpEnvLines": "Mỗi dòng một cái, NAME=giá trị",
+  "mcpToolLoading": "Tải công cụ",
+  "mcpToolLoadingEager": "Tất cả lúc bắt đầu",
+  "mcpToolLoadingOnDemand": "Khi cần thiết",
+  "mcpToolLoadingHint": "Đối với các máy chủ có nhiều công cụ, hãy tải chúng khi cần: mô hình sẽ nhìn thấy danh mục trước và tìm nạp công cụ khi sử dụng.",
+  "mcpTimeouts": "Thời gian chờ (giây)",
+  "mcpDefaultsHint": "Để trống một trường để sử dụng giá trị hiển thị mờ trong đó.",
+  "mcpTimeoutToolCall": "Mỗi lệnh gọi công cụ",
+  "mcpTimeoutStartup": "Khởi động",
+  "mcpTimeoutClose": "Tắt máy",
+  "mcpReconnect": "Đang kết nối lại",
+  "mcpReconnectOn": "Kết nối lại khi mất kết nối",
+  "mcpReconnectAttempts": "Hầu hết các nỗ lực",
+  "mcpReconnectFirst": "Chờ lần đầu (giây)",
+  "mcpReconnectLongest": "Thời gian chờ lâu nhất (giây)",
+  "mcpUseOAuth": "Đăng nhập bằng OAuth",
+  "mcpHostOAuthHelp": "Chỉ các tùy chọn OAuth được đặt ở đây. Để đăng nhập từ ứng dụng, hãy thêm máy chủ bằng Thêm máy chủ MCP",
+  "mcpOAuthRequestTimeout": "Yêu cầu hết thời gian (giây)",
+  "mcpOAuthWait": "Chờ cấp phép (giây)",
+  "mcpOpenAuthorization": "Mở trang ủy quyền",
+  "mcpHostInherited": "Máy chủ này xuất phát từ mặc định của máy chủ: nó có thể thay đổi hoặc tắt, không thể xóa",
+  "mcpHostDeleteBody": "Nó bị xóa khỏi cài đặt máy chủ. Ủy quyền OAuth đã lưu vẫn giữ nguyên",
+  "mcpWholeNumber": "Số lần thử phải là số nguyên trên 0",
+  "mcpPositiveSeconds": "Thời gian phải trên 0 giây",
+  "mcpSecondsTooLong": "Quá lâu: nhiều nhất là khoảng 24 ngày",
+  "mcpAdvanced": "Nâng cao",
+  "mcpAdvancedHint": "Cách tải công cụ, hết thời gian chờ và kết nối lại",
+  "mcpAdvancedUnavailable": "Những điều này hiện không thể thay đổi được: máy chủ không chạy hoặc máy chủ này chưa hỗ trợ.",
+  "mcpAdvancedReadOnly": "Trên máy chủ này, những thứ này chỉ có thể được xem chứ không thể thay đổi từ ứng dụng.",
+  "mcpReconnectOrder": "Lần chờ đợi đầu tiên không thể dài hơn lần chờ đợi lâu nhất"
+}

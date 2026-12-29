@@ -1,0 +1,21 @@
+{
+  "schemaDocumentationTitle": "Mô tả trường",
+  "schemaDocumentationOverview": "Tổng quan",
+  "schemaDocumentationEach": "Mỗi mục",
+  "schemaDocumentationPosition": "Mục {position}",
+  "@schemaDocumentationPosition": {
+    "placeholders": {
+      "position": {
+        "type": "int"
+      }
+    }
+  },
+  "schemaDocumentationOption": "Tùy chọn {option}",
+  "@schemaDocumentationOption": {
+    "placeholders": {
+      "option": {
+        "type": "int"
+      }
+    }
+  }
+}

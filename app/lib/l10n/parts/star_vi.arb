@@ -1,0 +1,27 @@
+{
+  "starPromptTitle": "{hours, plural, =0{I’ve kept you company in DSH Go for half an hour now~} =1{I’ve kept you company in DSH Go for an hour now~} other{I’ve kept you company in DSH Go for {hours} hours now~}}",
+  "@starPromptTitle": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "starPromptBody": "DSH Go là nguồn mở và miễn phí. Nếu nó làm cho điện thoại của bạn dễ sử dụng hơn một chút, hãy cho nó một Ngôi sao - nó có ý nghĩa rất lớn đối với chú cá voi nhỏ này!",
+  "starPromptPlea": "Xin vui lòng nhé~ Nó thực sự quan trọng!!",
+  "starPromptBody2": "Có vẻ như bạn thích nó ở đây! Một Ngôi sao mất vài giây, giúp nhiều người tìm thấy DSH Go hơn và giúp chú cá voi nhỏ này tiếp tục hoạt động!",
+  "starPromptPlea2": "Chỉ một ngôi sao từ bạn ~",
+  "starPromptBody3": "DSH Go miễn phí, không có quảng cáo — Dấu sao là cách để nhiều người xem nó hơn. Nếu nó giúp ích cho bạn, bạn có cho chú cá voi nhỏ này một ngôi sao không?",
+  "starPromptPlea3": "Chờ đợi ở đây với ánh mắt đầy hy vọng~",
+  "starPromptBody4": "Tôi đã ở đây suốt thời gian qua. Nếu DSH Go là thứ bạn mở hàng ngày thì Ngôi sao là lời cảm ơn tốt nhất mà tác giả của nó có thể nhận được.",
+  "starPromptPlea4": "Xin vui lòng, chỉ cần một cú chạm ~",
+  "starPromptBody5": "Đây là lần cuối cùng tôi hỏi. Có sao hay không, tôi vẫn sẽ đồng hành cùng bạn. Nhưng nếu bạn muốn, một Ngôi sao sẽ khiến chú cá voi nhỏ này rất vui!",
+  "starPromptPlea5": "Lần cuối cùng, xin vui lòng!",
+  "starPromptStar": "Gắn dấu sao trên GitHub",
+  "starPromptDone": "Đã được gắn dấu sao",
+  "starPromptLater": "Có lẽ sau này",
+  "starSettingsTitle": "Sao DSH Đi trên GitHub",
+  "starMonthTitle": "DSH Go đã được một tháng tuổi⁠~",
+  "starMonthBody": "Trong tháng đầu tiên của phiên bản beta công khai, DSH Go đã xuất xưởng hơn 20 bản phát hành và vô số tính năng mới, đồng thời nó vẫn là nguồn mở và miễn phí. Càng nhiều Sao thì càng có nhiều người tìm thấy nó - vào ngày sinh nhật một tháng của nó, bạn có tặng nó một ngôi sao không?",
+  "starMonthPlea": "Hơn 35.000 người đã gắn dấu sao cho nó - người còn thiếu của bạn⁠~ Hãy giúp tạo ra AI cho mọi người!"
+}

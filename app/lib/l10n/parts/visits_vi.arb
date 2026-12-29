@@ -1,0 +1,69 @@
+{
+  "visitCalendarTitle": "Những ngày bạn ghé qua",
+  "visitStreakLabel": "liên tiếp",
+  "visitDaysUnit": "{count, plural, =1{day} other{days}}",
+  "@visitDaysUnit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "visitThisMonth": "Tháng này",
+  "visitInAll": "Trong tất cả",
+  "visitMonthPrevious": "Tháng trước",
+  "visitMonthNext": "Tháng tiếp theo",
+  "visitDayCame": "{date}, ghé qua",
+  "@visitDayCame": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "visitMilestoneFirst": "Bong bóng đầu tiên của bạn - chào mừng đến với biển",
+  "visitMilestone3": "Ba ngày liên tiếp - cá voi nhớ đến bạn",
+  "visitMilestone7": "Cả tuần - một gương mặt quen bên biển",
+  "visitMilestone14": "Hai tuần liền - ngay cả những con sóng cũng biết bạn",
+  "visitMilestone30": "Ba mươi ngày - một tháng bong bóng",
+  "visitMilestone100": "Một trăm ngày - một phần biển này là của bạn",
+  "visitMilestone365": "Cả một năm - cảm ơn bạn vì mỗi ngày",
+  "visitTopLine": "{count, plural, =1{{count} day here} other{{count} days here}}",
+  "@visitTopLine": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "visitStarsLine": "{stars} sao trên GitHub",
+  "@visitStarsLine": {
+    "placeholders": {
+      "stars": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "talkHeatPastYear": "Cuộc trò chuyện trong năm qua",
+  "talkHeatTurnsUnit": "{count, plural, =1{turn} other{turns}}",
+  "@talkHeatTurnsUnit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "talkHeatLess": "Ít hơn",
+  "talkHeatMore": "Thêm",
+  "talkHeatBest": "{count, plural, =1{Most in a day: 1 turn} other{Most in a day: {count} turns}}",
+  "@talkHeatBest": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "talkHeatEmpty": "Hãy trò chuyện và quảng trường hôm nay sẽ sáng lên",
+  "talkHeatFilling": "Đọc lại các cuộc trò chuyện trước đó…"
+}

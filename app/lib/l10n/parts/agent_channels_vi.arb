@@ -1,0 +1,208 @@
+{
+  "channelOfficial": "Đăng nhập chính thức",
+  "channelOfficialTitle": "Đăng nhập chính thức (OAuth)",
+  "channelOfficialHint": "Tài khoản hoặc đăng ký riêng của đại lý",
+  "channelOfficialGroup": "Đăng nhập chính thức",
+  "channelCustomGroup": "Kênh tùy chỉnh và bên thứ ba",
+  "channelOauthSignedIn": "Đã đăng nhập",
+  "channelOauthMissing": "Chưa đăng nhập",
+  "channelOauthUnknown": "Không xác định",
+  "channelInUse": "Đang sử dụng",
+  "channelTransportGateway": "Cổng vào",
+  "channelTransportGatewayLong": "Cổng địa phương (được khuyến nghị)",
+  "channelTransportDirect": "trực tiếp",
+  "channelTransportGatewayHint": "Đi qua cổng cục bộ của máy chủ: dịch giữa các giao thức, chuyển đổi mà không cần khởi động lại, có thể chuyển đổi dự phòng",
+  "channelTransportDirectHint": "Ghi địa chỉ và khóa vào cấu hình riêng của tác nhân; chỉ các tác nhân nói giao thức của nó và một công tắc cần khởi động lại",
+  "channelTranslated": "Đã dịch",
+  "channelTranslatedNote": "Được dịch bởi cổng địa phương",
+  "channelActions": "Thêm hành động",
+  "channelEdit": "Chỉnh sửa",
+  "channelProbe": "Tốc độ kiểm tra",
+  "channelProbeHint": "Liệu nó có trả lời ngay bây giờ không và nhanh như thế nào",
+  "channelProbeTitle": "Kiểm tra kết nối",
+  "channelProbeRun": "kiểm tra",
+  "channelProbeIdle": "Hãy thử trước khi lưu",
+  "channelProbing": "Đang kết nối…",
+  "channelProbeOk": "Đã kết nối",
+  "channelProbeChat": "thăm dò trò chuyện",
+  "channelProbeModels": "/mô hình liệt kê các mô hình {count}",
+  "@channelProbeModels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelProbeFailed": "Không thể kết nối",
+  "channelAddForAgent": "Khóa của nhà cung cấp hoặc rơle cung cấp cho {agent} một tuyến đường khác",
+  "@channelAddForAgent": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "channelAgentNote": "Kênh cổng tiếp quản tin nhắn tiếp theo; phiên trực tiếp hoặc chuyển từ đăng nhập chính thức cần khởi động lại các phiên đang chạy.",
+  "channelAgentSubtitle": "Đăng nhập chính thức hoặc kênh bên dưới, một lần nhấn để chuyển đổi",
+  "channelAllView": "Tất cả các kênh",
+  "channelAccountsNote": "Thông tin đăng nhập chính thức thuộc về mỗi đại lý và không thể chia sẻ; nhấn vào một đại lý để xem tất cả các tùy chọn của nó.",
+  "channelProtocolCount": "{count} giao thức",
+  "@channelProtocolCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGateway": "Cổng địa phương",
+  "channelGatewayOff": "Không chạy · bắt đầu khi tổng đài viên sử dụng kênh cổng",
+  "channelGatewayRoutes": "{count, plural, =1{1 route} other{{count} routes}}",
+  "@channelGatewayRoutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayTranslated": "{count} đã dịch",
+  "@channelGatewayTranslated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayFailovers": "{count, plural, =1{1 failover} other{{count} failovers}}",
+  "@channelGatewayFailovers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayRequests": "{count, plural, =1{1 request} other{{count} requests}}",
+  "@channelGatewayRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelGatewayIdle": "Chưa có đại lý nào đi qua cổng",
+  "channelSwitchedHot": "Đã chuyển sang {name}; có hiệu lực từ tin nhắn tiếp theo",
+  "@channelSwitchedHot": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSwitchedNewChats": "Đã chuyển sang {name} để có cuộc trò chuyện mới",
+  "@channelSwitchedNewChats": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelRestartTitle": "Các buổi chạy vẫn theo lộ trình cũ",
+  "channelRestartBody": "{agent} có phiên đang chạy. Hãy khởi động lại chúng ngay bây giờ để chuyển chúng sang “{name}”, giữ lại lịch sử và thư mục của chúng hoặc chuyển sang cuộc trò chuyện mới.",
+  "@channelRestartBody": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelRestartLater": "Chỉ các cuộc trò chuyện mới",
+  "channelRestartNow": "Khởi động lại phiên ngay bây giờ",
+  "channelRestarted": "Phiên bắt đầu lại vào {name}",
+  "@channelRestarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSavedRestartHint": "Đã lưu kênh; phiên chạy sử dụng nó sau khi khởi động lại",
+  "channelSheetTitle": "Chuyển kênh",
+  "channelSheetTitleOf": "{agent} chạy trên cái gì",
+  "@channelSheetTitleOf": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "channelManage": "Quản lý và thêm kênh",
+  "channelCurrent": "Kênh",
+  "channelCurrentLabel": "Kênh: {label}, nhấn để chuyển",
+  "@channelCurrentLabel": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "channelSlashLabel": "Chuyển kênh",
+  "channelSlashHint": "Chuyển đổi giữa kênh đăng nhập chính thức và kênh tùy chỉnh",
+  "channelSignInRow": "Khóa kênh / API tùy chỉnh",
+  "channelSignInRowHint": "Rơle, bộ tổng hợp hoặc khóa riêng của bạn, có thể chuyển đổi bằng cách đăng nhập chính thức bất kỳ lúc nào",
+  "channelPreset": "cài đặt trước",
+  "channelPresetHint": "Một lần nhấn sẽ điền địa chỉ và kiểu máy; mọi thứ vẫn có thể chỉnh sửa được",
+  "channelNote": "Lưu ý (tùy chọn)",
+  "channelNoteHint": "ví dụ: tài khoản công việc, thanh toán theo nhu cầu",
+  "channelEndpoints": "Điểm cuối",
+  "channelEndpointOf": "{protocol} điểm cuối",
+  "@channelEndpointOf": {
+    "placeholders": {
+      "protocol": {
+        "type": "String"
+      }
+    }
+  },
+  "channelEndpointAdd": "Thêm một giao thức khác",
+  "channelEndpointAddHint": "Bộ tổng hợp có thể trả lời trên một số giao thức; một khóa phục vụ mọi đại lý",
+  "channelModelsHint": "Tìm nạp chúng từ nhà cung cấp hoặc thêm chúng bằng tay bên dưới",
+  "channelModelsFetch": "Tìm nạp mô hình",
+  "channelModelsEmpty": "Chưa có mẫu nào",
+  "channelModelTypeHint": "Nhập tên model và nhấn Enter",
+  "channelModelAdd": "Thêm mô hình",
+  "channelModelsMissing": "Ít nhất một mô hình: tìm nạp hoặc thêm một mô hình",
+  "channelNeedsAddressAndKey": "Điền endpoint và key trước",
+  "channelAdvanced": "Nâng cao",
+  "channelAdvancedHint": "Kết nối, tầng mô hình, tiêu đề xác thực, chuyển đổi dự phòng, tiêu đề",
+  "channelTransport": "Kết nối",
+  "channelSlots": "Các bậc mô hình (Mã Claude)",
+  "channelSlotsHint": "Mã Claude mô hình được cung cấp theo từng cấp; trống sử dụng mặc định",
+  "channelSlotSubagent": "chất phụ",
+  "channelSlotFast": "Nhanh",
+  "channelOauthFromFile": "Đã đăng nhập thông qua tệp thông tin xác thực cục bộ",
+  "channelOauthFromEnv": "Mã thông báo từ biến môi trường",
+  "channelOauthFromKeychain": "Thông tin xác thực trong chuỗi khóa hệ thống",
+  "channelOauthFromCli": "Như CLI báo cáo",
+  "channelKeyLost": "Máy chủ không còn khóa của kênh này nữa; nhập lại",
+  "channelKeyLostShort": "Thiếu khóa API",
+  "channelAuthHeader": "Tiêu đề xác thực",
+  "channelAuthAuto": "Tự động",
+  "channelFallback": "Chuyển đổi dự phòng",
+  "channelFallbackHint": "Khi cái này bị lỗi, cổng sẽ lần lượt thử những cái này, tối đa {count}",
+  "@channelFallbackHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "channelHeaders": "Tiêu đề tùy chỉnh",
+  "channelHeadersHint": "Gửi đến nhà cung cấp với mọi yêu cầu",
+  "channelExtraEnv": "Môi trường bổ sung",
+  "channelExtraEnvHint": "Đã thêm khi tác nhân ACP hoặc CLI tùy chỉnh khởi động",
+  "channelPairAdd": "Thêm",
+  "channelPairValue": "giá trị",
+  "channelUsers": "Sử dụng cho các đại lý này",
+  "channelUsersNote": "Các cuộc trò chuyện mới của các đại lý được bật chạy trên kênh này; thông qua cổng, các tác nhân của giao thức khác cũng có thể sử dụng nó."
+}

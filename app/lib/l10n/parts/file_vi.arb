@@ -1,0 +1,10 @@
+{
+  "fileImageName": "hình ảnh",
+  "fileSharedText": "Văn bản được chia sẻ.txt",
+  "fileChatFallback": "trò chuyện",
+  "fileUploadToHost": "Gửi tập tin vào máy tính",
+  "fileUploadToHostHint": "Vào không gian làm việc của cuộc trò chuyện này trên máy tính, không nén",
+  "fileUploadProgress": "Đang gửi {done}/{total}: {name}",
+  "fileUploadDone": "Đã gửi tới máy tính: {names}",
+  "fileUploadFailed": "Không thể gửi tới máy tính"
+}

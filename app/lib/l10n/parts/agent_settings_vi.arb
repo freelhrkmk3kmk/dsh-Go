@@ -1,0 +1,158 @@
+{
+  "agentSettingsTitle": "Cài đặt đại lý",
+  "agentSettingsEntryHint": "Đăng nhập, khóa API và mặc định trò chuyện mới",
+  "agentSettingsSignInGroup": "Tài khoản và đăng nhập",
+  "agentSettingsSignIn": "Đăng nhập",
+  "agentSettingsApi": "Khóa API",
+  "agentSettingsKeysSaved": "{count, plural, =1{1 key saved} other{{count} keys saved}}",
+  "@agentSettingsKeysSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentSettingsDefaults": "Mặc định trò chuyện mới",
+  "agentSettingsDefaultsUnknown": "Mô hình, suy nghĩ và quyền",
+  "agentSettingsDefaultsLater": "Có sẵn sau cuộc trò chuyện đầu tiên của bạn",
+  "agentSettingsDefaultsHint": "Chỉ những cuộc trò chuyện mới mới bắt đầu bằng những cuộc trò chuyện này; “Mặc định” là {name}.",
+  "@agentSettingsDefaultsHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsDefaultChoice": "Bất cứ điều gì {name} sử dụng",
+  "@agentSettingsDefaultChoice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsUpdate": "cập nhật",
+  "agentSettingsUpdateHint": "Phiên bản này quá cũ; cập nhật lên bản DSH Go hỗ trợ",
+  "agentSettingsUpdating": "Đang cập nhật…",
+  "agentSettingsInstall": "cài đặt",
+  "agentSettingsUpdateUnsupported": "{name} không thể cập nhật tự động trên máy chủ này",
+  "@agentSettingsUpdateUnsupported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSettingsGone": "Máy chủ này không còn đại lý này nữa",
+  "agentSettingsUnavailable": "Máy chủ này không thể chạy các tác nhân bên ngoài",
+  "agentSignInAccount": "Đã đăng nhập bằng tài khoản",
+  "agentSignInMissing": "Chưa đăng nhập",
+  "agentSignInUnknown": "Nó hỏi trong cuộc trò chuyện xem có cần bạn đăng nhập không",
+  "agentSignInMethods": "Cách nó đăng nhập",
+  "agentSignInRunOnHost": "Chạy {command} trên máy chủ",
+  "@agentSignInRunOnHost": {
+    "placeholders": {
+      "command": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInSwitchAccount": "Chuyển đổi tài khoản",
+  "agentSignInSwitchCodex": "Đăng xuất trước, sau đó đăng nhập lại trong trình duyệt của bạn",
+  "agentSignInSwitchTitle": "Chuyển đổi tài khoản?",
+  "agentSignInSwitchBody": "{name} đăng xuất khỏi tài khoản hiện tại trước; cho đến khi có cái mới, nó không có tài khoản trên máy chủ.",
+  "@agentSignInSwitchBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInSwitchConfirm": "Chuyển đổi",
+  "agentSignInSwitchOnHost": "Chạy lệnh này trong thiết bị đầu cuối trên máy chủ và đăng nhập bằng tài khoản khác.",
+  "agentSignInTerminal": "Đăng nhập từ thiết bị đầu cuối trên máy chủ",
+  "agentSignInTerminalOnce": "Một lần là đủ cho mỗi cuộc trò chuyện sau này",
+  "agentSignInTerminalHint": "{name} chỉ đăng nhập trên máy chủ: chạy lệnh này trong thiết bị đầu cuối ở đó, làm theo lời nhắc của nó, sau đó bắt đầu trò chuyện.",
+  "@agentSignInTerminalHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInGoogle": "Đăng nhập bằng Google",
+  "agentSignInGoogleHint": "Đăng nhập vào trình duyệt rồi mang mã về",
+  "agentSignInGooglePaste": "Đăng nhập vào trình duyệt, sao chép mã ủy quyền mà trang hiển thị và quay lại đây",
+  "agentSignInGoogleCode": "Mã ủy quyền hoặc URL gọi lại",
+  "agentSignInGoogleReopen": "Mở lại trình duyệt",
+  "agentSignInGoogleCodeInvalid": "Có vẻ như đó không phải là mã. Sao chép một cái trên trang và thử lại.",
+  "agentSignInTerminalRun": "Chạy lệnh này trong terminal trên máy chủ và làm theo lời nhắc của nó.",
+  "agentSignInDetails": "Chi tiết",
+  "agentSignInBackToAccount": "Quay lại tài khoản",
+  "agentSignInBackToAccountHint": "Cuộc trò chuyện mới sử dụng thông tin đăng nhập của chính {name}",
+  "@agentSignInBackToAccountHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSignInUsesAccount": "Cuộc trò chuyện mới sẽ sử dụng tài khoản",
+  "agentApiKeysSaved": "Khóa đã lưu",
+  "agentApiKeysAdd": "Thêm khóa API",
+  "agentApiKeysEdit": "Chỉnh sửa khóa API",
+  "agentApiKeysUses": "Cuộc trò chuyện mới sử dụng {name}",
+  "@agentApiKeysUses": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeysLoadFailed": "Không thể đọc các phím đã lưu",
+  "agentApiKeysUnsupported": "Máy chủ này chưa nhận khóa API. Cập nhật DSH Tới đó và thử lại.",
+  "agentsTitle": "Đại lý",
+  "agentsReady": "{count, plural, one{1 ready} other{{count} ready}}",
+  "agentsInUse": "Đang sử dụng",
+  "agentsUse": "Trò chuyện với nó",
+  "agentsNote": "Tác nhân mã hóa chạy trên máy chủ này, mỗi tác nhân trên tài khoản hoặc khóa API riêng.",
+  "agentsManage": "Quản lý đại lý",
+  "agentsManageHint": "Cài đặt, đăng nhập, khóa API và mặc định",
+  "agentsInstallHint": "Cài đặt {name} trên máy chủ này",
+  "agentSignInClaude": "Đăng nhập bằng tài khoản Claude",
+  "agentSignInCode": "Mã ủy quyền",
+  "agentSignInSwitchPaste": "Đăng nhập vào tài khoản khác trên trình duyệt",
+  "agentModeAcceptEdits": "Chấp nhận chỉnh sửa",
+  "agentModePlan": "Chế độ kế hoạch",
+  "agentModeBypass": "Bỏ qua quyền",
+  "agentModeReadOnly": "Chỉ đọc",
+  "agentModeAuto": "Tự động",
+  "agentModeFullAccess": "Toàn quyền truy cập",
+  "agentControlModeAgyDefault": "Tự mình chỉnh sửa các tập tin; hỏi trước khi chạy lệnh",
+  "agentControlModeAgyAuto": "Tự thực hiện hầu hết mọi việc; vẫn hỏi trước những gì không thể hoàn tác",
+  "agentSettingsDefaultsUnknownModels": "Mô hình và chiều sâu tư duy",
+  "agentsAfterInstall": "Sau khi cài đặt: đăng nhập, thiết lập khóa API rồi chọn mô hình và quyền mà các cuộc trò chuyện mới bắt đầu tại đây.",
+  "agentsPick": "Chọn một đại lý",
+  "agentLiveTitle": "Đang chạy",
+  "agentLiveWaiting": "Đang chờ bạn",
+  "agentLiveIdle": "Nhàn rỗi",
+  "agentLiveEnd": "Kết thúc",
+  "agentLiveEndAll": "Kết thúc tất cả",
+  "agentLiveEndSession": "Kết thúc phiên",
+  "agentLiveEndTitle": "Kết thúc phiên này?",
+  "agentLiveEndAllTitle": "{count, plural, one{End this session?} other{End these {count} sessions?}}",
+  "agentLiveEndBody": "Nó vẫn đang hoạt động; kết thúc nó khiến lượt này còn dang dở. Cuộc trò chuyện vẫn tiếp tục và một tin nhắn sau đó sẽ tiếp tục cuộc trò chuyện đó.",
+  "agentLiveEndFailed": "Không thể kết thúc được: {detail}",
+  "agentLiveNote": "Một tổng đài viên chỉ bắt đầu khi cuộc trò chuyện cần đến và tự kết thúc sau khi không hoạt động một lúc. Cuộc trò chuyện của nó vẫn còn; một tin nhắn sau sẽ chọn nó một lần nữa.",
+  "terminalOpenFailed": "Không thể mở thiết bị đầu cuối ngay bây giờ",
+  "terminalRunThere": "Chạy trong thiết bị đầu cuối",
+  "terminalCommandHint": "Mở terminal trong thư mục trò chuyện này",
+  "agentLiveIdleFor": "{minutes, plural, one{Idle 1 min} other{Idle {minutes} min}}",
+  "agentLimitsTitle": "Chạy và kết thúc",
+  "agentLimitsIdle": "Kết thúc sau khi chạy không tải",
+  "agentLimitsIdleNow": "Cùng một lúc",
+  "agentLimitsIdleMinutes": "{minutes, plural, one{1 minute} other{{minutes} minutes}}",
+  "agentLimitsMax": "Nhiều nhất là chạy cùng nhau",
+  "agentLimitsNote": "Chỉ một phiên không hoạt động và không mở ở bất kỳ đâu mới kết thúc; một cái đang làm việc hoặc đang chờ đợi bạn thì không.",
+  "agentLimitsFailed": "Không thể thay đổi được: {detail}"
+}

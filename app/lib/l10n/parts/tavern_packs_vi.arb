@@ -1,0 +1,198 @@
+{
+  "tavernPacks": "Gói trò chơi",
+  "tavernPacksSubtitle": "Gói sẽ có hiệu lực sau khi được thêm vào toàn cầu, cho một nhân vật hoặc cho một cuộc trò chuyện.",
+  "tavernPacksEmpty": "Chưa có gói trò chơi nào",
+  "tavernPacksEmptyNote": "Nhập tệp .dshpack. Việc nhập chỉ lưu nó—không có gì tự động kích hoạt hoặc tạo ký tự.",
+  "tavernPackImport": "Gói nhập khẩu",
+  "tavernPackInstalled": "Đã nhập {title} {version}",
+  "@tavernPackInstalled": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackAlreadyInstalled": "{title} {version} đã được cài đặt với cùng nội dung",
+  "@tavernPackAlreadyInstalled": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackVersionCount": "{n} phiên bản",
+  "@tavernPackVersionCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackWithdrawnShort": "{version} (đã rút tiền)",
+  "@tavernPackWithdrawnShort": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackWithdrawnLabel": "Đã rút",
+  "tavernPackShowWithdrawn": "Hiển thị các phiên bản đã rút",
+  "tavernPackScopeGlobal": "Ở khắp mọi nơi",
+  "tavernPackScopeCharacter": "Gói của nhân vật này",
+  "tavernPackScopeChat": "Gói trò chuyện này",
+  "tavernPackForCardSubtitle": "Được sử dụng bởi mọi cuộc trò chuyện với thẻ này",
+  "tavernPackBindingsSubtitle": "Các thay đổi có hiệu lực khi được lưu; xem trước để xem những gì họ soạn thành",
+  "tavernPackOrderNote": "Áp dụng từ trên xuống dưới—xem trước cho biết gói nào thắng xung đột. Nhấn vào một hàng để chuyển đổi phiên bản, sắp xếp lại hoặc liên kết.",
+  "tavernPackAdd": "Thêm một gói",
+  "tavernPackUnsaved": "Chưa lưu",
+  "tavernPackResetPending": "Đặt lại trạng thái một lần khi lưu",
+  "tavernPackCastMappedCount": "{n} ký tự được liên kết",
+  "@tavernPackCastMappedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackRemovedBindings": "Đã xóa",
+  "tavernPackPickVersion": "Thay đổi phiên bản",
+  "tavernPackMoveUp": "Di chuyển lên",
+  "tavernPackMoveDown": "Di chuyển xuống",
+  "tavernPackResetOnce": "Đặt lại trạng thái chỉ một lần",
+  "tavernPackRestore": "Khôi phục",
+  "tavernPackRemoveBinding": "Xóa",
+  "tavernPackSaved": "Đã lưu",
+  "tavernPackUnanswered": "Không có câu trả lời: {reason}. Lưu lại và thử lại thao tác tương tự",
+  "@tavernPackUnanswered": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackVersion": "Phiên bản",
+  "tavernPackAddGlobal": "Bật ở mọi nơi",
+  "tavernPackAddNote": "Đối với một nhân vật hoặc cuộc trò chuyện: thêm nó vào trang nhân vật hoặc bảng sân khấu",
+  "tavernPackCast": "nhân vật",
+  "tavernPackCastNote": "Nhập tạo một ký tự mới; thẻ gốc còn nguyên.",
+  "tavernPackCastFromCard": "Thẻ nhân vật đầy đủ",
+  "tavernPackCastImportAction": "Nhập dưới dạng ký tự",
+  "tavernPackCastImportTitle": "Nhập {name} làm ký tự mới?",
+  "@tavernPackCastImportTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastImportNote": "Tạo một nhân vật mới trong thư viện của bạn; chuyển đổi phiên bản gói sau này sẽ không ghi đè lên nó.",
+  "tavernPackCastImported": "Đã nhập {name}",
+  "@tavernPackCastImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastNotAdopted": "Lần này không có nhân vật nào được tạo ra",
+  "tavernPackCastUnknown": "Chưa được xác nhận ({state}); kiểm tra thư viện trong giây lát",
+  "@tavernPackCastUnknown": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackCastMapping": "Các ký tự được liên kết",
+  "tavernPackCastMapped": "Đã liên kết",
+  "tavernPackResources": "Tài nguyên",
+  "tavernPackIssueCount": "{n} ghi chú",
+  "@tavernPackIssueCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackDeclaration": "Kiểm tra khai báo",
+  "tavernPackDeclarationNote": "Kiểm tra nhập: các khối đã cài đặt có thể không chạy tất cả; các phần có điều kiện và không rõ ràng phụ thuộc vào bối cảnh thời gian chạy.",
+  "tavernPackNothingNoted": "Không có gì cần lưu ý",
+  "tavernPackExportOriginal": "Xuất tập tin gốc",
+  "tavernPackWithdraw": "Rút phiên bản này",
+  "tavernPackWithdrawTitle": "Rút {version}?",
+  "@tavernPackWithdrawTitle": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPackWithdrawNote": "Chặn các lựa chọn mới của phiên bản này mà không phá vỡ các ràng buộc hiện có; các tập tin và lịch sử vẫn có thể xuất được.",
+  "tavernPackPreview": "Xem trước",
+  "tavernPackPreviewSubtitle": "Bao gồm những thay đổi hiện tại; không có gì được lưu hoặc chạy",
+  "tavernPackPreviewSources": "Nguồn",
+  "tavernPackPreviewDefinitions": "định nghĩa",
+  "tavernPackPreviewConflicts": "Xung đột",
+  "tavernPackPreviewFields": "Nguồn hiện trường",
+  "tavernPackPreviewState": "Giá trị hiện tại",
+  "tavernPackPreviewNote": "Chỉ đọc: không lưu ràng buộc, không thiết lập biến, không yêu cầu mô hình.",
+  "tavernPackStateUnavailable": "Cuộc trò chuyện này chưa có trạng thái để kiểm tra",
+  "tavernPackStateNotValidated": "Giá trị hiện tại không được xác thực lần này; xem các định nghĩa và xung đột",
+  "tavernPackStateValid": "Giá trị hiện tại phù hợp với định nghĩa tổng hợp",
+  "tavernPackStateInvalid": "Giá trị hiện tại không phù hợp với định nghĩa tổng hợp",
+  "tavernPackStateMissing": "Cuộc trò chuyện này không có giá trị như vậy",
+  "tavernPackCardExport": "Xuất theo gói",
+  "tavernPackCardExportMenuSubtitle": "Gấp tài nguyên gói đã chọn vào thẻ",
+  "tavernPackCardExportSubtitle": "Xem trước trước; xuất một khi không có gì chặn nó",
+  "tavernPackExportFormat": "định dạng",
+  "tavernPackExportCopyMedia": "Bao gồm hình ảnh của thẻ",
+  "tavernPackExportFlattenNote": "Việc làm phẳng thành một thẻ có thể thay đổi một chút phạm vi, thứ tự, ngân sách và thời gian.",
+  "tavernPackExportNoResources": "Các gói trên thẻ này không có tài nguyên mà thẻ có thể mang theo",
+  "tavernPackExportFindings": "Xem trước",
+  "tavernPackExportMappings": "{ids} danh tính và tài nguyên {resources} được viết lại",
+  "@tavernPackExportMappings": {
+    "placeholders": {
+      "ids": {
+        "type": "int"
+      },
+      "resources": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackExportGo": "Xuất khẩu",
+  "tavernPackExportPreviewFirst": "Xem trước trước",
+  "tavernPackExportBlocked": "Có gì đó cản trở việc xuất khẩu",
+  "tavernPackDraftExport": "Xuất dưới dạng gói",
+  "tavernPackDraftExportSubtitle": "Một .dshpack mới từ định nghĩa ký tự của bản nháp này và tất cả các thay đổi {n}",
+  "@tavernPackDraftExportSubtitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPackDraftId": "Pack ID",
+  "tavernPackDraftRoots": "Đường dẫn trạng thái để bao gồm",
+  "tavernPackDraftRootsHint": "ví dụ: /hp /mục; trống rỗng vì tất cả",
+  "tavernPackInstallMade": "Cài đặt tại đây",
+  "tavernPackCommitted": "Thay đổi có hiệu lực nhưng thông báo sau đó không thành công",
+  "tavernPackVersionConflict": "ID và phiên bản gói này đã tồn tại với nội dung khác; sử dụng tên phiên bản mới",
+  "tavernPackRevisionConflict": "Đã thay đổi ở nơi khác. Đã làm mới: vui lòng thực hiện lại thay đổi này",
+  "tavernPackOperationConflict": "ID của hoạt động này đã được sử dụng; xin vui lòng làm lại",
+  "tavernPackVersionNotFound": "Không tìm thấy phiên bản",
+  "tavernPackVersionRemoved": "Phiên bản này đã bị rút và không thể chọn lại",
+  "tavernPackTimerConflict": "Nâng cấp cài đặt cố định/thời gian hồi chiêu đã thay đổi: đặt lại trạng thái chỉ một lần hoặc thêm phiên bản mới.",
+  "tavernPackTargetGone": "Ký tự, trò chuyện hoặc ràng buộc đã biến mất",
+  "tavernPackAuthorityConflict": "Nguồn của nhân vật đã thay đổi; làm mới và xác nhận lại",
+  "tavernPackCastUnproven": "Không thể xác nhận ký tự này đã được nhập từ gói này",
+  "tavernPackCastOtherVersion": "Nhân vật được liên kết đến từ một phiên bản khác của gói này",
+  "tavernPackExportChanged": "Các nguồn hoặc tùy chọn xuất đã thay đổi; xem trước lại"
+}

@@ -1,0 +1,617 @@
+{
+  "hiveDesktopChat": "Mở cuộc trò chuyện trong DSH Desktop hoặc gửi tin nhắn trong phòng tổ ong.",
+  "hiveUseCurrentDsh": "Sử dụng trò chuyện DSH hiện tại",
+  "hiveUseCurrentDshAbout": "Giữ bối cảnh và cài đặt của nó. Các thành viên khác có thể đọc tin nhắn mới sau khi bạn tham gia.",
+  "hiveTitle": "Tổ ong",
+  "hiveSubtitle": "Xem các đại lý của bạn ở đâu và họ làm gì, đồng thời sắp xếp một số người để làm việc cùng nhau",
+  "hiveYou": "bạn",
+  "hiveOnline": "Trực tuyến",
+  "hiveBusy": "Đang làm việc",
+  "hiveIdle": "Nhàn rỗi",
+  "hiveWaitsForYou": "Chờ đợi bạn",
+  "hiveCounts": "{devices} thiết bị · {agents} đại lý · {busy} đang hoạt động",
+  "hiveCountsQuiet": "{devices} thiết bị · {agents} đại lý",
+  "hiveLastHour": "Giờ trước",
+  "hiveBackToNow": "Trở lại bây giờ",
+  "hiveJustNow": "Vừa rồi",
+  "hiveSecondsAgo": "{count} giây trước",
+  "hiveMinutesAgo": "{count}phút trước",
+  "hiveHoursAgo": "{count}giờ trước",
+  "hiveDaysAgo": "{count}ngày trước",
+  "hiveClaimed": "lấy “{task}”",
+  "hiveFinished": "đã hoàn thành “{task}”",
+  "hiveGaveBack": "trả lại “{task}”",
+  "hiveAsksYou": "hỏi bạn: {question}",
+  "hiveWaitsOn": "Đang đợi bạn: {task}",
+  "hiveDoing": "{agent}: {task}",
+  "hiveAllDone": "Tất cả đã xong",
+  "hiveNobodyYet": "Miễn phí lấy",
+  "hiveStopped": "Đã dừng",
+  "hiveNoTasks": "{agent} đang hoàn thiện các bộ phận",
+  "hiveNewRoom": "Phòng mới",
+  "hiveNewRoomHint": "Điều gì sẽ xảy ra với nó?",
+  "hiveNewRoomWho": "Ai tham gia",
+  "hiveNewRoomWhere": "Thư mục nào",
+  "hiveNewRoomHome": "Thư mục chính",
+  "hiveNewRoomStart": "Bắt đầu",
+  "hiveEmptyTitle": "Chưa làm gì cùng nhau",
+  "hiveEmptyText": "Đưa một vài đặc vụ vào phòng và nói xem điều gì sẽ xảy ra. Họ tự phân chia công việc.",
+  "hiveNoAgents": "Chưa có đại lý nào ở đây",
+  "hiveNoAgentsText": "Kết nối máy tính hoặc cài đặt một tác nhân trong Cài đặt và nó sẽ di chuyển vào.",
+  "hiveSayTo": "Nói với {name}…",
+  "hiveEverybody": "mọi người",
+  "hiveOpenChat": "Mở trò chuyện",
+  "hiveNewChatWith": "Trò chuyện mới",
+  "hiveFilesAdd": "Thêm hình ảnh hoặc tập tin",
+  "hiveFilesPictures": "Hình ảnh",
+  "hiveFilesFiles": "Tập tin",
+  "hiveFilesTooMany": "Lên đến {count} tại một thời điểm",
+  "@hiveFilesTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveFilesTooBig": "Những người trên {size} bị loại",
+  "@hiveFilesTooBig": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveFilesFailed": "Không thể đọc được",
+  "hiveFilesRemove": "Xóa {name}",
+  "@hiveFilesRemove": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveFilesElsewhere": "Trên thiết bị khác",
+  "hiveFilesOnly": "Xem đính kèm",
+  "hiveRecipientKey": "Tới: {name}",
+  "@hiveRecipientKey": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMembersTitle": "Thành viên",
+  "roomMemberAway": "Ngoài tầm với",
+  "hiveOpenChatOf": "Mở cuộc trò chuyện của {name}",
+  "@hiveOpenChatOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveAsksTitle": "Đang chờ bạn",
+  "hiveAsksMore": "{count} thêm",
+  "@hiveAsksMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveAsksApproveAllOnce": "Cho phép tất cả một lần ({count})",
+  "@hiveAsksApproveAllOnce": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveAskWantsLeave": "cần sự đồng ý của bạn",
+  "hiveAskAsksYou": "hỏi bạn",
+  "hiveAskAllow": "Cho phép",
+  "hiveAskAlways": "Luôn cho phép",
+  "hiveAskDeny": "Từ chối",
+  "hiveAskAllowForRoom": "Cho phép {name} vào phòng",
+  "@hiveAskAllowForRoom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveAskRejectWithReason": "Từ chối có lý do",
+  "hiveAskRejectReasonHint": "Lý do từ chối…",
+  "hiveAskOwnWords": "Hãy trả lời bằng lời của bạn…",
+  "hiveAskFailed": "Không được giao. Thử lại",
+  "hiveModeAsk": "Hỏi",
+  "hiveModeAuto": "Tự động",
+  "hiveModePlan": "kế hoạch",
+  "hiveModeReadOnly": "Chỉ đọc",
+  "hiveModeBypass": "Bỏ qua",
+  "hiveModeSemantics": "{name} quyền: {mode}",
+  "@hiveModeSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSeatModeTitle": "{name} quyền",
+  "@hiveSeatModeTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveNewRoomPermissions": "Quyền",
+  "hiveKeyTooltip": "Tổ ong",
+  "hiveKeyRoom": "Quay lại “{room}”",
+  "@hiveKeyRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveSend": "Gửi",
+  "hiveClose": "Đóng",
+  "hiveExchanged": "{count} tin nhắn",
+  "hiveThisDevice": "Trong tay bạn",
+  "hiveConnected": "Đã kết nối",
+  "roomMembers": "{agents} đại lý và bạn",
+  "roomBoard": "Nhiệm vụ",
+  "roomProgress": "{done} trong số {total} đã xong",
+  "roomNobody": "Chưa có ai",
+  "roomYourCall": "Cuộc gọi của bạn",
+  "roomTook": "{agent} mất {minutes} phút",
+  "roomGiveTo": "Đưa nó cho",
+  "roomAddTo": "Thêm một từ cho {agent}…",
+  "roomAbout": "“{task}”: {text}",
+  "roomWhole": "Đọc hết · {count} ký tự",
+  "roomLess": "Ít hơn",
+  "roomAsks": "{who} hỏi {to}",
+  "@roomAsks": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "roomReplies": "{who} trả lời {to}",
+  "@roomReplies": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "roomTells": "{who} đến {to}",
+  "@roomTells": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "roomAsksYou": "{who} hỏi bạn",
+  "@roomAsksYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "roomRepliesYou": "{who} trả lời bạn",
+  "@roomRepliesYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "roomTellsYou": "{who} gửi bạn",
+  "@roomTellsYou": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "roomWorking": "{agent}: {task}",
+  "roomPaused": "Mọi người dừng lại. Nói điều gì đó và họ tiếp tục",
+  "roomAddTask": "Thêm nhiệm vụ",
+  "roomStopAll": "Dừng lại mọi người",
+  "roomOther": "Một cái gì đó khác…",
+  "roomFailed": "Chưa giao: {reason}",
+  "roomWaitsFor": "Sau “{task}”",
+  "hiveTrouble": "không thể tiếp tục: {reason}",
+  "hiveAfresh": "bỏ cuộc trò chuyện và tiếp tục cuộc trò chuyện mới",
+  "roomNewTask": "Cần làm gì?",
+  "roomHeldUp": "{agent} chờ sự cho phép của bạn",
+  "hiveStuck": "Bị kẹt ở “{task}”",
+  "@hiveStuck": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      }
+    }
+  },
+  "roomStuck": "Bị kẹt ở “{task}”. Nói một lời và nó tiếp tục",
+  "@roomStuck": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveStill": "không có gì trong {minutes} phút",
+  "hiveStillWho": "{agent}: không có gì trong {minutes} phút",
+  "hiveHow": "Làm thế nào",
+  "hiveHowSplit": "Chia nó",
+  "hiveHowSplitAbout": "Các bộ phận, mỗi cái một",
+  "hiveHowEach": "Mỗi người một mình",
+  "hiveHowEachAbout": "Nhiều câu trả lời, một kết luận",
+  "hiveNewRoomSplit": "{agent} xử lý các bộ phận, những người khác lấy chúng.",
+  "hiveNewRoomFirst": "Ai bắt đầu",
+  "hiveNewRoomSplitWith": "{agent} tính toán các phần trong khi {others} đọc tiếp; những người khác lấy những gì còn lại.",
+  "hiveNewRoomEach": "Không ai nhìn thấy những người khác; khi tất cả đã xong, {agent} ghép chúng lại với nhau.",
+  "hiveNewRoomElsewhere": "Trên thiết bị khác: thư mục cùng tên, khác ở nhà",
+  "hiveAcross": "Nói chuyện trên các thiết bị",
+  "hiveAcrossAbout": "Qua điện thoại này: hỏi thăm nhau, chia phòng",
+  "roomAway": "Ngoài tầm với: {agents}. Họ tiếp tục khi quay lại",
+  "hiveLook": "Có một đại lý khác nhìn",
+  "hiveLookHint": "Nó trông tự nó; những gì nó tìm thấy sẽ quay trở lại đây",
+  "hiveLookFocus": "Những gì để xem xét? Có thể để trống",
+  "hiveLookGo": "Hỏi",
+  "hiveLookAsk": "Yêu cầu {agents} xem lại những gì bạn vừa làm. Sau đó, hãy cho tôi biết nó đã tìm thấy điều gì, bạn đồng ý với điều gì và bạn đã thay đổi điều gì.",
+  "hiveLookAskFocus": "Trên hết, hãy yêu cầu {agents} xem lại những gì bạn vừa làm: {focus}. Sau đó, hãy cho tôi biết nó đã tìm thấy điều gì, bạn đồng ý với điều gì và bạn đã thay đổi điều gì.",
+  "hiveViewOf": "{agent} nghĩ gì",
+  "@hiveViewOf": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveThinking": "{agents}: vẫn đang suy nghĩ",
+  "@hiveThinking": {
+    "placeholders": {
+      "agents": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSee": "Hãy nhìn",
+  "roomSideOpen": "Chi tiết phòng",
+  "roomSideStarted": "Đã bắt đầu {ago}",
+  "@roomSideStarted": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSideTasks": "Nhiệm vụ",
+  "roomSideSaid": "Tin nhắn",
+  "roomSideTime": "thời gian",
+  "roomSpanMinutes": "{minutes} phút",
+  "@roomSpanMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomSpanHours": "{hours} giờ {minutes} phút",
+  "@roomSpanHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomSideSayTo": "Nói chuyện với {agent}",
+  "@roomSideSayTo": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSideFiles": "Hình ảnh và tập tin",
+  "roomSideFolder": "Thư mục làm việc",
+  "roomSideCopyFolder": "Sao chép thư mục làm việc",
+  "roomLiveThinking": "Đang suy nghĩ…",
+  "roomLiveBefore": "Trước: {what}",
+  "@roomLiveBefore": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "roomLatest": "Mới nhất",
+  "roomMadeCount": "{count, plural, =1{1 file} other{{count} files}}",
+  "roomMade": "Kết quả",
+  "roomMadeGone": "Tệp đã biến mất hoặc quá lớn để hiển thị ở đây",
+  "roomMadeNoPreview": "Loại tập tin này không thể được hiển thị ở đây",
+  "hiveNowTitle": "bây giờ",
+  "roomDigestProgress": "Tiến độ",
+  "roomDigestStuck": "Giữ lên",
+  "roomDigestYours": "của bạn",
+  "roomDigestSilent": "{agent} đã im lặng với “{task}” trong {minutes} phút",
+  "@roomDigestSilent": {
+    "placeholders": {
+      "agent": {
+        "type": "String"
+      },
+      "task": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "roomDigestWaits": "“{task}” chờ “{other}”",
+  "@roomDigestWaits": {
+    "placeholders": {
+      "task": {
+        "type": "String"
+      },
+      "other": {
+        "type": "String"
+      }
+    }
+  },
+  "roomChronicleTitle": "Biên niên sử",
+  "roomChronicleGap": "Nhàn rỗi trong {span}",
+  "@roomChronicleGap": {
+    "placeholders": {
+      "span": {
+        "type": "String"
+      }
+    }
+  },
+  "roomChronicleSteps": "{count} bước lên",
+  "@roomChronicleSteps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomChronicleSaid": "{count} tin nhắn",
+  "@roomChronicleSaid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomChronicleMore": "{count} trước đó",
+  "@roomChronicleMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgInRoomToYou": "gửi bạn trong “{room}”",
+  "@hiveMsgInRoomToYou": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgInRoomToAll": "trong “{room}”",
+  "@hiveMsgInRoomToAll": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgOpenedRoom": "đã mở “{room}”",
+  "@hiveMsgOpenedRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgEachAlone": "mỗi cái một mình trong “{room}”",
+  "@hiveMsgEachAlone": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgAssignedInRoom": "được giao nhiệm vụ trong “{room}”",
+  "@hiveMsgAssignedInRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgAnsweredInRoom": "đã trả lời bằng “{room}”",
+  "@hiveMsgAnsweredInRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTookOver": "tiếp quản",
+  "hiveMsgCompletedTask": "hoàn thành",
+  "hiveMsgTaskOffer": "nhiệm vụ miễn phí",
+  "hiveMsgTaskAssigned": "nhiệm vụ được giao",
+  "hiveMsgTaskReminder": "nhắc nhở",
+  "hiveMsgTaskRefusedNote": "Hành động trước đó không được phép; thử cách khác hoặc hỏi",
+  "hiveMsgSynthesize": "tổng hợp",
+  "hiveMsgFinalReview": "xong rồi · xem lại",
+  "hiveMsgFinalReviewBody": "Tất cả các nhiệm vụ được thực hiện. Kiểm tra xem toàn bộ có khớp với nhau không và tóm tắt kết quả.",
+  "hiveMsgNotice": "tin nhắn tổ ong",
+  "hiveMsgEmptyReply": "Làm xong không nói gì",
+  "hiveMsgContextTasks": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "@hiveMsgContextTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgContextNews": "{count, plural, =1{1 update} other{{count} updates}}",
+  "@hiveMsgContextNews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hiveMsgContextRoom": "“{room}”",
+  "@hiveMsgContextRoom": {
+    "placeholders": {
+      "room": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTaskYours": "của bạn",
+  "hiveMsgTaskDoneBy": "được thực hiện bởi {who}",
+  "@hiveMsgTaskDoneBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgTaskDoingBy": "{who} đang hoạt động",
+  "@hiveMsgTaskDoingBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveMsgSessionReset": "Phiên mới đã bắt đầu cho phòng này",
+  "roomSeatActions": "Quản lý {name}",
+  "@roomSeatActions": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomManage": "Quản lý phòng",
+  "roomSeatRename": "Đổi tên",
+  "roomSeatRenameTitle": "Đổi tên {name}",
+  "@roomSeatRenameTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSeatRenameHint": "Nhập tên mới",
+  "roomSeatRenameCaption": "Để trống để khôi phục tên mặc định; tránh khoảng trắng cho @đề cập",
+  "roomSeatRebind": "Gắn lại vào phiên mới",
+  "roomSeatRebindAbout": "Xóa liên kết phiên hiện tại và tiếp tục liên kết phiên mới vào lần tiếp theo",
+  "roomSeatRebindAgent": "Chuyển sang đại lý khác",
+  "roomSeatRebindAgentAbout": "Giữ chỗ này và lịch sử của nó rồi giao nó cho một đại lý trực tuyến khác",
+  "roomSeatRemove": "Loại bỏ khỏi phòng",
+  "roomSeatRemoveTitle": "Xóa {name}?",
+  "@roomSeatRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomSeatRemoveBody": "Mọi nhiệm vụ đang thực hiện mà nó nắm giữ sẽ quay trở lại bảng cho những nhiệm vụ khác. Các tin nhắn trong phòng trước đây và lịch sử trò chuyện của phòng đó đều được lưu giữ.",
+  "roomSeatRemoveConfirm": "Xóa",
+  "roomDelete": "Xóa phòng",
+  "roomDeleteTitle": "Xóa “{title}”?",
+  "@roomDeleteTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDeleteBody": "Thao tác này sẽ dừng hoạt động đang diễn ra trong phòng này và xóa nhật ký thảo luận, bảng nhiệm vụ và tệp đính kèm của phòng. Lịch sử trò chuyện và tệp không gian làm việc của mỗi tổng đài viên đều được lưu giữ. Điều này không thể hoàn tác được.",
+  "roomDeleteConfirm": "Xóa phòng",
+  "hivePairSshNode": "Ghép nối như máy tính",
+  "hivePairSshNodeAbout": "Ghép nối trực tiếp với dịch vụ đại lý của máy chủ này để đồng bộ hóa nhiều thiết bị mà không cần SSH",
+  "hivePairSshNodeDone": "Đã ghép nối {name}",
+  "@hivePairSshNodeDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomAddMember": "Thêm thành viên",
+  "roomAddMemberAction": "Thêm vào phòng",
+  "roomNoMembers": "Không có thành viên tích cực",
+  "roomNoMembersAbout": "Thêm một đại lý để tiếp tục làm việc cùng nhau",
+  "roomSeatConfigure": "Cấu hình thành viên",
+  "roomSeatConfigureAbout": "Điều chỉnh tên, mô hình, nỗ lực lý luận, không gian làm việc và quyền",
+  "roomSeatConfigureTitle": "Định cấu hình {name}",
+  "@roomSeatConfigureTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "roomMemberBackend": "đại lý",
+  "roomMemberBackendHint": "Bạn có thể thêm nhiều phiên bản của cùng một tác nhân với các cấu hình riêng biệt",
+  "roomMemberNameLabel": "Tên hiển thị",
+  "roomMemberNameHint": "Để trống cho tên ô tô",
+  "roomMemberNameInvalidAt": "Tên không được chứa @",
+  "roomMemberModelCustomHint": "Để trống theo mặc định hoặc nhập ID mẫu",
+  "roomMemberModelCustom": "ID mẫu tùy chỉnh",
+  "roomMemberCwdFollowRoom": "Theo dõi thư mục phòng",
+  "roomMemberCwdBrowse": "Duyệt qua",
+  "roomMemberCwdPathHint": "Để trống cho thư mục phòng hoặc nhập đường dẫn",
+  "roomMemberCwdResetNote": "Việc thay đổi không gian làm việc sẽ bắt đầu một phiên mới cho thành viên này trong khi vẫn giữ nguyên bối cảnh phòng.",
+  "roomMemberSave": "Lưu thay đổi",
+  "roomMemberRemoveFromDraft": "Xóa khỏi danh sách",
+  "hiveNewRoomAddAnother": "Thêm một cái khác {name}",
+  "@hiveNewRoomAddAnother": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hiveRoomSeatLimitReached": "Tối đa {count} thành viên mỗi phòng",
+  "@hiveRoomSeatLimitReached": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

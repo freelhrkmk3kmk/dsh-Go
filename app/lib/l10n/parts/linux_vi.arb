@@ -1,0 +1,67 @@
+{
+  "linuxTitle": "Môi trường Linux",
+  "linuxSubtitle": "Chạy gh, Python, git và các công cụ dòng lệnh khác trên điện thoại này",
+  "linuxSwitch": "Bật Linux",
+  "linuxStatus": "Trạng thái",
+  "linuxFirstHint": "Đầu tiên hãy bắt đầu tải xuống hệ thống cơ sở ~3,5 MB (1–2 phút). Sau đó, nó bắt đầu sau vài giây.",
+  "linuxMemoryNote": "Sử dụng ~100 MB+ bộ nhớ bổ sung khi bật. Việc tắt tính năng này sẽ giải phóng bộ nhớ đó và bạn sẽ cần mở lại ứng dụng để bật lại.",
+  "linuxStateOn": "Bật",
+  "linuxStateOff": "Tắt",
+  "linuxStateInstalling": "chuẩn bị sẵn sàng",
+  "linuxStateStopping": "Đang tắt",
+  "linuxStateFailed": "thất bại",
+  "linuxStateUnavailable": "Không có sẵn",
+  "linuxStageDownload": "Đang tải xuống hệ thống cơ sở",
+  "linuxStageDisk": "Chuẩn bị đĩa",
+  "linuxStageBoot": "Bắt đầu",
+  "linuxStageTools": "Công cụ cài đặt",
+  "linuxEngineOffline": "Công cụ trên thiết bị không chạy. Khởi động nó, sau đó bật Linux.",
+  "linuxRequestFailed": "Không thể tiếp cận động cơ. Hãy thử lại sau giây lát.",
+  "linuxRestartRequired": "Linux đã dừng lại. Mở lại ứng dụng để bật lại.",
+  "linuxReopenApp": "Mở lại ứng dụng",
+  "linuxReopenFailed": "Không thể mở lại ứng dụng. Thoát khỏi nó và mở lại.",
+  "linuxErrorWithCode": "Không bật được: {code}",
+  "@linuxErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxReinstall": "Cài đặt lại Linux",
+  "linuxReinstallHint": "Xóa mọi thứ bên trong Linux; bật lại sẽ cài đặt mới",
+  "linuxReinstallAfterRestart": "Linux đã chạy trong phiên này. Thoát và mở lại ứng dụng để cài đặt lại",
+  "linuxReinstallTitle": "Cài đặt lại Linux?",
+  "linuxReinstallBody": "Xóa mọi thứ bên trong Linux: phần mềm đã cài đặt, gói Python, tệp chỉ dành cho Linux và tài khoản đã đăng nhập (như gh). Các tệp trong không gian làm việc trò chuyện luôn được an toàn.\n\n Nút chuyển vẫn tắt; bật lại sẽ tải xuống một bản sao mới.",
+  "linuxRetainedRefused": "Dữ liệu Linux hiện tại không còn tương thích (thường là sau khi cập nhật ứng dụng) và sẽ không tự động bị ghi đè. Nhấn vào “Cài đặt lại Linux” để xóa nó, sau đó bật lại Linux. ({code})",
+  "@linuxRetainedRefused": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxReinstallRestart": "Linux đã chạy trong phiên này nên các tệp của nó có thể vẫn đang được sử dụng. Thoát và mở lại ứng dụng, sau đó nhấn “Cài đặt lại Linux”.",
+  "linuxReinstallFailed": "Không thể cài đặt lại: {code}",
+  "@linuxReinstallFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "linuxProxyTitle": "Proxy mạng",
+  "linuxProxyFooter": "Chỉ áp dụng cho các lệnh bên trong Linux. Gitee, Huawei Cloud và các máy nhân bản khác ở Trung Quốc luôn kết nối trực tiếp.",
+  "linuxProxyMode": "Chế độ",
+  "linuxProxyInherit": "Tương tự như ứng dụng",
+  "linuxProxyDirect": "Không có proxy",
+  "linuxProxyManual": "Hướng dẫn sử dụng",
+  "linuxProxyHttp": "Proxy HTTP",
+  "linuxProxyHttps": "Proxy HTTPS",
+  "linuxProxyNoProxy": "Bỏ qua cho",
+  "linuxProxyUnset": "Chưa đặt",
+  "linuxProxySameAsHttp": "Tương tự như HTTP",
+  "linuxProxyLoopbackNote": "127.0.0.1 có nghĩa là điện thoại này, không phải máy tính của bạn.",
+  "linuxProxyUrlInvalid": "Nhập địa chỉ bắt đầu bằng http:// hoặc https://, chẳng hạn như http://127.0.0.1:7890",
+  "searchKwLinux": "Linux,thiết bị đầu cuối,dòng lệnh,máy ảo,gh,GitHub CLI,python,pip,proxy"
+}

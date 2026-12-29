@@ -1,0 +1,54 @@
+{
+  "selfUpdateTransport": "Lộ trình cài đặt",
+  "selfUpdateSystem": "Cài đặt bình thường (mặc định)",
+  "selfUpdateShizuku": "Shizuku",
+  "selfUpdateAdb": "ADB địa phương",
+  "selfUpdateSecurityNote": "Tất cả các tuyến đều tuân theo chữ ký APK và quy tắc bảo mật hệ thống; quá trình quét vẫn có thể chạy. Root không được hỗ trợ và các tuyến thất bại sẽ không tự động chuyển đổi.",
+  "selfUpdateNativeConfirm": "Chỉ cài đặt các bản cập nhật đã được xác minh cho ứng dụng này và vẫn cần có xác nhận của hệ thống. Việc ủy ​​quyền cho Shizuku không phê duyệt cài đặt và tính năng Điều khiển điện thoại có thể bị tắt.",
+  "selfUpdateAuthorize": "Yêu cầu ủy quyền của Shizuku để cập nhật",
+  "selfUpdateRefresh": "Làm mới trạng thái vận chuyển",
+  "selfUpdateShizukuStatus": "Shizuku: {status}",
+  "selfUpdateReady": "Được ủy quyền",
+  "selfUpdatePermissionRequired": "Cài đặt, khởi động và ủy quyền cho Shizuku trước",
+  "selfUpdateUnsupportedIdentity": "Chỉ hỗ trợ shell UID 2000; root và các danh tính khác không được hỗ trợ",
+  "selfUpdateAdbHint": "Sử dụng tính năng ghép nối gỡ lỗi không dây của điện thoại này và chỉ kết nối khi Cài đặt—không cần bật Điều khiển điện thoại hoặc AI Shell. Mã ghép nối và cổng không bao giờ được lưu hoặc ghi lại.",
+  "selfUpdatePairing": "Mở hướng dẫn ghép nối Android Shell",
+  "selfUpdateAdbPaired": "ADB địa phương được ghép nối",
+  "selfUpdateAdbNotPaired": "ADB địa phương chưa được ghép nối",
+  "selfUpdatePendingTitle": "Xác minh kết quả cài đặt",
+  "selfUpdatePendingMessage": "Quá trình cài đặt có thể vẫn đang chạy (không có tính năng tự động thử lại hoặc chuyển đổi tuyến đường). Kiểm tra lời nhắc của hệ thống, sau đó làm mới trạng thái đã cài đặt.",
+  "selfUpdateUnknownTitle": "Kết quả cài đặt không xác định",
+  "selfUpdateUnknownMessage": "Hết thời gian chờ hoặc ngắt kết nối không có nghĩa là không thành công (không có tính năng tự động thử lại hoặc chuyển đổi tuyến đường). Trước tiên hãy kiểm tra trạng thái cài đặt thực tế.",
+  "selfUpdateReadResult": "Đọc trạng thái cài đặt thực tế",
+  "selfUpdateVerifiedTitle": "Đã xác minh phiên bản đã cài đặt",
+  "selfUpdateVerifiedVersion": "Đã xác minh tại {version} (bản dựng {code}).",
+  "selfUpdateFailedTitle": "Cài đặt chưa hoàn tất",
+  "selfUpdateFailedMessage": "Cài đặt không thành công. Kiểm tra lời nhắc hệ thống và mã lỗi, sau đó chọn lộ trình cài đặt để thử lại.",
+  "selfUpdateErrorCode": "Mã lỗi: {code}",
+  "@selfUpdateShizukuStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "@selfUpdateVerifiedVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      },
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "@selfUpdateErrorCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "selfUpdateEndWaiting": "Kết thúc sự chờ đợi này",
+  "selfUpdateEndWaitingNote": "Chỉ kết thúc chờ đợi khi hệ thống hoàn tất. Thao tác này sẽ xóa trạng thái chờ của chúng tôi mà không hủy cài đặt hệ thống hoặc tự động thử lại; cài đặt lại vẫn cần xác nhận."
+}

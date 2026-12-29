@@ -1,0 +1,63 @@
+{
+  "rootTerminalTitle": "Thiết bị đầu cuối gốc",
+  "rootTerminalRevokedTitle": "Quyền truy cập root đã bị thu hồi",
+  "rootTerminalRevokedBody": "Plugin Root đã bị tắt hoặc xóa hoặc công cụ chuyển sang chế độ an toàn nên mọi quá trình Root đã kết thúc. Bật lại plugin Root để mở lại.",
+  "rootTerminalDenied": "Trình quản lý gốc đã từ chối quyền truy cập",
+  "rootSettingsTitle": "Quyền truy cập gốc",
+  "rootSettingsProviders": "Được mở khóa bởi",
+  "rootSettingsAuthorized": "Cấp gốc",
+  "rootSettingsAuthorizedYes": "Đã được cấp",
+  "rootSettingsAuthorizedNo": "Không được cấp",
+  "rootSettingsAuthorizedDone": "Đã cấp quyền truy cập root",
+  "rootSettingsActivePty": "Chạy thiết bị đầu cuối gốc",
+  "rootSettingsPolicy": "Xác nhận yêu cầu plugin",
+  "rootPolicyAskEveryTime": "Hỏi mọi lúc",
+  "rootPolicyAskForWrites": "Chỉ yêu cầu viết và ra lệnh",
+  "rootPolicyTimedSession": "Đừng yêu cầu 15 phút",
+  "rootPolicyTimedSessionUntil": "Không hỏi cho đến khi {time}; khóa màn hình sẽ kết thúc nó",
+  "@rootPolicyTimedSessionUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "rootSettingsBridge": "Cho phép plugin thực hiện yêu cầu Root",
+  "rootSettingsBridgeHint": "Khi tắt, plugin không thể gửi bất kỳ yêu cầu Root nào. Khi bật, mỗi yêu cầu vẫn được xác nhận như đã đặt ở trên.",
+  "rootSettingsOpenTerminal": "Mở thiết bị đầu cuối gốc",
+  "rootSettingsRevokeAll": "Kết thúc tất cả các tiến trình Root",
+  "rootSettingsRevoked": "Tất cả các quá trình Root đã kết thúc",
+  "rootSettingsFailed": "Chưa vượt qua ({code})",
+  "@rootSettingsFailed": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "rootAuthorizeRiskTitle": "Cấp quyền truy cập DSH Go Root?",
+  "rootAuthorizeRiskBody": "Trình quản lý gốc của bạn sẽ hỏi tiếp theo. Sau khi được cấp, các plugin Root được kích hoạt có thể đọc và ghi các tập tin hệ thống và chạy các lệnh dưới dạng UID 0, vẫn được xác nhận theo cách bạn thiết lập.",
+  "rootAuthorizeRiskAction": "Cho phép root",
+  "rootPolicyRiskTitle": "Nới lỏng xác nhận cho các yêu cầu Root?",
+  "rootPolicyRiskBody": "Một số hành động Root từ plugin sẽ không còn hỏi bạn từng thao tác một nữa. Một sai sót có thể làm hỏng hệ thống hoặc rò rỉ dữ liệu. Bạn có thể chuyển về hỏi mọi lúc bất cứ khi nào bạn muốn.",
+  "rootPolicyRiskAction": "Nới lỏng xác nhận",
+  "rootTerminalRiskTitle": "Mở thiết bị đầu cuối gốc?",
+  "rootTerminalRiskBody": "Đây là thiết bị đầu cuối UID 0 của điện thoại này, bên ngoài bất kỳ hộp cát nào. Mọi lệnh đều tác động trực tiếp lên hệ thống và có thể ngăn điện thoại khởi động.",
+  "rootTerminalRiskAction": "Mở thiết bị đầu cuối gốc",
+  "androidShellRootRiskTitle": "Để AI Shell chạy lệnh bằng Root?",
+  "androidShellRootRiskBody": "Các lệnh mà AI khởi động sẽ chạy dưới dạng UID 0 và có thể thay đổi bất kỳ tệp hệ thống nào. Mỗi người vẫn cần sự xác nhận của bạn; đọc nó trước khi bạn xác nhận.",
+  "androidShellRootRiskAction": "Sử dụng gốc",
+  "selfUpdateRootRiskTitle": "Cài đặt bản cập nhật âm thầm bằng Root?",
+  "selfUpdateRootRiskBody": "Bản cập nhật được kiểm tra chữ ký này sẽ được cài đặt trực tiếp dưới dạng UID 0 mà không cần lời nhắc cài đặt của hệ thống. Trình quản lý gốc của bạn có thể hỏi trước.",
+  "selfUpdateRootRiskAction": "Cài đặt bằng Root",
+  "androidShellRootBackend": "Gốc",
+  "androidShellErrorRootPluginRequired": "Plugin Root đã bị tắt hoặc bị xóa. Bật lại hoặc chuyển về Shizuku/ADB.",
+  "androidShellErrorRootCancelled": "Quyền truy cập root đã bị hủy",
+  "androidShellErrorRootStartFailed": "Kênh Root không bắt đầu; kiểm tra xem trình quản lý gốc có cấp quyền truy cập không",
+  "androidShellRootHint": "Phần phụ trợ Root chạy các lệnh dưới dạng UID 0, mỗi lệnh vẫn được xác nhận; nó chỉ khả dụng khi plugin Root được bật.",
+  "androidShellConnectRoot": "Kết nối kênh gốc",
+  "androidShellRootAvailable": "Đã bật plugin gốc",
+  "selfUpdateRoot": "Gốc",
+  "selfUpdateSecurityNoteRoot": "Mọi tuyến đường đều bị ràng buộc bởi chữ ký và chính sách bảo mật của hệ thống và không có tuyến đường nào hứa hẹn sẽ bỏ qua quá trình quét. Lộ trình Root đến từ plugin Root được kích hoạt; một lỗi không bao giờ tự chuyển tuyến.",
+  "selfUpdateRootHint": "Chỉ cài đặt các bản cập nhật đã được xác minh của ứng dụng này, dưới dạng UID 0. Trình quản lý gốc của bạn có thể yêu cầu quyền truy cập."
+}

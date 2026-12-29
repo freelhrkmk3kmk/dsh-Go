@@ -22,13 +22,14 @@ bool get wordsForIos => !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
 abstract final class AppLocale {
   static const zhCN = Locale('zh', 'CN');
   static const en = Locale('en');
+  static const vi = Locale('vi');
   static const ja = Locale('ja');
   static const ru = Locale('ru');
   static const es = Locale('es');
   static const ko = Locale('ko');
 
   /// Canonical list of all locales the app knows.
-  static const all = [zhCN, en, ja, ru, es, ko];
+  static const all = [vi, zhCN, en, ja, ru, es, ko];
 
   /// Locales MaterialApp offers: generated [L10n] catalogs mapped cleanly so
   /// `zh` keeps `zh_CN` (keeping CJK glyphs Chinese on non-Chinese systems,
@@ -38,8 +39,8 @@ abstract final class AppLocale {
       if (L10n.delegate.isSupported(l)) l,
   ]);
 
-  static Locale _locale = zhCN;
-  static L10n _l10n = lookup(zhCN);
+  static Locale _locale = vi;
+  static L10n _l10n = lookup(vi);
 
   /// The locale in use (zh_CN until the app resolves one; tests keep it).
   static Locale get current => _locale;
@@ -54,6 +55,7 @@ abstract final class AppLocale {
   static L10n get l10n => _l10n;
 
   static Locale? _match(Locale locale) => switch (locale.languageCode) {
+    'vi' => vi,
     'zh' => zhCN,
     'en' => en,
     'ja' => ja,

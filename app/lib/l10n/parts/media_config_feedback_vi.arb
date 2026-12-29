@@ -1,0 +1,39 @@
+{
+  "mediaConfigKeySaved": "Đã lưu · chưa được xác minh",
+  "mediaConfigKeyUnknown": "Trạng thái không có sẵn",
+  "mediaConfigKeyNote": "Trạng thái chính đến từ máy chủ. Việc lưu không xác minh thông tin xác thực hoặc quyền truy cập mô hình của bạn.",
+  "mediaConfigConsumers": "Người sử dụng: {services}. Việc thay đổi hoặc xóa khóa này sẽ ảnh hưởng đến tất cả các khóa này và các tiện ích tích hợp máy chủ khác cũng có thể sử dụng khóa này.",
+  "mediaConfigCheck": "Kiểm tra cấu hình đã lưu",
+  "mediaConfigCheckNote": "Chỉ kiểm tra cấu hình cục bộ của bạn—không có cuộc gọi mạng hoặc cước phí.\n\n Không xác minh khóa, kết nối, số dư, quyền truy cập mô hình hoặc khu vực; chủ nhà có tiếng nói cuối cùng.",
+  "mediaConfigCheckReady": "Không tìm thấy vấn đề cấu hình cục bộ",
+  "mediaConfigCheckMissingKey": "Máy chủ chưa báo cáo khóa đã lưu.",
+  "mediaConfigCheckModels": "Không có mô hình nào được chọn hoặc một số bị thiếu trong danh mục hoặc sử dụng giao thức khác.",
+  "mediaConfigCheckDisabled": "Dịch vụ này đã bị tắt.",
+  "mediaConfigUrlInvalid": "Nhập gốc API HTTPS có máy chủ—không có thông tin xác thực, thông số truy vấn, đoạn hoặc dấu cách.",
+  "mediaConfigUrlEndpoint": "Điều này trông giống như một điểm cuối đầy đủ. Chỉ nhập API gốc—máy chủ sẽ bổ sung phần còn lại.",
+  "mediaConfigUrlRoot": "Giao thức này chỉ cần nguồn gốc (https://host), không có đường dẫn API.",
+  "mediaConfigUrlHint": "Nhập gốc API, không phải điểm cuối thế hệ. Giữ tiền tố cho các API tương thích với OpenAI (ví dụ: /v1).",
+  "mediaConfigPreview": "Tạo bản xem trước yêu cầu",
+  "mediaConfigPreviewNote": "Chỉ hiển thị yêu cầu tạo/tạo (chỉnh sửa và kiểm tra trạng thái có thể sử dụng các đường dẫn khác). Không xác nhận kết nối hoặc chấp nhận máy chủ.",
+  "mediaConfigPreviewUnavailable": "Đường dẫn yêu cầu không có trong danh mục máy chủ này.",
+  "mediaConfigTargetTitle": "Tái sử dụng khóa ở một mục tiêu khác?",
+  "mediaConfigTargetBody": "Mục tiêu sẽ thay đổi từ {before} thành {after} và các yêu cầu trong tương lai có thể gửi khóa của bạn đến đó.\n\n Chỉ tiếp tục nếu bạn tin tưởng nó; máy chủ vẫn xác nhận thay đổi này.",
+  "mediaConfigTargetConfirm": "Tin tưởng mục tiêu và tiếp tục",
+  "@mediaConfigConsumers": {
+    "placeholders": {
+      "services": {
+        "type": "String"
+      }
+    }
+  },
+  "@mediaConfigTargetBody": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  }
+}

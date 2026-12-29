@@ -1,0 +1,83 @@
+{
+  "phoneModeTitle": "Cách DSH xác nhận",
+  "phoneModeMessage": "Bạn có thể thay đổi điều này trong Cài đặt bất cứ lúc nào",
+  "phoneModeAsk": "Hỏi tôi ở các bước chính",
+  "phoneModeAskHint": "Trước một ứng dụng mới, gửi, xóa hoặc thanh toán",
+  "phoneModeAuto": "Hoàn toàn tự động",
+  "phoneModeAutoHint": "Không bao giờ hỏi, không bao giờ ngắt lời",
+  "phoneModeAutoNoteTitle": "Những thứ này ở lại với bạn",
+  "phoneModeAutoNote": "Các trang cài đặt hệ thống và quyền, mật khẩu và mã xác minh cũng như chính DSH Go luôn ở bên bạn. Các ứng dụng ngân hàng và thanh toán bị giới hạn theo mặc định; bạn có thể thay đổi điều đó trong Cài đặt.",
+  "phoneModeAutoUnlockNote": "Để cho phép AI xử lý cài đặt hệ thống, mật khẩu và những thứ tương tự, hãy bật tính năng này trong Cài đặt > Điều khiển điện thoại > Giới hạn nâng cao.",
+  "phoneModeConfirmAuto": "Đi hoàn toàn tự động",
+  "phoneYoursTitle": "Những thứ này ở lại với bạn",
+  "phoneYoursSystem": "Trang cài đặt hệ thống và quyền",
+  "phoneYoursSecrets": "Mật khẩu và mã xác minh",
+  "phoneYoursOwnApp": "DSH Tự đi",
+  "phoneYoursDenyList": "Ứng dụng được đặt thành Hands off trong quy tắc ứng dụng, ngân hàng và thanh toán theo mặc định",
+  "phoneUnlockTitle": "Giới hạn nâng",
+  "phoneUnlockSubtitle": "Hãy để AI làm những việc của bạn theo mặc định",
+  "phoneUnlockSystem": "Cài đặt hệ thống",
+  "phoneUnlockSystemHint": "Quyền, trình cài đặt, trung tâm bảo mật, thông báo",
+  "phoneUnlockSecrets": "Mật khẩu và mã",
+  "phoneUnlockSecretsHint": "Điền mật khẩu, mã xác minh và mã thanh toán",
+  "phoneUnlockOwnApp": "DSH Tự đi",
+  "phoneUnlockOwnAppHint": "Đọc và mở màn hình của DSH Go",
+  "phoneUnlockBusy": "Không thể bật khi tác vụ đang chạy",
+  "phoneUnlockFootnote": "Một khi đã xảy ra, hậu quả là của bạn. Chỉ bật khi cần và tắt khi hoàn tất.",
+  "phoneUnlockBanks": "Ứng dụng ngân hàng và thanh toán",
+  "phoneUnlockBanksHint": "Thay đổi trong quy tắc ứng dụng",
+  "phoneUnlockNone": "không bật",
+  "phoneUnlockCount": "{count, plural, =1{1 on} other{{count} on}}",
+  "@phoneUnlockCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "phoneUnlockedBadge": "Giới hạn được dỡ bỏ",
+  "phoneUnlockConfirmSystemTitle": "Để AI vận hành cài đặt hệ thống?",
+  "phoneUnlockConfirmSecretsTitle": "Để AI điền mật khẩu và mã số?",
+  "phoneUnlockConfirmOwnAppTitle": "Để AI tự đọc DSH Go?",
+  "phoneUnlockCanTitle": "Sau khi bật, AI có thể",
+  "phoneUnlockRiskTitle": "Điều gì có thể xảy ra sai sót",
+  "phoneUnlockDisclaimerTitle": "Tuyên bố miễn trừ trách nhiệm",
+  "phoneUnlockSystemCan1": "Mở và thay đổi cài đặt hệ thống, bao gồm quyền, khả năng truy cập và tùy chọn nhà phát triển",
+  "phoneUnlockSystemCan2": "Cài đặt, cập nhật hoặc gỡ cài đặt ứng dụng trong trình cài đặt",
+  "phoneUnlockSystemCan3": "Nhấn vào trung tâm bảo mật và bóng thông báo, bao gồm các nút trên thông báo",
+  "phoneUnlockSystemRisk1": "Các hướng dẫn độc hại trong trang web, tin nhắn hoặc tệp có thể khiến AI tắt tính năng bảo vệ, cấp quyền cho ứng dụng khác hoặc cài đặt ứng dụng",
+  "phoneUnlockSystemRisk2": "Cài đặt mạng, tài khoản hoặc bảo mật bị thay đổi do nhầm lẫn là của bạn để khôi phục",
+  "phoneUnlockSecretsCan1": "Nhập vào các trường mật khẩu, mã xác minh và mã thanh toán",
+  "phoneUnlockSecretsCan2": "Sử dụng mã mà nó thấy trong cuộc trò chuyện, tin nhắn hoặc thông báo để đăng nhập hoặc xác minh",
+  "phoneUnlockSecretsCan3": "Nhật ký hành động hiển thị •··· và không bao giờ hiển thị nội dung đã nhập",
+  "phoneUnlockSecretsRisk1": "Các hướng dẫn độc hại có thể khiến AI nhập mã ở nơi khác, cho phép ai đó vào tài khoản của bạn",
+  "phoneUnlockSecretsRisk2": "Nó có thể hoàn thành một khoản thanh toán hoặc chuyển khoản mà bạn không có ý định",
+  "phoneUnlockOwnAppCan1": "Mở các trang của DSH Go; chạm và gõ vẫn bị chặn",
+  "phoneUnlockOwnAppCan2": "Đọc các cuộc hội thoại và cài đặt trên màn hình của DSH Go",
+  "phoneUnlockOwnAppRisk1": "Văn bản trên những màn hình này có thể mang những hướng dẫn đánh lừa AI",
+  "phoneUnlockOwnAppRisk2": "Nội dung trên các màn hình này được gửi đến mô hình",
+  "phoneUnlockDisclaimer1": "Sau khi bật, AI có thể thực hiện những việc trên mà không cần ai xác nhận.",
+  "phoneUnlockDisclaimer2": "AI có thể bị đánh lừa bởi nội dung trên trang web, tin nhắn hoặc tệp.",
+  "phoneUnlockDisclaimer3": "Bất kỳ tổn thất nào xảy ra đối với tài khoản, tiền bạc, dữ liệu hoặc thiết bị của bạn đều thuộc trách nhiệm của bạn. DSH Go và các nhà phát triển của nó không chịu trách nhiệm pháp lý.",
+  "phoneUnlockDisclaimer4": "Chỉ bật nó khi bạn cần và tắt khi bạn hoàn tất.",
+  "phoneUnlockDisclaimer5": "Chúng tôi khuyên bạn không nên bật tính năng này cho thiết bị chứa thông tin thanh toán hoặc ngân hàng.",
+  "phoneUnlockHold": "Tôi hiểu rủi ro, bật",
+  "phoneUnlockHoldHint": "Nhấn và giữ trong khoảng 1,5 giây",
+  "phoneUnlockOnNotice": "“{name}” đang bật",
+  "@phoneUnlockOnNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneUnlockOffNotice": "“{name}” tắt",
+  "@phoneUnlockOffNotice": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "searchKwPhoneUnlock": "nâng giới hạn,mở khóa,mật khẩu,mã,cài đặt hệ thống,chính nó,rủi ro,tuyên bố từ chối trách nhiệm"
+}

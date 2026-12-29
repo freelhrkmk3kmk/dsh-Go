@@ -1,0 +1,383 @@
+{
+  "agentBackendGroup": "Động cơ đại lý",
+  "agentBackendDsh": "DSH",
+  "agentBackendDshSubtitle": "Được tích hợp vào DSH Go",
+  "agentBackendDetecting": "Đang tìm kiếm đại lý trên máy chủ này…",
+  "agentBackendReady": "Sẵn sàng",
+  "agentBackendNeedsLogin": "Cần đăng nhập",
+  "agentBackendNotInstalled": "Chưa được cài đặt",
+  "agentBackendInstallComponent": "Nhấn để cài đặt",
+  "agentBackendInstalling": "Đang cài đặt…",
+  "agentBackendInstallFailed": "Cài đặt không thành công: {detail}",
+  "@agentBackendInstallFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendInstalled": "{name} đã sẵn sàng",
+  "@agentBackendInstalled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendStale": "lỗi thời",
+  "agentBackendAcp": "ACP",
+  "agentBackendHowToInstall": "Cài đặt {name} trên máy chủ này",
+  "@agentBackendHowToInstall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendLoginHint": "{name} chưa đăng nhập. Chạy ứng dụng này một lần trên máy chủ để đăng nhập hoặc làm theo lời nhắc của nó sau khi bạn bắt đầu trò chuyện.",
+  "@agentBackendLoginHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendBusy": "Vẫn đang xử lý tin nhắn cuối cùng; gửi khi nó kết thúc",
+  "agentBackendOffline": "Mất kết nối với máy chủ; kết nối lại",
+  "agentBackendStarting": "Bắt đầu {name}…",
+  "@agentBackendStarting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendRunning": "Đang chạy",
+  "agentBackendPlaceholder": "Lời nhắn {name}…",
+  "@agentBackendPlaceholder": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendEmptyHint": "{name} chạy cuộc trò chuyện này trên máy chủ và tiếp tục nếu bạn rời đi.",
+  "@agentBackendEmptyHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendHistory": "Các phiên trước",
+  "agentBackendHistoryTitle": "{name} phiên",
+  "@agentBackendHistoryTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBackendHistoryEmpty": "Chưa có phiên nào để tiếp tục",
+  "agentBackendHistoryFailed": "Không thể đọc các phiên trước đây",
+  "agentBackendDetectFailed": "Không thể kiểm tra; nhấn để thử lại",
+  "agentBackendMore": "Thêm đại lý",
+  "agentBackendUseAnyway": "Vẫn sử dụng",
+  "agentOpenTooMany": "Máy chủ đang chạy nhiều phiên tác nhân nhất có thể; kết thúc cái đầu tiên",
+  "agentOpenNotInstalled": "{name} chưa được cài đặt trên máy chủ; cài đặt nó và thử lại",
+  "@agentOpenNotInstalled": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentOpenSignIn": "{name} chưa đăng nhập; đăng nhập và thử lại",
+  "@agentOpenSignIn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentOpenTimeout": "Người chủ trì chưa trả lời; thử lại sau giây lát",
+  "agentSubmitUnsure": "Không chắc chắn tin nhắn này đã được thông qua. Kiểm tra cuộc trò chuyện trước khi gửi lại",
+  "agentProvidersNone": "Chưa có dịch vụ mô hình nào được kết nối",
+  "agentProvidersReadyCount": "{count} dịch vụ được kết nối",
+  "@agentProvidersReadyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentProvidersConnected": "Đã kết nối",
+  "agentProvidersAccounts": "Đăng nhập bằng tài khoản",
+  "agentProvidersPlan": "Sử dụng gói bạn đã thanh toán, không có hóa đơn riêng cho mỗi lần sử dụng",
+  "agentProvidersKeys": "Sử dụng khóa API",
+  "agentProvidersAll": "Tất cả các nhà cung cấp ({count})",
+  "@agentProvidersAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentProvidersCustom": "Điểm cuối tùy chỉnh",
+  "agentProvidersCustomHint": "URL và khóa dành cho dịch vụ sử dụng OpenAI hoặc API Anthropic",
+  "agentProvidersNote": "Thông tin đăng nhập và khóa vẫn ở trên máy chủ và áp dụng cho các cuộc trò chuyện mới",
+  "agentProvidersViaAccount": "Tài khoản",
+  "agentProvidersViaHost": "Thiết lập trên máy chủ",
+  "agentProvidersFromHost": "Từ {source} trên máy chủ",
+  "@agentProvidersFromHost": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProvidersDisconnectTitle": "Ngắt kết nối {name}?",
+  "@agentProvidersDisconnectTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProvidersDisconnectBody": "Thông tin đăng nhập hoặc khóa mà máy chủ lưu cho nó sẽ bị xóa.",
+  "agentProvidersUnavailable": "Không thể đọc thông tin đăng nhập của {name}; cài đặt hoặc cập nhật nó trên trang Đại lý trước",
+  "@agentProvidersUnavailable": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderLoginTitle": "Kết nối {name}",
+  "@agentProviderLoginTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderStarting": "Đang chuẩn bị…",
+  "agentProviderWorking": "Đang làm việc…",
+  "agentProviderOpen": "Mở trang đăng nhập",
+  "agentProviderDeviceHint": "Mở trang đăng nhập và nhập mã này",
+  "agentProviderBrowserHint": "Đăng nhập xong trên trình duyệt rồi quay lại",
+  "agentProviderPasteHint": "Sau khi đăng nhập, hãy dán địa chỉ vào thanh địa chỉ của trình duyệt hoặc mã mà trang hiển thị tại đây",
+  "agentProviderDone": "{name} đã kết nối",
+  "@agentProviderDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentProviderFailed": "Không thể kết nối",
+  "agentEndpointsTitle": "Điểm cuối tùy chỉnh",
+  "agentEndpointsSaved": "Điểm cuối đã lưu",
+  "agentEndpointsAdd": "Thêm điểm cuối",
+  "agentEndpointsEdit": "Chỉnh sửa điểm cuối",
+  "agentEndpointsHint": "Một dịch vụ nói OpenAI hoặc API Anthropic: URL, tên khóa và tên mô hình của nó",
+  "agentEndpointsNote": "Sau khi lưu, các mô hình của nó sẽ xuất hiện trong danh sách mô hình của cuộc trò chuyện mới",
+  "agentEndpointName": "Tên",
+  "agentEndpointProtocol": "loại API",
+  "agentEndpointModels": "Người mẫu",
+  "agentEndpointModelsHint": "Tên mô hình từ tài liệu của nhà cung cấp; ngăn cách một số bằng dấu phẩy",
+  "agentEndpointModelsMissing": "Nhập ít nhất một tên mẫu máy",
+  "agentEndpointSaved": "Đã lưu {name}",
+  "@agentEndpointSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsTitle": "Kênh mô hình",
+  "modelChannelsSubtitle": "Nhập khóa một lần; mọi đại lý có thể sử dụng nó đều chia sẻ nó",
+  "modelChannelsOf": "Các kênh mô hình của {name}",
+  "@modelChannelsOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsOneHint": "Các cuộc trò chuyện mới chạy trên tài khoản hoặc trên một kênh bên dưới",
+  "modelChannelsManyHint": "Một số kênh cùng một lúc; chọn người mẫu trong cuộc trò chuyện",
+  "modelChannelsKeys": "kênh API",
+  "modelChannelsAdd": "Thêm kênh",
+  "modelChannelsAddHint": "Khóa của nhà cung cấp hoặc điểm cuối và khóa của riêng bạn",
+  "modelChannelsUnused": "Chưa có đại lý nào sử dụng nó",
+  "modelChannelsAccounts": "Mỗi đại lý chạy trên cái gì",
+  "modelChannelsAccountsNote": "Thông tin đăng nhập tài khoản thuộc về mỗi đại lý và không thể chia sẻ; nhấn để đăng nhập hoặc chuyển đổi.",
+  "modelChannelsAccount": "Đăng nhập tài khoản",
+  "modelChannelsAll": "Quản lý tất cả các kênh",
+  "modelChannelsDshHint": "Các kênh và đăng ký riêng của DSH",
+  "modelChannelsRunsOn": "Chạy trên {name}",
+  "@modelChannelsRunsOn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelsCount": "{count} kênh",
+  "@modelChannelsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelsLoadFailed": "Không thể đọc các kênh mô hình",
+  "modelChannelsUnsupported": "Máy chủ này chưa hỗ trợ các kênh mô hình; cập nhật nó trước",
+  "modelChannelAddresses": "Địa chỉ",
+  "modelChannelOfficial": "địa chỉ chính thức",
+  "modelChannelGeminiUrlHint": "Để trống cho địa chỉ của chính Google",
+  "modelChannelKeyKeep": "Để trống để giữ khóa hiện tại ({tail}); một cái mới đến với mọi đại lý sử dụng nó",
+  "@modelChannelKeyKeep": {
+    "placeholders": {
+      "tail": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelUsers": "Ai sử dụng nó",
+  "modelChannelNoUsers": "Như đã điền, chưa có đại lý nào có thể sử dụng kênh này",
+  "modelChannelSwitches": "Đã bật, các cuộc trò chuyện mới của nó sẽ chạy trên kênh này",
+  "modelChannelDshNote": "DSH giữ phím riêng: để bật cái này thì gõ lại phím trên trước",
+  "modelChannelDshNeedsKey": "Gõ key lần nữa để đưa cho DSH",
+  "modelChannelGiveFailed": "Đã lưu nhưng không đưa được cho {names}",
+  "@modelChannelGiveFailed": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelModelsWait": "Được liệt kê tự động khi có địa chỉ và khóa",
+  "modelChannelModelsFound": "Đã tìm thấy mô hình {count}. Nhấn Chọn để chọn những cái sẽ sử dụng",
+  "@modelChannelModelsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelModelsChoose": "chọn",
+  "modelChannelModelsUse": "Hãy sử dụng những cái này {count}",
+  "@modelChannelModelsUse": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelChannelModelsDefaultHint": "Loại sáng là mẫu mặc định. Nhấn vào cái khác để thay đổi nó",
+  "modelChannelModelsManual": "Không thể liệt kê các model ({reason}). Nhập tên của họ, phân tách bằng dấu phẩy",
+  "@modelChannelModelsManual": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "modelChannelModelsPick": "Chọn các mô hình để sử dụng",
+  "modelChannelRemove": "Xóa kênh",
+  "modelChannelRemoveBody": "Nó được lấy lại từ mọi tác nhân sử dụng nó; họ quay lại đăng nhập tài khoản của họ.",
+  "agentSettingsChannels": "Kênh mô hình",
+  "agentOpenGone": "Máy chủ không còn phiên này nữa; bắt đầu cuộc trò chuyện mới",
+  "agentSessionEnded": "Phiên này đã dừng trên máy chủ; tin nhắn tiếp theo của bạn sẽ chọn lại",
+  "agentOpeningSession": "Khai mạc phiên họp",
+  "agentAsleep": "đang ngủ",
+  "agentWaking": "Thức dậy",
+  "agentLoginTitle": "Đăng nhập vào {name}",
+  "@agentLoginTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginChecking": "Đang kiểm tra đăng nhập…",
+  "agentLoginSignedIn": "{name} đã đăng nhập trên máy chủ này",
+  "@agentLoginSignedIn": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginStarting": "Đang nhận mã đăng nhập…",
+  "agentLoginEnterCode": "Đăng nhập vào trình duyệt của bạn, sau đó nhập mã này",
+  "agentLoginTapToCopy": "Nhấn để sao chép",
+  "agentLoginOpenPage": "Mở trang đăng nhập",
+  "agentLoginOnHost": "{name} đăng nhập vào máy chủ: chạy lệnh này trong thiết bị đầu cuối ở đó.",
+  "@agentLoginOnHost": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentLoginBusy": "Một lần đăng nhập khác vẫn chưa hoàn tất",
+  "agentLoginExpired": "Mã đã hết hạn. Hãy thử lại.",
+  "agentLoginFailed": "Đăng nhập không thành công",
+  "agentBackendChecking": "Đang kiểm tra…",
+  "agentBackendBroken": "Kiểm tra không thành công",
+  "agentBackendNeedsComponent": "Đã tìm thấy CLI · cần thành phần",
+  "agentScanRescan": "Quét lại",
+  "agentScanRescanning": "Đang quét…",
+  "agentScanCliGroup": "CLI và đường dẫn",
+  "agentScanExecutablePath": "Đường dẫn thực thi",
+  "agentScanSourceOverride": "Đường dẫn tùy chỉnh",
+  "agentScanSourceEnv": "Môi trường",
+  "agentScanSourceNative": "Cài đặt gốc",
+  "agentScanOffPathTag": "Đường dẫn tắt",
+  "agentScanOffPathHint": "Được tìm thấy trong thư mục công cụ tiêu chuẩn bên ngoài PATH thiết bị đầu cuối của bạn. DSH Go vẫn có thể chạy trực tiếp.",
+  "agentScanNeedsComponentHint": "{name} CLI đã được cài đặt; cài đặt thành phần thời gian chạy để sử dụng nó trong DSH Go.",
+  "@agentScanNeedsComponentHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentScanInstallComponent": "Cài đặt thành phần",
+  "agentScanBrokenFallback": "Đã tìm thấy tệp nhị phân nhưng việc kiểm tra nó không thành công. Hãy thử quét lại hoặc đặt đường dẫn thực thi bên dưới.",
+  "agentScanCustomPath": "Đường dẫn CLI tùy chỉnh",
+  "agentScanAutoDetect": "Tự động phát hiện",
+  "agentScanCustomPathHint": "Nhập đường dẫn đầy đủ đến tệp thực thi. Để trống để khôi phục tính năng tự động phát hiện.",
+  "agentScanBrowseFile": "Duyệt qua",
+  "agentScanSaveAndCheck": "Lưu và kiểm tra",
+  "agentScanResetAuto": "Đặt lại để tự động phát hiện",
+  "agentScanPathSaved": "Đã cập nhật đường dẫn CLI",
+  "agentScanPathReset": "Đã khôi phục tính năng tự động phát hiện",
+  "agentScanManualConfig": "Định cấu hình đường dẫn động cơ",
+  "agentScanManualConfigHint": "Đặt đường dẫn thực thi trên máy chủ này cho Claude, Codex, v.v.",
+  "agentWslTitle": "WSL",
+  "agentWslScanToggle": "Quét CLI trong WSL",
+  "agentWslNoAutoWake": "Chỉ các bản phân phối đang chạy mới được quét. Các bản phân phối đang ngủ hiển thị ảnh chụp nhanh cuối cùng của chúng và sẽ không tự động được đánh thức.",
+  "agentWslRunning": "Đang chạy",
+  "agentWslAsleep": "Đang ngủ · được lưu vào bộ nhớ đệm",
+  "agentWslNoClis": "Không tìm thấy CLI đại lý",
+  "agentWslNoDistros": "Không tìm thấy bản phân phối WSL nào",
+  "agentWslFoundIn": "Tìm thấy trong WSL",
+  "agentWslToggleFailed": "Không thể cập nhật quét WSL: {detail}",
+  "@agentWslToggleFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentStartupTitle": "Tác nhân khởi động mặc định",
+  "agentStartupSubtitle": "Công cụ đã mở khi khởi chạy ứng dụng",
+  "agentStartupNote": "Được lưu trên mỗi máy chủ. Chuyển đổi cuộc trò chuyện hoặc mở lịch sử sẽ không ghi đè lên điều này.",
+  "agentStartupLastUsed": "Theo dõi lần sử dụng gần đây nhất",
+  "agentStartupLastUsedSubtitle": "Mở lại bất kỳ công cụ nào bạn sử dụng lần cuối",
+  "agentStartupUnavailable": "Hiện chưa được phát hiện"
+}

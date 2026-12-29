@@ -1,0 +1,2243 @@
+{
+  "tavernTitle": "quán rượu",
+  "tavernImport": "Nhập khẩu",
+  "tavernEmptyTitle": "Chưa có nhân vật nào",
+  "tavernEmptyMessage": "Nhập thẻ nhân vật hoặc chuyển cuộc trò chuyện từ DeepSeek",
+  "tavernContinue": "Tiếp tục",
+  "tavernCharacters": "nhân vật",
+  "tavernImported": "Đã nhập “{name}”",
+  "@tavernImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportLorebook": "Đây là sách truyền thuyết, không phải thẻ nhân vật",
+  "tavernImportFailed": "Không thể đọc thẻ này",
+  "tavernCharacterGone": "Nhân vật này đã biến mất",
+  "tavernDeleteCharacter": "Xóa ký tự",
+  "tavernDeleteCharacterTitle": "Xóa “{name}”?",
+  "@tavernDeleteCharacterTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDeleteCharacterMessage": "Các cuộc trò chuyện của nó cũng bị xóa.",
+  "tavernGreeting": "Lời chào",
+  "tavernGreetingOf": "Chào {index}/{count}",
+  "@tavernGreetingOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStart": "Bắt đầu",
+  "tavernContinueLast": "Tiếp tục nơi bạn đã dừng lại",
+  "tavernStartNew": "Cuộc trò chuyện mới từ lời chào này",
+  "tavernChats": "Trò chuyện",
+  "tavernMessageCount": "{count, plural, =1{1 message} other{{count} messages}}",
+  "@tavernMessageCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernCreatorNotes": "Ghi chú của người sáng tạo",
+  "tavernDefinition": "Định nghĩa",
+  "tavernComposerHint": "Hãy nói điều gì đó với {name}…",
+  "@tavernComposerHint": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReplying": "Đang trả lời…",
+  "tavernReady": "Sẵn sàng",
+  "tavernPreviewStatus": "Xem trước · câu trả lời mẫu",
+  "tavernRegenerate": "tái sinh",
+  "tavernContinueReply": "Tiếp tục viết",
+  "tavernDeleteFrom": "Xóa cái này và mọi thứ sau đó",
+  "tavernPrevious": "Trả lời trước",
+  "tavernNext": "Trả lời tiếp theo",
+  "tavernErrorNoKey": "Trước tiên, hãy thiết lập mô hình trong cài đặt Tavern: khóa API DeepSeek hoặc kênh của riêng bạn",
+  "tavernKeyMissing": "Chưa có mô hình nào: thêm khóa DeepSeek hoặc kênh",
+  "tavernKeyMissingAction": "thiết lập",
+  "tavernErrorBadKey": "Khóa API bị từ chối; kiểm tra nó trong Cài đặt",
+  "tavernErrorBusy": "Người mẫu đang bận; thử lại sau giây lát",
+  "tavernErrorNetwork": "Không thể kết nối; kiểm tra mạng và thử lại",
+  "tavernErrorTooLong": "Cuộc trò chuyện dài hơn bối cảnh của mô hình",
+  "tavernCutShort": "Đạt giới hạn trả lời. Nhấn vào Tiếp tục hoặc tăng giới hạn trong cài đặt trước của cuộc trò chuyện này.",
+  "tavernFiltered": "Bộ lọc nội dung đã dừng một phần câu trả lời này.",
+  "tavernErrorBalance": "Số dư DeepSeek của bạn quá thấp. Hãy nạp tiền rồi thử lại",
+  "tavernErrorParameters": "Mô hình không chấp nhận các tham số của yêu cầu này",
+  "tavernErrorParametersDetail": "Mô hình không chấp nhận tham số của yêu cầu này: {detail}",
+  "@tavernErrorParametersDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernErrorDetail": "Đã xảy ra lỗi: {detail}",
+  "@tavernErrorDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSettings": "Cài đặt quán rượu",
+  "tavernSettingsModel": "người mẫu",
+  "tavernModelFlash": "đèn flash",
+  "tavernModelPro": "V4 Pro",
+  "tavernThinking": "suy nghĩ",
+  "tavernThinkingSubtitle": "Hãy suy nghĩ trước khi trả lời",
+  "tavernApiKey": "Khóa API DeepSeek",
+  "tavernApiKeySet": "Đặt",
+  "tavernApiKeyMissing": "Chưa đặt",
+  "tavernDeleteChat": "Xóa cuộc trò chuyện",
+  "tavernDeleteChatTitle": "Xóa cuộc trò chuyện này?",
+  "tavernDeleteChatMessage": "Nó không thể được mang trở lại.",
+  "tavernDeleteFromTitle": "{count, plural, =1{Delete this message?} other{Delete these {count} messages?}}",
+  "@tavernDeleteFromTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteFromMessage": "Xóa tin nhắn này thông qua tin nhắn mới nhất, bao gồm cả các lựa chọn thay thế và các nhánh. Không thể hoàn tác.",
+  "tavernSwitchedBranch": "Đã chuyển sang chi nhánh khác",
+  "tavernUndo": "Hoàn tác",
+  "tavernSettingsDisplay": "Hiển thị",
+  "tavernPresets": "cài đặt trước",
+  "tavernPresetImport": "Nhập giá trị đặt trước",
+  "tavernPresetStDefault": "SillyTavern mặc định",
+  "tavernPresetStDefaultNote": "Được sử dụng khi không có cài đặt trước nào được chọn",
+  "tavernPresetDefault": "Mặc định",
+  "tavernPresetSetDefault": "Đặt làm mặc định",
+  "tavernPresetUnsetDefault": "Ngừng sử dụng làm mặc định",
+  "tavernPresetExport": "Xuất giá trị đặt trước",
+  "tavernPresetDelete": "Xóa giá trị đặt trước",
+  "tavernPresetDeleteTitle": "Xóa cài đặt trước “{name}”?",
+  "@tavernPresetDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetDeleteMessage": "Các cuộc trò chuyện sử dụng nó sẽ chuyển sang cài đặt trước mặc định. Nó không thể được mang trở lại.",
+  "tavernPresetImported": "Đã nhập “{name}”",
+  "@tavernPresetImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetImportedWithIssues": "Đã nhập “{name}”, với ghi chú {count}",
+  "@tavernPresetImportedWithIssues": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPresetImportFailed": "Không thể nhập: {reason}",
+  "@tavernPresetImportFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetNotText": "Tệp này không phải là văn bản",
+  "tavernPresetsEmptyMessage": "Nhập các JSON cài sẵn SillyTavern hoặc gói chia sẻ dsh-preset-enhance.",
+  "tavernPresetEnvelope": "Gói chia sẻ",
+  "tavernPresetCount": "{count}",
+  "tavernRegex": "Biểu thức chính quy",
+  "tavernRegexImport": "Nhập biểu thức chính quy",
+  "tavernRegexOn": "Bật",
+  "tavernRegexOff": "Tắt",
+  "tavernRegexEnable": "Bật",
+  "tavernRegexDisable": "Tắt",
+  "tavernRegexExport": "Xuất biểu thức chính quy",
+  "tavernRegexDelete": "Xóa biểu thức chính quy",
+  "tavernRegexDeleteTitle": "Xóa biểu thức chính quy “{name}”?",
+  "@tavernRegexDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRegexImported": "Đã nhập tập lệnh biểu thức chính quy {count}",
+  "@tavernRegexImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRegexIncompatible": "Không thể chạy ở đây; bỏ qua",
+  "tavernRegexEmpty": "Chưa có biểu thức chính quy toàn cầu",
+  "tavernRegexEmptyMessage": "Regex JSON được xuất từ SillyTavern, có thể nhập một tập lệnh hoặc danh sách.",
+  "tavernRegexUnnamed": "Không có tiêu đề",
+  "tavernRegexCount": "{count}",
+  "tavernLorebooks": "Sách truyền thuyết",
+  "tavernLorebookImport": "Nhập sách truyền thuyết",
+  "tavernLorebookGlobal": "Toàn cầu",
+  "tavernLorebookBindGlobal": "Sử dụng trong mọi cuộc trò chuyện",
+  "tavernLorebookUnbindGlobal": "Ngừng sử dụng trong mọi cuộc trò chuyện",
+  "tavernLorebookExport": "Xuất sách truyền thuyết",
+  "tavernLorebookDelete": "Xóa sách truyền thuyết",
+  "tavernLorebookDeleteTitle": "Xóa cuốn sách truyền thuyết “{name}”?",
+  "@tavernLorebookDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookDeleteMessage": "Bất cứ nơi nào nó bị ràng buộc, nó bị bỏ qua. Nó không thể được mang trở lại.",
+  "tavernLorebookImported": "Đã nhập các mục nhập “{name}”, {count}",
+  "@tavernLorebookImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLorebooksEmpty": "Chưa có sách truyền thuyết độc lập nào",
+  "tavernLorebooksEmptyMessage": "Lorebook JSON được xuất từ SillyTavern có thể được nhập vào.",
+  "tavernLorebookCount": "{count}",
+  "@tavernLorebookCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@tavernRegexCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPresetEdit": "Chỉnh sửa giá trị đặt trước",
+  "tavernPresetParams": "số",
+  "tavernPresetPrompts": "Lời nhắc, theo thứ tự chúng được gửi",
+  "tavernPresetMarker": "Trình giữ chỗ",
+  "tavernPresetPromptsEmpty": "Cài đặt trước này không đặt thứ tự nhanh chóng; Thứ tự mặc định của SillyTavern được sử dụng.",
+  "tavernReport": "Kiểm tra nhập khẩu",
+  "tavernVerdictUsable": "Tác phẩm",
+  "tavernVerdictPartial": "Một phần hoạt động",
+  "tavernVerdictPreserve": "Giữ, không chạy",
+  "tavernReportChecked": "Đã kiểm tra {time}",
+  "@tavernReportChecked": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReportStale": "Đã thay đổi kể từ lần kiểm tra này",
+  "tavernReportRecheck": "Kiểm tra lại",
+  "tavernReportNone": "Chưa kiểm tra",
+  "tavernReportNoneMessage": "Điều này đã được nhập trước khi tồn tại séc; kiểm tra nó ngay bây giờ.",
+  "tavernReportCheckNow": "Kiểm tra ngay",
+  "tavernReportRender0": "Hiển thị được đề xuất: gốc",
+  "tavernReportRender1": "Hiển thị được đề xuất: chế độ xem web trong tin nhắn",
+  "tavernReportRender2": "Hiển thị được đề xuất: canvas toàn trang",
+  "tavernReportCounts": "Chứa",
+  "tavernReportFindings": "Không chạy hoặc đáng xem",
+  "tavernReportNoFindings": "Không có gì để nhìn",
+  "tavernPresetForChat": "Cuộc trò chuyện này được đặt trước",
+  "tavernPresetFollow": "Mặc định",
+  "tavernPresetFollowDefault": "Mặc định ({name})",
+  "@tavernPresetFollowDefault": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPresetPickerEmpty": "Nhập giá trị đặt trước trong Thư viện > Cài đặt sẵn để cung cấp nội dung khác cho cuộc trò chuyện này.",
+  "@tavernPresetCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernSectionShelf": "kệ",
+  "tavernSectionChats": "Trò chuyện",
+  "tavernSectionLibrary": "Thư viện",
+  "tavernSectionMe": "tôi",
+  "tavernNoChats": "Chưa có cuộc trò chuyện nào",
+  "tavernNoChatsMessage": "Chọn một nhân vật trên kệ để bắt đầu câu chuyện đầu tiên của bạn.",
+  "tavernSettingsGeneration": "thế hệ",
+  "tavernMaxContext": "Giới hạn ngữ cảnh",
+  "tavernMaxReply": "giới hạn trả lời",
+  "tavernTemperature": "Nhiệt độ",
+  "tavernGenerationNote": "Ngữ cảnh dài hơn sẽ ghi nhớ nhiều hơn nhưng chi phí mỗi lượt nhiều hơn (tính bằng mã thông báo). Chỉnh sửa cài đặt trước mặc định; cuộc trò chuyện với riêng họ giữ của họ.",
+  "tavernLayout": "Bố cục",
+  "tavernLayoutBubble": "bong bóng",
+  "tavernLayoutNovel": "Tiểu thuyết",
+  "tavernYou": "bạn",
+  "tavernSearchHint": "Tìm kiếm nhân vật, người sáng tạo, thẻ",
+  "tavernAllTags": "Tất cả",
+  "tavernNoMatch": "Không có ký tự phù hợp",
+  "tavernLayoutVisualNovel": "Tiểu thuyết trực quan",
+  "tavernCharacterDetails": "Chi tiết nhân vật",
+  "tavernChatLayout": "Bố cục cho cuộc trò chuyện này",
+  "tavernFollowSettings": "Theo dõi cài đặt quán rượu",
+  "tavernLog": "Tồn đọng",
+  "tavernEditCharacter": "Chỉnh sửa ký tự",
+  "tavernNameNeeded": "Cần có một cái tên",
+  "tavernFieldsBasics": "Khái niệm cơ bản",
+  "tavernFieldNickname": "Biệt danh",
+  "tavernFieldNicknameHelp": "Nếu được đặt, cuộc trò chuyện sẽ gọi nhân vật này",
+  "tavernFieldTags": "Thẻ",
+  "tavernFieldTagsHelp": "Phân cách bằng dấu phẩy",
+  "tavernFieldCreator": "Người sáng tạo",
+  "tavernFieldVersion": "Phiên bản",
+  "tavernFieldDescription": "Mô tả",
+  "tavernFieldPersonality": "Tính cách",
+  "tavernFieldScenario": "Kịch bản",
+  "tavernGreetingNumber": "Chào {n}",
+  "@tavernGreetingNumber": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernFieldGreetingsNote": "Một cuộc trò chuyện mới có thể bắt đầu từ bất kỳ cuộc trò chuyện nào trong số này.",
+  "tavernAddGreeting": "Thêm lời chào",
+  "tavernMoreFields": "Thêm trường",
+  "tavernMoreFieldsSubtitle": "Hội thoại ví dụ, lời nhắc hệ thống, hướng dẫn sau lịch sử",
+  "tavernFieldExamples": "Đối thoại mẫu",
+  "tavernFieldExamplesHelp": "Bắt đầu mỗi ví dụ bằng dòng <BẮT ĐẦU>",
+  "tavernFieldPrompts": "Lời nhắc",
+  "tavernFieldPromptsNote": "Khi được đặt, những phần này sẽ thay thế phần phù hợp của giá trị đặt trước; để trống để sử dụng cài đặt trước.",
+  "tavernFieldSystemPrompt": "Lời nhắc hệ thống",
+  "tavernFieldPostHistory": "Hướng dẫn hậu lịch sử",
+  "tavernFieldNotesNote": "Dành cho người đọc thẻ; không được gửi đến mô hình.",
+  "tavernEditKeeps": "{count, plural, =1{1 extra item (lorebook, extensions…) can’t be edited here—kept intact on save; existing chats stay unchanged.} other{{count} extra items (lorebook, extensions…) can’t be edited here—kept intact on save; existing chats stay unchanged.}}",
+  "@tavernEditKeeps": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernEditKeepsChats": "Việc lưu không thay đổi các cuộc trò chuyện hiện có.",
+  "tavernPersonas": "cá tính",
+  "tavernPersona": "nhân cách",
+  "tavernPersonaNew": "Nhân cách mới",
+  "tavernPersonasEmpty": "Chưa có nhân vật nào",
+  "tavernPersonasEmptyMessage": "Nhân vật là người mà bạn đóng vai—thêm tên và tiểu sử ngắn gọn để các nhân vật biết đến bạn.",
+  "tavernPersonasNote": "Nhấn và giữ để đặt một tùy chọn làm mặc định hoặc xóa nó.",
+  "tavernPersonaUnsetDefault": "Ngừng sử dụng làm mặc định",
+  "tavernPersonaSetDefault": "Sử dụng làm mặc định",
+  "tavernPersonaDeleteTitle": "Xóa “{name}”?",
+  "@tavernPersonaDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPersonaDeleteMessage": "Các cuộc trò chuyện sử dụng nó sẽ chuyển sang tính cách mặc định; những gì đã được viết ở lại.",
+  "tavernPersonaEdit": "Chỉnh sửa tính cách",
+  "tavernPersonaPickAvatar": "Thay đổi hình ảnh",
+  "tavernPersonaRemoveAvatar": "Xóa ảnh",
+  "tavernPersonaAvatarFailed": "Không thể sử dụng hình ảnh đó",
+  "tavernPersonaNameHint": "Những nhân vật gọi bạn là gì",
+  "tavernPersonaDescriptionHelp": "Bạn là ai, bạn như thế nào, bạn biết tính cách như thế nào",
+  "tavernPersonaDescriptionHint": "ví dụ: Bác sĩ mới của thị trấn: trầm lặng, luôn mang theo một chiếc bao da cũ.",
+  "tavernPersonaDefaultSubtitle": "Những cuộc trò chuyện không có cá tính riêng của họ hãy sử dụng nó",
+  "tavernPersonaDelete": "Xóa cá tính",
+  "tavernPersonaNone": "Không có cá tính",
+  "tavernPersonaAs": "Như {name}",
+  "@tavernPersonaAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPersonaForChat": "Trong cuộc trò chuyện này, bạn là",
+  "tavernPersonaFollowDefault": "Sử dụng mặc định",
+  "tavernPersonasManage": "Quản lý cá nhân",
+  "tavernSettingsYou": "bạn",
+  "tavernDefaultPersona": "Nhân vật mặc định",
+  "tavernPersonaNotSet": "Chưa đặt",
+  "tavernLibraryNone": "không có",
+  "tavernFieldName": "Tên",
+  "tavernOpenFailed": "Quán rượu không mở được",
+  "tavernOpenFailedMessage": "Không thể mở dữ liệu quán rượu. Hãy thử lại hoặc khởi động lại ứng dụng nếu tình trạng này vẫn tiếp diễn.",
+  "tavernExportPng": "Xuất thẻ (PNG)",
+  "tavernExportPngSubtitle": "SillyTavern và các quán rượu khác có thể nhập nó",
+  "tavernExportJson": "Xuất dưới dạng JSON",
+  "tavernExportFailed": "Không thể xuất thẻ này",
+  "tavernInspectTitle": "Lượt này gửi gì",
+  "tavernInspectMenu": "Xem những gì đã được gửi",
+  "tavernInspectLatest": "Lượt cuối gửi gì",
+  "tavernInspectNone": "Không có gì được ghi lại",
+  "tavernInspectNoneMessage": "Lời chào, tin nhắn từ trước động cơ và các câu trả lời mẫu không có bản ghi.",
+  "tavernInspectSummary": "Tóm tắt",
+  "tavernInspectKind": "loại",
+  "tavernTurnSend": "Gửi",
+  "tavernTurnImpersonate": "Viết cho tôi",
+  "tavernInspectStatus": "kết quả",
+  "tavernInspectPreparing": "chuẩn bị",
+  "tavernInspectReady": "Đã gửi",
+  "tavernInspectCompleted": "Xong",
+  "tavernInspectFailed": "thất bại",
+  "tavernInspectPrompt": "Lời nhắc",
+  "tavernTokens": "{count} mã thông báo",
+  "@tavernTokens": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernTokensAbout": "khoảng {count} mã thông báo",
+  "@tavernTokensAbout": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectBudget": "Ngân sách ngữ cảnh còn lại",
+  "tavernInspectUsage": "Cách sử dụng mô hình được báo cáo",
+  "tavernInspectNoUsage": "Không được báo cáo",
+  "tavernInspectUsageValue": "Trong {prompt} (được lưu trong bộ nhớ đệm {hit}) · ra {completion}",
+  "@tavernInspectUsageValue": {
+    "placeholders": {
+      "prompt": {
+        "type": "int"
+      },
+      "hit": {
+        "type": "int"
+      },
+      "completion": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCost": "Chi phí ước tính",
+  "tavernInspectCostPeak": "Theo giá niêm yết của DeepSeek, giờ cao điểm",
+  "tavernInspectCostOffPeak": "Theo giá niêm yết của DeepSeek, thấp điểm (một nửa giá)",
+  "tavernInspectSegments": "{count, plural, =1{1 part sent} other{{count} parts sent}}",
+  "@tavernInspectSegments": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectSegmentsNote": "Theo thứ tự được gửi. Nhấn để xem toàn văn; nhấn và giữ để sao chép.",
+  "tavernInspectWorld": "{count, plural, =1{1 lorebook entry matched} other{{count} lorebook entries matched}}",
+  "@tavernInspectWorld": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectWorldKey": "phím “{key}”",
+  "@tavernInspectWorldKey": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernInspectExcluded": "{count, plural, =1{1 part left out} other{{count} parts left out}}",
+  "@tavernInspectExcluded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernExcludeDisabled": "Đã tắt",
+  "tavernExcludeTrigger": "Không dành cho kiểu rẽ này",
+  "tavernExcludeHidden": "Ẩn khỏi mô hình",
+  "tavernExcludeSystem": "Thông báo hệ thống",
+  "tavernExcludeHistoryBudget": "Over the context budget",
+  "tavernExcludeExampleBudget": "Ví dụ về vượt ngân sách",
+  "tavernRoleSystem": "Hệ thống",
+  "tavernRoleUser": "bạn",
+  "tavernRoleCharacter": "nhân vật",
+  "tavernSourcePreset": "cài sẵn",
+  "tavernSourceCard": "Thẻ",
+  "tavernSourceWorld": "Sách truyền thuyết",
+  "tavernSourcePersona": "nhân cách",
+  "tavernSourceHistory": "Trò chuyện",
+  "tavernSourceControl": "Kiểm soát",
+  "tavernWriteForMe": "Viết nó cho tôi",
+  "tavernHide": "Ẩn khỏi mô hình",
+  "tavernUnhide": "Hiển thị cho mô hình",
+  "tavernHiddenFromModel": "Người mẫu không thể nhìn thấy điều này",
+  "tavernTrySample": "Dùng thử thẻ mẫu",
+  "tavernImportChats": "Nhập cuộc trò chuyện",
+  "tavernImportChatsSubtitle": "Các tệp .jsonl SillyTavern, một hoặc một số",
+  "tavernOnlyJsonl": "Chỉ có thể nhập tệp trò chuyện .jsonl",
+  "tavernImportChatsFailed": "Không thể nhập: {detail}",
+  "@tavernImportChatsFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportedChats": "{count, plural, =1{Imported 1 chat} other{Imported {count} chats}}",
+  "@tavernImportedChats": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernImportNoticesTitle": "Ghi chú từ việc nhập khẩu",
+  "tavernExportChat": "Xuất trò chuyện",
+  "tavernExportChatFailed": "Không thể xuất cuộc trò chuyện này",
+  "tavernLorebook": "Sách truyền thuyết",
+  "tavernLorebookSubtitle": "Các mục riêng của thẻ",
+  "tavernLorebookEntries": "{count, plural, =1{1 entry} other{{count} entries}}",
+  "@tavernLorebookEntries": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLorebookNote": "Khi một phím xuất hiện trong cuộc trò chuyện, mục nhập của phím đó sẽ được đưa vào lời nhắc; Các mục 'Luôn luôn' xuất hiện mọi lúc.",
+  "tavernLorebookKeys": "Phím: {keys}",
+  "@tavernLorebookKeys": {
+    "placeholders": {
+      "keys": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookConstant": "Luôn luôn",
+  "tavernLorebookOff": "Tắt",
+  "tavernLorebookEmpty": "Thẻ này không có sách truyền thuyết",
+  "tavernImportFromFile": "Từ một tập tin",
+  "tavernImportFromFileSubtitle": "Thẻ, cài đặt trước, sách truyền thuyết và hơn thế nữa, được công nhận cho bạn",
+  "tavernImportFromLink": "Từ một liên kết",
+  "tavernImportFromLinkSubtitle": "Chub, RisuRealm hoặc liên kết tới tệp thẻ",
+  "tavernLinkInvalid": "Đó không phải là địa chỉ web",
+  "tavernLinkFailed": "Không thể tải xuống; kiểm tra kết nối hoặc liên kết",
+  "tavernLinkStatus": "Không thể tải xuống (HTTP {status})",
+  "@tavernLinkStatus": {
+    "placeholders": {
+      "status": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLinkIsPage": "Đó là một trang web, không phải một tập tin thẻ. Các trang Chub và RisuRealm hoạt động trực tiếp; ở nơi khác, dán liên kết tải xuống .png hoặc .json.",
+  "tavernLinkSiteMissing": "Trang web không có đặc điểm như vậy; nó có thể bị xóa hoặc riêng tư",
+  "tavernQuickReplies": "Trả lời nhanh",
+  "tavernQuickRepliesEmpty": "Chưa có câu trả lời nhanh nào",
+  "tavernQuickRepliesNote": "Hiển thị phía trên phần nhập: nhấn để gửi, nhấn và giữ để chỉnh sửa trước khi gửi.",
+  "tavernQuickReplyAdd": "Thêm một",
+  "tavernQuickReplyHint": "ví dụ: *nhìn xung quanh tìm người khác*",
+  "tavernQuickReplyCount": "{count, plural, =1{1 line} other{{count} lines}}",
+  "@tavernQuickReplyCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernEditMessage": "Chỉnh sửa tin nhắn",
+  "tavernBackground": "Hình nền",
+  "tavernBackgroundNone": "không có",
+  "tavernBackgroundChange": "Thay đổi",
+  "tavernBackgroundRemove": "Xóa hình ảnh",
+  "tavernDice": "tung xúc xắc",
+  "tavernDiceCount": "Xúc xắc",
+  "tavernDiceModifier": "Công cụ sửa đổi",
+  "tavernDiceFewer": "Một người chết ít hơn",
+  "tavernDiceMore": "Thêm một người chết nữa",
+  "tavernDiceModifierDown": "Công cụ sửa đổi −1",
+  "tavernDiceModifierUp": "Công cụ sửa đổi +1",
+  "tavernDiceRoll": "cuộn",
+  "tavernDiceAgain": "Cuộn lại",
+  "tavernDiceUse": "Đặt nó vào hộp",
+  "tavernDiceLine": "🎲 {notation} rolled {total}{working}",
+  "@tavernDiceLine": {
+    "placeholders": {
+      "notation": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      },
+      "working": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceWorking": "({working})",
+  "@tavernDiceWorking": {
+    "placeholders": {
+      "working": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybook": "Truyện kể",
+  "tavernStorybookMenu": "Xuất dưới dạng sách truyện",
+  "tavernStorybookTitle": "Tiêu đề",
+  "tavernStorybookDefaultTitle": "Câu chuyện với {name}",
+  "@tavernStorybookDefaultTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybookByline": "{character} và {you}",
+  "@tavernStorybookByline": {
+    "placeholders": {
+      "character": {
+        "type": "String"
+      },
+      "you": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorybookWhole": "Toàn bộ câu chuyện",
+  "tavernStorybookWholeNote": "{count, plural, =1{1 line} other{{count} lines}}; hidden messages are left out.",
+  "@tavernStorybookWholeNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookEpub": "Sách điện tử (EPUB)",
+  "tavernStorybookText": "Văn bản thuần túy (TXT)",
+  "tavernStorybookImage": "Hình ảnh dài",
+  "tavernStorybookLatest": "mới nhất",
+  "tavernStorybookLines": "{count, plural, =1{1 line} other{{count} lines}}",
+  "@tavernStorybookLines": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookSave": "Lưu vào ảnh",
+  "tavernStorybookShare": "Chia sẻ hình ảnh",
+  "tavernStorybookEarlier": "{count, plural, =1{1 earlier line is} other{{count} earlier lines are}} left out of the image; export the e-book for all of it.",
+  "@tavernStorybookEarlier": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookEarlierShort": "… {count, plural, =1{1 line} other{{count} lines}} before this …",
+  "@tavernStorybookEarlierShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookMadeWith": "Được viết trong quán rượu DSH Go",
+  "tavernStorybookContents": "Nội dung",
+  "tavernStorybookChapter": "Chương {n}",
+  "@tavernStorybookChapter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStorybookSaved": "Đã lưu vào ảnh",
+  "tavernStorybookFailed": "Không thể xuất nó; thử lại",
+  "tavernLive2d": "Mô hình Live2D",
+  "tavernLive2dSubtitle": "Đại diện cho hình ảnh thẻ trong bố cục tiểu thuyết trực quan",
+  "tavernLive2dNone": "không có",
+  "tavernLive2dSet": "Đã nhập",
+  "tavernLive2dImported": "Đã nhập khẩu. Chuyển cuộc trò chuyện sang bố cục tiểu thuyết trực quan để gặp cô ấy.",
+  "tavernLive2dReplace": "Thay thế nó",
+  "tavernLive2dRemove": "Xóa mô hình",
+  "tavernLive2dNoRuntime": "Chưa có thời gian chạy Live2D—hãy thiết lập một ký tự trong Companion hoặc nhập gói đầy đủ trước.",
+  "tavernTextSize": "Kích thước văn bản",
+  "tavernTextSmall": "S",
+  "tavernTextMedium": "M",
+  "tavernTextLarge": "L",
+  "tavernTextHuge": "XL",
+  "tavernLineHeight": "Khoảng cách dòng",
+  "tavernLineTight": "chặt chẽ",
+  "tavernLineNormal": "Bình thường",
+  "tavernLineLoose": "lỏng lẻo",
+  "tavernReadingSample": "*Cô ấy đẩy chiếc cốc đất sét về phía bạn; ánh lửa nhảy vào mắt cô.*\n\n\"Vẫn còn trên đường muộn thế này à? Tối nay tuyết sẽ không ngừng rơi. Nếu bạn đang đi du lịch, hãy đợi trời sáng.\"",
+  "tavernPalette": "Màu sắc",
+  "tavernPalettePlain": "đồng bằng",
+  "tavernPaletteEmber": "Ấm áp",
+  "tavernPaletteOcean": "mát mẻ",
+  "tavernPaletteRose": "hoa hồng",
+  "tavernTextSpeed": "Tốc độ văn bản",
+  "tavernTextSlow": "Chậm",
+  "tavernTextNormal": "Trung bình",
+  "tavernTextFast": "Nhanh",
+  "tavernTextInstant": "tức thì",
+  "tavernVnAuto": "Tự động",
+  "tavernVnSkip": "Bỏ qua",
+  "tavernStage": "Sân khấu",
+  "tavernStageSession": "Cuộc trò chuyện này",
+  "tavernSessionUsing": "Đang sử dụng",
+  "tavernSessionLook": "Nhìn kìa",
+  "tavernSessionMore": "Thêm",
+  "tavernAudio": "Âm nhạc và âm thanh",
+  "tavernAudioBgm": "Âm nhạc",
+  "tavernAudioAmbient": "Hiệu ứng âm thanh",
+  "tavernAudioNothing": "Không chơi",
+  "tavernAudioPlay": "Chơi",
+  "tavernAudioPause": "Tạm dừng",
+  "tavernAudioMode": "Chế độ chơi",
+  "tavernAudioModeOne": "một",
+  "tavernAudioModeAll": "Tất cả",
+  "tavernAudioModeShuffle": "Trộn bài",
+  "tavernAudioModeOnce": "Một lần",
+  "tavernAudioVolume": "khối lượng",
+  "tavernAudioAllow": "Hãy để thẻ chơi",
+  "tavernAudioAdd": "Thêm nhạc nền",
+  "tavernAudioAddTitle": "Liên kết với âm nhạc",
+  "tavernAudioAddNote": "Dán URL âm thanh trực tiếp (mp3, ogg…) để thêm URL đó vào danh sách BGM của cuộc trò chuyện này.",
+  "tavernAudioAddConfirm": "Thêm",
+  "tavernAudioAddInvalid": "Bắt đầu bằng http:// hoặc https://",
+  "tavernStageState": "tiểu bang",
+  "tavernStageDirector": "Giám đốc",
+  "tavernStageTurn": "Lượt này",
+  "tavernStageStateEmpty": "Thẻ này chưa có trạng thái",
+  "tavernStageStateNote": "Khi một lá bài xác định trạng thái của nó, các mối quan hệ, con số và vật dụng sẽ hiển thị ở đây.",
+  "tavernStageDirectorEmpty": "Chưa có đạo diễn",
+  "tavernStageDirectorNote": "Đạo diễn đọc câu chuyện, để lại gợi ý cho lượt tiếp theo và đưa ra ba gợi ý trên hộp.",
+  "tavernStageTurnNone": "No turn to look at yet",
+  "tavernStageTokensIn": "Lời nhắc",
+  "tavernStageCache": "Lượt truy cập bộ đệm",
+  "tavernStageTokensOut": "trả lời",
+  "tavernStageWorld": "Mục Lorebook ở lượt này",
+  "tavernStageWorldNone": "Không có mục nào xuất hiện ở lượt này",
+  "tavernStageInspect": "Xem toàn bộ cuộc kiểm tra",
+  "tavernLorebookNone": "không có",
+  "tavernLorebooksBound": "Sách truyền thuyết ràng buộc",
+  "tavernLorebooksBoundCharacter": "Được sử dụng trong mọi cuộc trò chuyện với nhân vật này",
+  "tavernLorebooksBoundPersona": "Được sử dụng trong mọi cuộc trò chuyện mà bạn là người này",
+  "tavernLorebookForChat": "Sách truyền thuyết cho cuộc trò chuyện này",
+  "tavernLorebookForCharacter": "Sách truyền thuyết cho {name}",
+  "@tavernLorebookForCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookForPersona": "Sách truyền thuyết như {name}",
+  "@tavernLorebookForPersona": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookChatNote": "Chỉ cuộc trò chuyện này. Những cái toàn cầu có mặt trong mọi cuộc trò chuyện.",
+  "tavernLorebookCharacterNote": "Mọi cuộc trò chuyện với nhân vật này đều sử dụng những thứ này, cùng với sách truyền thuyết của chính lá bài.",
+  "tavernLorebookPersonaNote": "Mọi cuộc trò chuyện mà bạn là người này đều sử dụng những thứ này.",
+  "tavernLorebookPickEmpty": "Chưa có sách truyền thuyết nào trong thư viện",
+  "tavernLorebookOpenLibrary": "Nhập một cái vào thư viện",
+  "tavernLorebookMissing": "Một cuốn truyện đã bị xóa",
+  "tavernLorebookMissingSubtitle": "Vẫn bị ràng buộc và bỏ qua khi trả lời; tắt để hủy liên kết",
+  "tavernPresetOrder": "Sắp xếp lại",
+  "tavernPresetOrderNote": "Kéo tay cầm ở bên phải để sắp xếp lại. Lời nhắc gửi từ trên xuống dưới; các vật dụng khuyết tật vẫn giữ nguyên vị trí.",
+  "tavernPresetPromptOff": "Tắt",
+  "tavernPrefill": "Điền trước",
+  "tavernPrefillOn": "Bắt đầu trả lời bằng cái này",
+  "tavernPrefillOnSubtitle": "Mô hình viết từ đó",
+  "tavernPrefillText": "Mở văn bản",
+  "tavernPrefillTextEmpty": "Chưa viết",
+  "tavernPrefillTarget": "Đi vào",
+  "tavernPrefillContent": "trả lời",
+  "tavernPrefillReasoning": "suy nghĩ",
+  "tavernPrefillNote": "“Suy nghĩ” chỉ áp dụng khi đang suy nghĩ (nếu không sẽ chuyển sang trả lời). Bỏ qua khi tiếp tục.",
+  "tavernPresetPromptEmpty": "trống",
+  "tavernThinkingSeconds": "{seconds}s",
+  "@tavernThinkingSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeletedCount": "{count, plural, =1{Deleted 1 message} other{Deleted {count} messages}}",
+  "@tavernDeletedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteFromUndoable": "Từ cái này đến cái mới nhất, với các lựa chọn thay thế và chi nhánh của chúng. Bạn có thể hoàn tác trong vài giây sau.",
+  "tavernUndoFailed": "Không thể hoàn tác",
+  "tavernShowUsage": "Hiển thị mức sử dụng và chi phí dưới mỗi câu trả lời",
+  "tavernShowUsageSubtitle": "Hiển thị mã thông báo đầu vào/đầu ra, cộng với ước tính chi phí cao điểm/thấp điểm cho DeepSeek",
+  "tavernUsageLine": "Vào {input} · ra {output}",
+  "@tavernUsageLine": {
+    "placeholders": {
+      "input": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "output": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "tavernUsageLineCached": "Trong {input} ({cached} được lưu trong bộ nhớ đệm) · ra {output}",
+  "@tavernUsageLineCached": {
+    "placeholders": {
+      "input": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "cached": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "output": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "tavernUsageCost": "về {usd}",
+  "@tavernUsageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernUsageCostUnder": "dưới {usd}",
+  "@tavernUsageCostUnder": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernCostAlert": "Nhắc nhở chi phí mỗi lượt",
+  "tavernCostAlertSubtitle": "Cảnh báo phía trên đầu vào khi chi phí ước tính của lượt DeepSeek vượt quá mức này (các mô hình khác không được ước tính)",
+  "tavernCostAlertOff": "Tắt",
+  "tavernCostAlertNotice": "Lượt này có giá {cost}, qua dòng nhắc nhở của bạn về {line}",
+  "@tavernCostAlertNotice": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      },
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSearchChat": "Tìm kiếm cuộc trò chuyện này",
+  "tavernSearchChatHint": "Một dòng, một từ",
+  "tavernSearchChatIdle": "Tìm kiếm tất cả các nhánh và tin nhắn ẩn (không bao gồm suy nghĩ). Nhấn vào bất kỳ lần truy cập nào để đọc.",
+  "tavernSearchChatNone": "Không tìm thấy gì cho “{query}”",
+  "@tavernSearchChatNone": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSearchChatFound": "{count, plural, =1{1 found} other{{count} found, newest first}}",
+  "@tavernSearchChatFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeleteOne": "Chỉ xóa cái này",
+  "tavernDeleteOneTitle": "Chỉ xóa tin nhắn này?",
+  "tavernDeleteOneMessage": "Những tin nhắn sau nó ở lại, nối với tin nhắn trước nó. Không thể hoàn tác việc này.",
+  "tavernLorebookAdd": "Thêm một mục",
+  "tavernLorebookStart": "Chưa có sách truyền thuyết. Thêm một mục để truyền tải kiến ​​thức bất cứ khi nào từ khóa của nó xuất hiện.",
+  "tavernLorebookEntryNew": "Mục mới",
+  "tavernLorebookEntryEdit": "Chỉnh sửa mục nhập",
+  "tavernLorebookFieldName": "Tên bài viết",
+  "tavernLorebookFieldNameHelp": "Chỉ dành cho bạn, để tìm thấy nó; không được gửi đến mô hình.",
+  "tavernLorebookFieldKeys": "Phím",
+  "tavernLorebookFieldKeysHelp": "Khi một cuộc trò chuyện đề cập đến bất kỳ điều nào trong số này, văn bản sẽ chuyển sang lời nhắc. Phân cách bằng dấu phẩy.",
+  "tavernLorebookFieldSecondary": "Phím phụ",
+  "tavernLorebookFieldSecondaryHelp": "Nếu được điền, mục nhập cũng được kiểm tra theo chúng như được đặt bên dưới.",
+  "tavernLorebookFieldContent": "văn bản",
+  "tavernLorebookFieldConstantSubtitle": "Luôn luôn bao gồm, chìa khóa hay không",
+  "tavernLorebookFieldEnabled": "Bật",
+  "tavernLorebookFieldPosition": "Đi",
+  "tavernLorebookBeforeChar": "Trước nhân vật",
+  "tavernLorebookAfterChar": "Sau nhân vật",
+  "tavernLorebookFieldOrder": "Đặt hàng",
+  "tavernLorebookFieldOrderHelp": "Số cao hơn đến trước và đi trước.",
+  "tavernLorebookEntryDelete": "Xóa mục này",
+  "tavernLorebookEntryDeleteTitle": "Xóa mục “{name}”?",
+  "@tavernLorebookEntryDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLorebookEntryDeleteMessage": "Nó đi từ thẻ cho tốt.",
+  "tavernNarrator": "Người kể chuyện",
+  "tavernSendOptions": "Những cách khác để gửi",
+  "tavernSendOnly": "Gửi mà không trả lời",
+  "tavernNarrate": "Gửi dưới dạng tường thuật",
+  "tavernSendFailed": "Không thể gửi",
+  "tavernStateVariables": "Biến",
+  "tavernStateVariablesNote": "Các biến được lưu bởi macro như {{setvar}}, kể từ tin nhắn hiện tại. Nhấn vào một cái để xem hoặc thay đổi nó.",
+  "tavernData": "dữ liệu",
+  "tavernBackup": "Sao lưu toàn bộ quán rượu",
+  "tavernBackupSubtitle": "Thẻ, cuộc trò chuyện, cài đặt trước, sách truyền thuyết, nhân vật và cài đặt, trong một zip",
+  "tavernBackingUp": "Đang sao lưu…",
+  "tavernBackedUp": "Đã sao lưu: {count} tệp, {size}",
+  "@tavernBackedUp": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBackupFailed": "Không thể sao lưu: {error}",
+  "@tavernBackupFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRestore": "Khôi phục từ bản sao lưu",
+  "tavernRestoreSubtitle": "Thay thế quán rượu này bằng một bản sao lưu",
+  "tavernRestoreTitle": "Thay thế quán rượu này bằng bản sao lưu này?",
+  "tavernRestoreMessage": "Thay thế tất cả các thẻ, cuộc trò chuyện, cài đặt trước và cài đặt hiện tại (sao lưu trước nếu cần). Một bản sao lưu xấu sẽ khiến dữ liệu hiện tại không bị ảnh hưởng.",
+  "tavernRestoreAction": "Khôi phục",
+  "tavernRestoring": "Đang khôi phục…",
+  "tavernRestored": "Đã khôi phục: {count} tệp",
+  "@tavernRestored": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRestoreFailed": "Không thể khôi phục; không có gì thay đổi ở đây: {error}",
+  "@tavernRestoreFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreTest": "Hãy thử nó",
+  "tavernLoreTestTitle": "Hãy thử sách truyền thuyết",
+  "tavernLoreTestInput": "Nói điều gì đó",
+  "tavernLoreTestHint": "Một dòng bạn mong đợi sẽ mang lại một mục nhập",
+  "tavernLoreTestNote": "Chỉ kiểm tra dòng này cộng với các mục luôn bật (bỏ qua lịch sử, độ dính và thời gian hồi chiêu). Không có cuộc gọi mẫu.",
+  "tavernLoreTestHits": "Đi vào dấu nhắc ({count})",
+  "@tavernLoreTestHits": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLoreTestNone": "Dòng này không mang lại mục nhập nào.",
+  "tavernLoreTestOverflow": "Vượt quá ngân sách truyền thuyết; các mục sau đó đã bị bỏ đi.",
+  "tavernLoreTestFailed": "Không thử được: {error}",
+  "@tavernLoreTestFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreReasonKeys": "Từ khóa {keys}",
+  "@tavernLoreReasonKeys": {
+    "placeholders": {
+      "keys": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLoreReasonSticky": "Dính, vẫn bật",
+  "tavernLoreReasonDecorator": "Người trang trí",
+  "tavernLoreAtDepth": "Ở độ sâu {depth}",
+  "@tavernLoreAtDepth": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLoreNearNote": "Theo ghi chú của tác giả",
+  "tavernLoreNearExamples": "Bằng đoạn hội thoại mẫu",
+  "tavernLoreOutlet": "Ổ cắm",
+  "tavernLoreOrder": "Đặt hàng {order}",
+  "@tavernLoreOrder": {
+    "placeholders": {
+      "order": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranches": "Chi nhánh",
+  "tavernBranchesNote": "Mỗi hàng là một nhánh; các hàng thụt lề phân nhánh từ cuối hàng phía trên. Nhấn để chuyển đổi hoặc đổi tên; các nhánh không hoạt động có thể bị xóa.",
+  "tavernBranchesEmpty": "Chưa có tin nhắn nào trong cuộc trò chuyện này.",
+  "tavernBranchCount": "{count} tin nhắn",
+  "@tavernBranchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernBranchUntil": "tới “{text}”",
+  "@tavernBranchUntil": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranchCurrent": "hiện tại",
+  "tavernBranchSwitch": "Chuyển sang chi nhánh này",
+  "tavernBranchSwitchSubtitle": "Tiếp tục nơi nó dừng lại lần cuối",
+  "tavernBranchName": "Đặt tên cho chi nhánh này",
+  "tavernBranchRename": "Đổi tên",
+  "tavernBranchNameHint": "ví dụ: Tuyến đường hầm",
+  "tavernBranchNameCaption": "Chỉ dành cho bạn, để tìm lại nó; để trống để loại bỏ nó.",
+  "tavernBranchSwitched": "Đã chuyển sang chi nhánh này",
+  "tavernBranchFailed": "Không thể làm được điều đó: {error}",
+  "@tavernBranchFailed": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernCardTheme": "Sử dụng giao diện riêng của thẻ",
+  "tavernCardThemeSubtitle": "Giọng điệu, màu sắc tên, bố cục và hình nền của một bộ thiệp; tắt, trang này quyết định",
+  "tavernShelfSort": "Sắp xếp",
+  "tavernShelfOrderRecent": "Đã chơi gần đây",
+  "tavernShelfOrderName": "Tên",
+  "tavernShelfOrderImported": "Đã nhập gần đây",
+  "tavernFavorite": "yêu thích",
+  "tavernUnfavorite": "Xóa khỏi mục yêu thích",
+  "tavernFavorited": "yêu thích",
+  "tavernChatSearchHint": "Tìm kiếm cuộc trò chuyện: ai, tiêu đề, dòng cuối cùng",
+  "tavernNoChatMatch": "Không có cuộc trò chuyện phù hợp",
+  "tavernCharacterTabChats": "Trò chuyện",
+  "tavernCharacterTabCard": "Thẻ",
+  "tavernCharacterTabSetup": "thiết lập",
+  "tavernCharacterNoDefinition": "Thẻ này không có định nghĩa hoặc ghi chú.",
+  "tavernNovelIndent": "Thụt lề đoạn văn trong 小说",
+  "tavernNovelIndentSubtitle": "Mỗi đoạn mở ra hai ký tự, như trong một cuốn sách",
+  "tavernShelfSelect": "chọn",
+  "tavernShelfPicked": "{count} đã chọn",
+  "@tavernShelfPicked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernShelfExport": "Xuất các thẻ đã chọn",
+  "tavernDeleteCharactersTitle": "Xóa các ký tự {count} này?",
+  "@tavernDeleteCharactersTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernQuickRepliesAll": "Tất cả",
+  "tavernQuickRepliesManage": "Quản lý câu trả lời nhanh",
+  "tavernSpeakNext": "Hãy để {name} tiếp tục",
+  "@tavernSpeakNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSettingsConnection": "Mô hình & kết nối",
+  "tavernDefaultPreset": "cài sẵn mặc định",
+  "tavernDefaultPresetPick": "Các cuộc trò chuyện mới được cài đặt sẵn sử dụng",
+  "tavernGenerationInPreset": "Thay đổi cài đặt của {name}",
+  "@tavernGenerationInPreset": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGenerationPresetNote": "Các cuộc trò chuyện mới sử dụng “{name}”—chỉnh sửa ngữ cảnh, độ dài câu trả lời và nhiệt độ ở đó. Các cuộc trò chuyện có cài đặt trước của riêng họ sẽ được giữ nguyên.",
+  "@tavernGenerationPresetNote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStorage": "Lưu trữ",
+  "tavernStorageCounting": "Đếm…",
+  "tavernStorageCharacters": "Thẻ nhân vật",
+  "tavernStorageChats": "Trò chuyện, cài đặt trước và cá tính",
+  "tavernStorageLive2d": "Số liệu Live2D",
+  "tavernStorageOther": "Hình nền, sách truyền thuyết, biểu thức chính quy và cài đặt",
+  "tavernStorageNote": "Chỉ được lưu trữ trên thiết bị này—sao lưu quán rượu trước khi chuyển đổi điện thoại hoặc gỡ cài đặt.",
+  "tavernDefaultPresetEmpty": "Nhập giá trị đặt trước trong Thư viện > Cài đặt sẵn để chọn cái khác.",
+  "tavernQuickRepliesAdded": "{count, plural, =1{Added 1 quick reply} other{Added {count} quick replies}}",
+  "@tavernQuickRepliesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernQuickRepliesAddedSkipped": "Đã thêm {count} câu trả lời nhanh; {skipped} là lệnh gạch chéo ST và bị bỏ đi",
+  "@tavernQuickRepliesAddedSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernImportChatNoName": "Cuộc trò chuyện này không cho biết đó là của ai; nhập nó từ trang của nhân vật",
+  "tavernImportChatNoCharacter": "Không có một chữ “{name}” nào trên kệ; nhập cuộc trò chuyện này từ trang của nhân vật",
+  "@tavernImportChatNoCharacter": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportedChatsTo": "{count, plural, =1{Imported 1 chat to “{name}”} other{Imported {count} chats to “{name}”}}",
+  "@tavernImportedChatsTo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportUnknown": "Không thể biết {name} là gì",
+  "@tavernImportUnknown": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernImportFileFailed": "Không thể nhập {name}: {reason}",
+  "@tavernImportFileFailed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernIslands": "Các trang web trong tin nhắn",
+  "tavernIslandsSubtitle": "Hiển thị HTML/CSS (thanh trạng thái, bảng) của thẻ trong chế độ xem web riêng biệt; tắt hiển thị văn bản thuần túy",
+  "tavernSettingsSafety": "An toàn",
+  "tavernIslandNoScripts": "Không có tập lệnh thẻ trong các trang đó",
+  "tavernSPresetExternal": "Các cài đặt trước tải SPreset của riêng chúng",
+  "tavernSPresetExternalSubtitle": "Theo mặc định, sử dụng SPreset tích hợp mà không có tập lệnh bên ngoài; bật để tải cài đặt trước của riêng",
+  "tavernIslandNoScriptsSubtitle": "JavaScript riêng của thẻ không chạy; thanh trạng thái cần nó ở yên",
+  "tavernIslandOffline": "Giữ các trang đó ngoại tuyến",
+  "tavernIslandOfflineSubtitle": "Chỉ có hình ảnh và phông chữ bên trong thẻ; không có gì được tải từ internet",
+  "tavernSessionUsage": "Cách sử dụng cuộc trò chuyện này",
+  "tavernSessionUsageNote": "{count, plural, =1{1 reply on this branch} other{{count} replies on this branch}}, added up; replaced alternatives not counted",
+  "@tavernSessionUsageNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernSessionUsageNone": "Model này chưa báo cáo mức sử dụng nào",
+  "tavernSessionUsageCost": "≈ {usd} ở mức giá cao nhất/thấp điểm của DeepSeek (ước tính hơi cao vào những ngày nghỉ lễ thấp điểm cả ngày)",
+  "@tavernSessionUsageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStageCost": "Khoảng {usd} theo giá niêm yết của DeepSeek",
+  "@tavernStageCost": {
+    "placeholders": {
+      "usd": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSessionUsageUnpriced": "{count, plural, =1{1 reply used a model not on the price list and isn't in the cost} other{{count} replies used a model not on the price list and aren't in the cost}}",
+  "@tavernSessionUsageUnpriced": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernComposerNoKey": "Thiết lập một mô hình để bắt đầu",
+  "tavernWriteOwn": "Viết nhân vật của riêng bạn",
+  "tavernWriteOwnSubtitle": "Bắt đầu từ một thẻ trống",
+  "tavernNewCharacterName": "Nhân vật mới",
+  "tavernSearchGoTo": "Đi tới nó trong cuộc trò chuyện",
+  "tavernBookmarks": "Dấu trang",
+  "tavernBookmarkAdd": "Đánh dấu",
+  "tavernBookmarkRemove": "Xóa dấu trang",
+  "tavernBookmarkAdded": "Đã đánh dấu; tìm nó trong Giai đoạn > Cuộc trò chuyện này > Dấu trang",
+  "tavernBookmarkRemoved": "Đã xóa dấu trang",
+  "tavernBookmarksEmpty": "Chưa có dấu trang nào",
+  "tavernBookmarksEmptyMessage": "Nhấn và giữ một tin nhắn và chọn Dấu trang",
+  "tavernBookmarkGone": "Dòng đó đã biến mất; dấu trang của nó đã bị xóa",
+  "tavernUsageStats": "Cách sử dụng",
+  "tavernUsageStatsSubtitle": "Mỗi cuộc trò chuyện đã lấy bao nhiêu token và chi phí bao nhiêu",
+  "tavernUsageAllNote": "Các câu trả lời trên dòng hiện tại của mỗi cuộc trò chuyện đã được cộng thêm; các lựa chọn thay thế không được tính",
+  "tavernUsageChatReplies": "{count} trả lời · {completion} ra",
+  "@tavernUsageChatReplies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernSlashNoReply": "Chưa có câu trả lời nào để làm điều đó",
+  "tavernRegexTest": "Hãy thử nó",
+  "tavernRegexTestFind": "Tìm",
+  "tavernRegexTestReplace": "Thay thế bằng",
+  "tavernRegexTestInput": "Một số văn bản",
+  "tavernRegexTestHint": "Dán câu trả lời để thử",
+  "tavernRegexTestNote": "Kiểm tra quy tắc này cục bộ bất kể phạm vi hoặc chuyển đổi. Không có cuộc gọi mẫu.",
+  "tavernRegexTestMacros": "Các macro như {{char}} không được điền vào đây; chúng được thực hiện như đã viết.",
+  "tavernRegexTestNone": "Không có trận đấu; văn bản vẫn như cũ",
+  "tavernRegexTestResult": "Sau ({count} thay thế)",
+  "@tavernRegexTestResult": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernRegexTestFailed": "Không thử được: {reason}",
+  "@tavernRegexTestFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStateNote": "Kể từ tin nhắn hiện tại. Nhấn vào một cái để xem hoặc thay đổi nó; những thay đổi sẽ quay trở lại với thông báo này.",
+  "tavernStatePreview": "Chưa có gì được lưu; đây là những giá trị bắt đầu.",
+  "tavernStateChanged": "đã thay đổi",
+  "tavernStateHidden": "Tiết lộ nội dung · nhấn để xem",
+  "tavernStateWhole": "Tất cả của nó",
+  "tavernStateEdit": "Thay đổi",
+  "tavernStateEditText": "Văn bản được giữ nguyên như văn bản",
+  "tavernStateEditJson": "Viết JSON: một số, đúng / sai, \"văn bản được trích dẫn\", […], {…}",
+  "tavernStateEditBad": "Đó không phải là JSON hợp lệ; không có gì thay đổi",
+  "tavernStateEditSaved": "Đã thay đổi",
+  "tavernStateEditSame": "Nó đã là vậy rồi",
+  "tavernStateEditRefused": "Không thay đổi: {reason}",
+  "@tavernStateEditRefused": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDirectorAuto": "Giám đốc tự mình chạy",
+  "tavernDirectorAutoNote": "Chỉ cuộc trò chuyện này. Cứ sau vài lượt, mô hình sẽ được hỏi một lần nữa, điều này sẽ tốn nhiều hơn một chút.",
+  "tavernDirectorRun": "Hỏi đạo diễn ngay",
+  "tavernDirectorRunning": "Đạo diễn đang suy nghĩ…",
+  "tavernDirectorBeat": "Nhịp tiếp theo",
+  "tavernDirectorSuggestions": "Bạn có thể…",
+  "tavernDirectorSuggestionsNote": "Nhấn vào một cái để đặt nó vào hộp",
+  "tavernDirectorNotes": "Ghi chú của đạo diễn",
+  "tavernDirectorStale": "Đã suy nghĩ trước đó; giữ lại để đọc.",
+  "tavernDirectorFailed": "Lần thử cuối cùng không thành công: {reason}",
+  "@tavernDirectorFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDirectorRunFailed": "Không thể làm được điều đó: {reason}",
+  "@tavernDirectorRunFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernBranchHere": "Chi nhánh từ đây",
+  "tavernBranchedHere": "Quay lại tin nhắn này; những gì đến sau được lưu giữ trong Chi nhánh",
+  "tavernBranchHereFailed": "Không thể quay lại tin nhắn này",
+  "tavernStateItems": "{count} mục",
+  "@tavernStateItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernStateSearch": "Tìm kiếm các giá trị",
+  "tavernStateNoMatch": "Không có gì phù hợp",
+  "tavernRuns": "Nhật ký nền",
+  "tavernRunsNote": "Ghi lại các chỉnh sửa trạng thái, lần chạy của đạo diễn, sự kiện thẻ và các bước trong câu chuyện (mới nhất trước, tối đa 100). Nhấn để biết chi tiết thô.",
+  "tavernRunsEmpty": "Chưa có gì",
+  "tavernRunsEmptyMessage": "Những thay đổi về trạng thái và hoạt động của giám đốc sẽ hiển thị ở đây.",
+  "tavernRunUser": "bạn",
+  "tavernRunModel": "mô hình",
+  "tavernRunRules": "Quy tắc thẻ",
+  "tavernRunStopped": "Tắt cắt",
+  "tavernRunDirector": "Giám đốc",
+  "tavernRunDirectorFailed": "Giám đốc thất bại",
+  "tavernRunEvent": "Sự kiện thẻ",
+  "tavernRunStory": "Câu chuyện",
+  "tavernRunSecret": "bí mật",
+  "tavernRunNotKept": "Không được giữ",
+  "tavernRunGone": "Tin nhắn của nó đã biến mất",
+  "tavernRunMore": "và {count} hơn thế nữa",
+  "@tavernRunMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCache": "Bộ nhớ đệm",
+  "tavernInspectCacheKept": "Bắt đầu giống như lượt cuối cùng",
+  "tavernInspectCacheBroken": "Đã thay đổi từ phần {index}",
+  "@tavernInspectCacheBroken": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCacheMiss": "Thiếu bộ nhớ đệm từ đây (~{tokens} mã thông báo; các phần trước đó khớp với nhau). Thông thường một mục sách truyền thuyết hàng đầu đã thay đổi.",
+  "@tavernInspectCacheMiss": {
+    "placeholders": {
+      "tokens": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectCacheBreak": "Bộ đệm bị hỏng ở đây",
+  "tavernPaletteSt": "ST",
+  "tavernStTheme": "Chủ đề ST: {name}",
+  "@tavernStTheme": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStThemeNote": "Với màu “ST”, dấu ngoặc kép và *hành động* sử dụng bảng màu của nó (tự động điều chỉnh nếu quá mờ).",
+  "tavernStThemeImport": "Nhập chủ đề ST",
+  "tavernStThemeImportNote": "Lấy màu trích dẫn và in nghiêng cũng như CSS tùy chỉnh của nó từ tệp chủ đề được xuất từ SillyTavern.",
+  "tavernStThemeCss": "Sử dụng CSS tùy chỉnh của nó",
+  "tavernStThemeCssSubtitle": "Áp dụng cho toàn bộ khung vẽ dưới màu “ST”. Tắt nếu bố cục bị hỏng—màu sắc vẫn giữ nguyên.",
+  "tavernStThemeRemove": "Xóa",
+  "tavernStThemeImported": "Hiện đang sử dụng màu sắc của chủ đề ST “{name}”",
+  "@tavernStThemeImported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernStThemeNoColors": "“{name}” không có dấu ngoặc kép hoặc màu in nghiêng hoặc CSS tùy chỉnh để sử dụng",
+  "@tavernStThemeNoColors": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPromptContent": "Nội dung",
+  "tavernPromptRole": "Nói như",
+  "tavernPromptRoleSystem": "Hệ thống",
+  "tavernPromptRoleUser": "người dùng",
+  "tavernPromptRoleAssistant": "Trợ lý",
+  "tavernPromptPosition": "Vị trí",
+  "tavernPromptRelative": "theo thứ tự",
+  "tavernPromptInChat": "Trong cuộc trò chuyện",
+  "tavernPromptDepth": "Độ sâu",
+  "tavernPromptDepthNote": "Chèn tin nhắn {depth} từ cuối (0 = cuối cùng), chẳng hạn như In-Chat của ST.",
+  "@tavernPromptDepthNote": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPromptRelativeNote": "Đã gửi ở nơi đặt thứ tự của cài đặt trước, giống như Người thân của ST.",
+  "tavernPromptPlace": "Đang trò chuyện · chiều sâu {depth}",
+  "@tavernPromptPlace": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernPromptOrder": "Đặt hàng ở độ sâu này",
+  "tavernPromptOrderNote": "Khi một số ở cùng một độ sâu, số nhỏ hơn sẽ xuất hiện trước (100 theo mặc định).",
+  "tavernPromptForbid": "Giữ thẻ không bị thay thế",
+  "tavernPromptForbidMain": "Lời nhắc hệ thống của chính thẻ sẽ không thay thế lời nhắc này.",
+  "tavernPromptForbidJailbreak": "Hướng dẫn sau lịch sử của thẻ sẽ không thay thế hướng dẫn này.",
+  "tavernLoreCommon": "chung",
+  "tavernLoreMore": "Thêm",
+  "tavernLorePosAnTop": "Trước ghi chú của tác giả",
+  "tavernLorePosAnBottom": "Sau ghi chú của tác giả",
+  "tavernLorePosExampleTop": "Trước ví dụ",
+  "tavernLorePosExampleBottom": "Sau ví dụ",
+  "tavernLorePosOutlet": "Ổ cắm",
+  "tavernLoreLogic": "Cách tính khóa phụ",
+  "tavernLoreLogicAndAny": "bất kỳ",
+  "tavernLoreLogicAndAll": "Tất cả",
+  "tavernLoreLogicNotAny": "không có",
+  "tavernLoreLogicNotAll": "Không phải tất cả",
+  "tavernLoreProbability": "Cơ hội",
+  "tavernLoreCase": "Phân biệt chữ hoa chữ thường",
+  "tavernLoreWhole": "Toàn bộ từ",
+  "tavernLoreDefault": "Mặc định",
+  "tavernLoreYes": "Có",
+  "tavernLoreNo": "Không",
+  "tavernLorePosDepth": "Ở độ sâu",
+  "tavernLibraryBookOpen": "Bài dự thi",
+  "tavernLibraryBookNote": "Những thay đổi được ghi lại trong cuốn sách này; bất cứ nơi nào nó bị ràng buộc sử dụng chúng từ lượt tiếp theo.",
+  "tavernBranchDelete": "Xóa chi nhánh này",
+  "tavernBranchDeleteTitle": "Xóa chi nhánh này?",
+  "tavernBranchDeleteMessage": "Xóa tin nhắn {count} trên nhánh này và các nhánh của nó (có thể hoàn tác trong thời gian ngắn). Đường dây hoạt động của bạn không bị ảnh hưởng.",
+  "@tavernBranchDeleteMessage": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernLetterFrom": "Một lá thư từ {from}",
+  "@tavernLetterFrom": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernLetter": "một lá thư",
+  "tavernComponentMore": "Hiển thị tất cả",
+  "tavernComponentLess": "Hiển thị ít hơn",
+  "tavernItemTaken": "có",
+  "tavernClue": "đầu mối",
+  "tavernPhoneFrom": "Tin nhắn từ {from}",
+  "@tavernPhoneFrom": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernPhoneMessage": "Một tin nhắn",
+  "tavernRollCheck": "Kiểm tra: {skill}",
+  "@tavernRollCheck": {
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernRoll": "cuộn",
+  "tavernRollSuccess": "thành công",
+  "tavernRollFailure": "Thất bại",
+  "tavernGameHere": "Một trò chơi nhỏ sẽ diễn ra ở đây; nó chưa thể chơi được ở đây",
+  "tavernCanvasReplied": "{name} đã trả lời",
+  "@tavernCanvasReplied": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernMvuIssues": "Các biến của thẻ này gặp vấn đề",
+  "tavernMvuUnfinished": "Các biến của thông báo này chưa được cập nhật đầy đủ; văn bản của nó được giữ",
+  "tavernRegexEdit": "Chỉnh sửa quy tắc",
+  "tavernRegexFieldName": "Tên",
+  "tavernRegexFieldFindHelp": "Viết /mẫu/cờ, ví dụ: /(xin chào|tạm biệt)/gi",
+  "tavernRegexFieldReplaceHelp": "$1 là nhóm đầu tiên; {{match}} là cả trận đấu",
+  "tavernRegexFieldTrim": "Cắt bỏ đầu tiên",
+  "tavernRegexFieldTrimHelp": "Mỗi dòng một cái, được cắt khỏi que diêm trước khi nó được thay thế",
+  "tavernRegexPlacement": "Áp dụng cho",
+  "tavernRegexPlaceUser": "Tin nhắn của bạn",
+  "tavernRegexPlaceAi": "Trả lời",
+  "tavernRegexPlaceSlash": "Lệnh gạch chéo",
+  "tavernRegexPlaceWorld": "Thông tin thế giới",
+  "tavernRegexPlaceReasoning": "Lý luận",
+  "tavernRegexPhase": "Thay đổi",
+  "tavernRegexPhaseWrite": "văn bản",
+  "tavernRegexPhaseDisplay": "Hiển thị",
+  "tavernRegexPhasePrompt": "Lời nhắc",
+  "tavernRegexPhaseBoth": "Cả hai",
+  "tavernRegexPhaseNote": "Văn bản: viết lại tin nhắn đã lưu. Hiển thị: chỉ những gì bạn nhìn thấy. Lời nhắc: chỉ những gì được gửi đến mô hình.",
+  "tavernRegexMinDepth": "Từ độ sâu",
+  "tavernRegexMaxDepth": "Để chiều sâu",
+  "tavernRegexDepthHelp": "Trống có nghĩa là bất kỳ; 0 là tin nhắn mới nhất",
+  "tavernRegexSubstitute": "Macro trong mẫu",
+  "tavernRegexSubstituteNone": "Rời khỏi",
+  "tavernRegexSubstituteRaw": "Mở rộng",
+  "tavernRegexSubstituteEscaped": "Mở rộng đã thoát",
+  "tavernRegexRunOnEdit": "Ngoài ra khi một tin nhắn được chỉnh sửa",
+  "tavernRegexFieldEnabled": "Sử dụng quy tắc này",
+  "tavernRegexSavedIncompatible": "Đã lưu. Quy tắc này không thể chạy ở đây nên nó bị bỏ qua",
+  "tavernRegexGone": "Quy tắc này không còn nữa; quay lại danh sách",
+  "tavernRegexDeferred": "Nó sử dụng macro; liệu nó có chạy hay không chỉ được biết khi nó chạy",
+  "tavernRegexTryDraft": "Hãy thử điền vào",
+  "tavernRegexDepthAny": "bất kỳ",
+  "tavernCanvas": "Canvas toàn trang (dùng thử)",
+  "tavernCardScriptsHint": "{count, plural, =1{1 card script needs Whole-page canvas} other{{count} card scripts need Whole-page canvas}}",
+  "@tavernCardScriptsHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernCardScriptsHintAction": "Bật",
+  "tavernRender": "Nó hiển thị như thế nào",
+  "tavernRenderSubtitle": "Áp dụng cho các cuộc trò chuyện 1v1 của nhân vật này. Kiểu dáng cần xem trên web hoặc canvas; tập lệnh chỉ chạy trên canvas",
+  "tavernRenderText": "văn bản",
+  "tavernRenderIslands": "Trang",
+  "tavernRenderCanvas": "Vải bạt",
+  "tavernCanvasSubtitle": "Hiển thị toàn bộ cuộc trò chuyện dưới dạng một trang web kiểu ST để chạy các kiểu tin nhắn và tập lệnh thẻ (chuyển đổi tính năng chặn tập lệnh ở trên để tắt). Không được sử dụng trong chế độ tiểu thuyết trực quan.",
+  "tavernCanvasReloaded": "Trang được tải lại",
+  "tavernLowPower": "Trang tiết kiệm năng lượng",
+  "tavernLowPowerSubtitle": "Không có hình động mờ hoặc lặp trong các trang web của thẻ, nhờ đó điện thoại chạy mượt mà hơn",
+  "tavernGroupSpeaking": "{name} đang nói",
+  "@tavernGroupSpeaking": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupThen": "thì {names}",
+  "@tavernGroupThen": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupNoSpeakers": "Không ai thực hiện lượt này. Nhấn vào tên ở trên để họ nói.",
+  "tavernGroupSpeakNext": "Hãy để họ tiếp tục",
+  "tavernGroupNew": "Trò chuyện nhóm mới",
+  "tavernGroupMembers": "Ai ở trong đó",
+  "tavernGroupMembersNote": "Theo thứ tự đã chọn; máy chủ đầu tiên.",
+  "tavernGroupHost": "Máy chủ",
+  "tavernGroupTitle": "Tên",
+  "tavernGroupActivation": "Thay phiên nhau",
+  "tavernGroupNatural": "tự nhiên",
+  "tavernGroupListOrder": "theo thứ tự",
+  "tavernGroupRandom": "Ngẫu nhiên",
+  "tavernGroupManual": "Hướng dẫn sử dụng",
+  "tavernGroupDirector": "Giám đốc",
+  "tavernGroupNaturalNote": "Như SillyTavern đã làm: ai được nêu tên sẽ nói trước, những người còn lại sẽ nói như thế nào.",
+  "tavernGroupListOrderNote": "Mỗi lượt đi xuống danh sách từ trên xuống (những lượt tắt tiếng sẽ bị bỏ qua).",
+  "tavernGroupRandomNote": "Mỗi lượt chọn một người chưa nói kể từ dòng cuối cùng của bạn.",
+  "tavernGroupManualNote": "Không ai tự mình nói; nhấn vào tên phía trên hộp để họ nói.",
+  "tavernGroupDirectorNote": "Đạo diễn chọn người nói tiếp theo khi câu chuyện diễn ra.",
+  "tavernGroupPickTwo": "Chọn ít nhất hai",
+  "tavernGroupCreate": "Tạo ({count})",
+  "@tavernGroupCreate": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernGroupCreateFailed": "Không thể tạo nhóm: {reason}",
+  "@tavernGroupCreateFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupTag": "Nhóm",
+  "tavernGroupMemberCount": "{count} thành viên",
+  "@tavernGroupMemberCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernGroupSettings": "Cài đặt nhóm",
+  "tavernGroupMaxSpeakers": "Nhiều nhất mỗi lượt",
+  "tavernGroupSelfResponses": "Có thể tự trả lời",
+  "tavernGroupSelfResponsesNote": "Người nói cuối cùng có thể nói lại ở lượt này.",
+  "tavernGroupHostNote": "Được tổ chức bởi {name}: trạng thái chia sẻ của câu chuyện tồn tại trên thẻ đó.",
+  "@tavernGroupHostNote": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernGroupMuted": "Đã tắt tiếng",
+  "tavernGroupMutedNote": "Sẽ không tự mình nói; vẫn nói khi được đặt tên.",
+  "tavernGroupTalkativeness": "tính nói nhiều",
+  "tavernGroupTalkativenessNote": "Trong các lượt tự nhiên, càng cao thì càng dễ nói.",
+  "tavernGroupHelperModel": "Mô hình trợ giúp",
+  "tavernGroupHelperModelNote": "Tuyệt vời cho các nhân vật phụ: auto sử dụng DeepSeek Flash (không cần suy nghĩ) hoặc mô hình chính ở nơi khác.",
+  "tavernGroupMoveUp": "Di chuyển lên",
+  "tavernGroupMoveDown": "Di chuyển xuống",
+  "tavernGroupRemove": "Xóa khỏi nhóm",
+  "tavernGroupAdd": "Thêm một nhân vật",
+  "tavernGroupNoOthers": "Mọi người trên kệ đều ở trong đó",
+  "tavernGroupUnavailable": "Thiếu thẻ",
+  "tavernGroupSaveFailed": "Không thể lưu: {reason}",
+  "tavernGroupErrorNotGroup": "Đây không còn là cuộc trò chuyện nhóm nữa",
+  "tavernGroupErrorCharacterNotFound": "Thẻ của nhân vật đó đã biến mất",
+  "tavernGroupErrorMemberExists": "Nhân vật đó đã có trong nhóm",
+  "tavernGroupErrorMemberNotFound": "Nhân vật đó không còn trong nhóm",
+  "tavernGroupErrorInvalidMembers": "Các thành viên không thể lặp lại và một nhóm cần có ít nhất một ký tự",
+  "tavernGroupErrorInvalidTalkativeness": "Khả năng nói nhiều đi từ 0 đến 1",
+  "tavernGroupErrorInvalidLimit": "Ít nhất một thành viên phát biểu mỗi vòng",
+  "tavernGroupErrorInvalidOrder": "Thứ tự đó không phù hợp với các thành viên; mở lại và sắp xếp lại",
+  "tavernGroupErrorHostInUse": "Nhân vật này tổ chức một cuộc trò chuyện nhóm; xóa cuộc trò chuyện đó trước",
+  "tavernGroupErrorInvalidTitle": "Tên của cuộc trò chuyện nhóm không được để trống",
+  "tavernToolRollUnsettled": "🎲 {dice}: kết quả chưa được xác nhận",
+  "@tavernToolRollUnsettled": {
+    "placeholders": {
+      "dice": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolRollNotDone": "🎲 {dice}: chưa lăn",
+  "@tavernToolRollNotDone": {
+    "placeholders": {
+      "dice": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolRollPass": "mục tiêu {target}, đã vượt qua",
+  "@tavernToolRollPass": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolRollFail": "mục tiêu {target}, trượt",
+  "@tavernToolRollFail": {
+    "placeholders": {
+      "target": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolMemory": "Muốn nhớ: \"{text}\"",
+  "@tavernToolMemory": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryAccept": "Ghi nhớ",
+  "tavernToolMemoryReject": "Không",
+  "tavernToolMemoryStaged": "Quyết định khi lượt này được viết",
+  "tavernToolMemoryIneligible": "Chưa thể quyết định bây giờ: {reason}",
+  "@tavernToolMemoryIneligible": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryAccepted": "Đã nhớ",
+  "tavernToolMemoryAuto": "Được ghi nhớ bằng cài đặt tự động",
+  "tavernToolMemoryRejected": "Không được nhớ",
+  "tavernToolMemoryInactive": "Lượt này không kết thúc bình thường; không nhớ",
+  "tavernToolMemoryWaiting": "Quyết định cuối cùng của bạn vẫn chưa được thông qua",
+  "tavernToolMemoryNotApplied": "Không nhớ: {reason}",
+  "@tavernToolMemoryNotApplied": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolMemoryFailed": "Chưa vượt qua: {detail}",
+  "@tavernToolMemoryFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernToolReasonRevision": "nó đã thay đổi; làm mới và quyết định lại",
+  "tavernToolReasonResolved": "đã quyết định rồi",
+  "tavernToolReasonContext": "cuộc trò chuyện đã thay đổi",
+  "tavernToolReasonDeleted": "câu trả lời đó đã bị xóa",
+  "tavernToolReasonChanged": "câu trả lời đó đã được chỉnh sửa",
+  "tavernToolReasonBranch": "không có trên nhánh hiện tại",
+  "tavernToolReasonInactive": "không còn hoạt động",
+  "tavernToolReasonUnknown": "lý do không rõ",
+  "tavernToolPolicy": "Công cụ",
+  "tavernToolPolicyRoll": "Để nhân vật tung xúc xắc",
+  "tavernToolPolicyRollSubtitle": "Khi một câu trả lời cần cuộn, quán rượu sẽ cuộn nó và giữ kết quả",
+  "tavernToolPolicyRemember": "Để nhân vật ghi chú",
+  "tavernToolPolicyRememberSubtitle": "Những gì một nhân vật thấy đáng ghi nhớ sẽ được ghi vào bộ nhớ, như được ghi bên dưới",
+  "tavernToolPolicyMode": "Giữ ghi chú",
+  "tavernToolPolicyModeAsk": "Hãy hỏi tôi trước",
+  "tavernToolPolicyModeAuto": "Tự động",
+  "tavernToolPolicyDiagnostics": "Không thể đọc được một phần cài đặt này; công cụ của nó hiện đã tắt",
+  "tavernToolPolicyNote": "Chỉ hoạt động trên DeepSeek khi không suy nghĩ. Có hiệu lực ở lượt tiếp theo; thẻ có thể ghi đè.",
+  "tavernToolPolicyFailed": "Không thay đổi: {detail}",
+  "@tavernToolPolicyFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChatTools": "Công cụ trong cuộc trò chuyện này",
+  "tavernChatToolFollow": "Như đã đặt",
+  "tavernChatToolOn": "Bật",
+  "tavernChatToolOff": "Tắt",
+  "tavernChatToolNow": "Trong cuộc trò chuyện này: xúc xắc {roll}, kỷ niệm {remember}",
+  "@tavernChatToolNow": {
+    "placeholders": {
+      "roll": {
+        "type": "String"
+      },
+      "remember": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChatToolHeld": "Cài đặt quán rượu nào đã tắt sẽ vẫn tắt, ngay cả khi ở đây",
+  "tavernInspectRequests": "{count} yêu cầu",
+  "@tavernInspectRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernInspectUsageTotals": "Trong {prompt} (được lưu trong bộ nhớ đệm {hit}) · ra {completion}",
+  "@tavernInspectUsageTotals": {
+    "placeholders": {
+      "prompt": {
+        "type": "String"
+      },
+      "hit": {
+        "type": "String"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsagePrompt": "trong",
+  "tavernReqUsageCache": "Đã lưu vào bộ nhớ đệm",
+  "tavernReqUsageCompletion": "Ra ngoài",
+  "tavernReqUsageLine": "{field}: {parts}",
+  "@tavernReqUsageLine": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      },
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsageJoin": ",",
+  "tavernReqUsageKnown": "{known} đã biết",
+  "@tavernReqUsageKnown": {
+    "placeholders": {
+      "known": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernReqUsageUnknown": "{count} không biết",
+  "@tavernReqUsageUnknown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernReqUsageMissing": "{count} chưa được báo cáo",
+  "@tavernReqUsageMissing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernReqUsageInvalid": "{count} đã báo cáo sai",
+  "@tavernReqUsageInvalid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernToolFailBudget": "Đạt giới hạn công cụ của lượt này và dừng lại; xúc xắc đã tung vẫn được tính.",
+  "tavernToolFailBatch": "Mô hình yêu cầu quá nhiều công cụ cùng một lúc; đợt đó không được chạy",
+  "tavernToolFailProtocol": "Lệnh gọi công cụ của mô hình không đúng định dạng và không được chạy",
+  "tavernToolFailSnapshot": "Câu trả lời của mô hình này không thể tiếp tục bằng các công cụ nên nó dừng ở đây",
+  "tavernToolFailReceipt": "Không thể lưu kết quả của công cụ; kiểm tra lại lượt này ngay",
+  "tavernToolFailAnchor": "Cuộc trò chuyện đã thay đổi trong lượt này nên nó không tiếp tục",
+  "tavernToolFail": "Đã xảy ra lỗi với một công cụ",
+  "tavernToolFailDetail": "Đã xảy ra lỗi với một công cụ: {detail}",
+  "@tavernToolFailDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceUnsettled": "Kết quả vẫn chưa được xác nhận; kiểm tra lại",
+  "tavernDicePending": "Lần quay cuối cùng của bạn chưa được xác nhận",
+  "tavernDiceRecheck": "Kiểm tra lại",
+  "tavernDiceForget": "Hãy để nó đi",
+  "tavernDiceBusy": "Hiện tại đang bận; cuộn khi lượt này được viết",
+  "tavernDiceOff": "Xúc xắc bị tắt trong cài đặt quán rượu",
+  "tavernDiceFailed": "Chưa lăn: {detail}",
+  "@tavernDiceFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDiceNotSaved": "Chưa vượt qua: {detail}",
+  "@tavernDiceNotSaved": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "@tavernGroupSaveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannel": "Kênh",
+  "tavernChannelDeepSeek": "tìm kiếm sâu",
+  "tavernChannelDeepSeekNote": "Sử dụng khóa DeepSeek của ứng dụng",
+  "tavernChannelAdd": "Thêm kênh",
+  "tavernChannelEdit": "Chỉnh sửa kênh",
+  "tavernChannelsNote": "Thêm bất kỳ điểm cuối tương thích OpenAI nào (rơle, OpenRouter, mô hình cục bộ). Chìa khóa luôn được lưu trữ an toàn trên điện thoại này. Ước tính chi phí chỉ bao gồm DeepSeek; những người khác hiển thị mã thông báo.",
+  "tavernChannelName": "Tên",
+  "tavernChannelNameHint": "Để trống để sử dụng địa chỉ",
+  "tavernChannelBaseUrlInvalid": "Bắt đầu bằng http:// hoặc https://",
+  "tavernChannelKeyOptional": "Máy chủ cục bộ không có khóa có thể để trống mục này",
+  "tavernChannelKeyKept": "Một chìa khóa được lưu; để trống để giữ nó",
+  "tavernChannelFetchModels": "Tìm nạp danh sách",
+  "tavernChannelFetching": "Đang tìm nạp…",
+  "tavernChannelFetchFailed": "Không thể lấy được danh sách model ({detail}). Bạn có thể gõ tên mô hình.",
+  "@tavernChannelFetchFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannelNoModels": "Dịch vụ này không liệt kê mô hình nào. Nhập tên mô hình.",
+  "tavernChannelModelHint": "Tên model mà nhà cung cấp của bạn cung cấp",
+  "tavernChannelModelMissing": "Nhập tên mẫu",
+  "tavernChannelPickModel": "Chọn một mô hình",
+  "tavernChannelSearchModels": "Tìm kiếm mô hình",
+  "tavernChannelDeepSeekApi": "Gửi dưới dạng API của DeepSeek",
+  "tavernChannelDeepSeekApiNote": "Cho phép tiếp tục và suy nghĩ DeepSeek—chỉ bật cho DeepSeek hoặc rơle trong suốt.",
+  "tavernChannelDelete": "Xóa kênh",
+  "tavernChannelDeleteTitle": "Xóa “{name}”?",
+  "@tavernChannelDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernChannelDeleteMessage": "Chìa khóa của nó cũng bị xóa. Nếu nó được sử dụng, DeepSeek sẽ tiếp quản.",
+  "tavernChannelCopyFromApp": "Sao chép từ các kênh của ứng dụng",
+  "tavernSetupDeepSeek": "Thêm khóa API DeepSeek",
+  "tavernSetupChannelNote": "Mô hình bên thứ ba, chuyển tiếp hoặc địa phương",
+  "tavernChannelFromApp": "Quán rượu hiện sử dụng “{name}” từ ứng dụng",
+  "@tavernChannelFromApp": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernModelName": "Tên mẫu",
+  "tavernNumberCustom": "tùy chỉnh",
+  "tavernNumberType": "Nhập một số",
+  "tavernNumberRange": "Nhập một số từ {min} đến {max}",
+  "@tavernNumberRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernNumberRangeWhole": "Nhập một số nguyên từ {min} đến {max}",
+  "@tavernNumberRangeWhole": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernTopP": "Top P",
+  "tavernPresencePenalty": "hình phạt có mặt",
+  "tavernFrequencyPenalty": "Hình phạt tần suất",
+  "tavernPresetSampling": "Lấy mẫu",
+  "tavernChannelHeaders": "Tiêu đề yêu cầu (tùy chọn)",
+  "tavernChannelHeadersNote": "Mỗi dòng một cái, dưới dạng “Tên: giá trị”. Được giữ trong bộ lưu trữ an toàn của điện thoại này, giống như chìa khóa.",
+  "tavernChannelHeadersInvalid": "Viết từng dòng là “Tên: giá trị”",
+  "tavernAuxiliary": "Mô hình trợ giúp",
+  "tavernAuxiliaryNote": "Dùng cho đạo diễn, chọn người phát biểu trong nhóm và bí mật",
+  "tavernAuxiliaryAuto": "tự động",
+  "tavernAuxiliaryAutoNote": "Theo dõi kênh chính: Flash trên DeepSeek, mô hình tương tự ở nơi khác",
+  "tavernAuxiliaryDeepSeek": "Flash tìm kiếm sâu",
+  "tavernChannelKeyClear": "Xóa",
+  "tavernChannelKeyCleared": "Chìa khóa sẽ bị xóa khi bạn lưu",
+  "tavernDrafts": "Bản nháp",
+  "tavernDraftsSubtitle": "Các thay đổi sẽ ở dạng bản nháp cho đến khi bạn chọn nội dung thực sự",
+  "tavernDraftsForCard": "Đổi thẻ này bằng AI",
+  "tavernDraftsEmpty": "Chưa có bản nháp nào",
+  "tavernDraftsEmptyOwn": "Bắt đầu một bản nháp và cho AI biết cách thay đổi thẻ này.",
+  "tavernDraftsEmptyAll": "Bắt đầu một cái từ trang của một ký tự hoặc từ một tệp: nó vẫn là bản nháp, không có gì được nhập.",
+  "tavernDraftNew": "Dự thảo mới",
+  "tavernDraftFromFile": "Bản nháp từ một tập tin",
+  "tavernDraftSeedUnsupported": "{name} không phải là một lá bài hay một cuốn sách truyền thuyết",
+  "@tavernDraftSeedUnsupported": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraft": "bản nháp",
+  "tavernDraftSubtitle": "Ở đây chưa có gì là thật",
+  "tavernDraftGone": "Bản nháp này đã biến mất",
+  "tavernDraftKindCharacter": "Thẻ",
+  "tavernDraftKindPreset": "cài sẵn",
+  "tavernDraftNewSource": "{name} (chưa lưu)",
+  "@tavernDraftNewSource": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftGreetings": "Lời chào khác",
+  "tavernDraftEntry": "Mục nhập {n}",
+  "@tavernDraftEntry": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftNoChanges": "Chưa có thay đổi nào",
+  "tavernDraftNoChangesHint": "Nói cho AI bên dưới biết điều gì cần thay đổi",
+  "tavernDraftBefore": "đã là",
+  "tavernDraftAfter": "Trở thành",
+  "tavernDraftAbsent": "(không có)",
+  "tavernDraftRemoved": "Đã xóa",
+  "tavernDraftAppliedChange": "Đã áp dụng",
+  "tavernDraftDependsOn": "Đi kèm với {n} (các) thay đổi trước đó",
+  "@tavernDraftDependsOn": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRemoveChange": "Đưa cái này ra khỏi bản nháp",
+  "tavernDraftApply": "Nộp hồ sơ {n}",
+  "@tavernDraftApply": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftSaveNew": "Lưu như mới",
+  "tavernDraftSavedNew": "Đã lưu dưới dạng mới",
+  "tavernDraftChecked": "Đã kiểm tra: không tìm thấy gì",
+  "tavernDraftCannotApply": "Regex và các bản nháp cài sẵn có thể được xem trước, chưa được áp dụng",
+  "tavernDraftApplied": "Áp dụng cho {name}",
+  "@tavernDraftApplied": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftNoChange": "Giống như bây giờ: không có gì thay đổi",
+  "tavernDraftNotApplied": "Không áp dụng: {reason}",
+  "@tavernDraftNotApplied": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftUnconfirmed": "Việc viết vẫn chưa được xác nhận. Đừng lặp lại nó; kiểm tra lịch sử trong một thời gian.",
+  "tavernDraftApplyUnknown": "Không trả lời ({reason}); chạm lại tiếp tục thao tác tương tự",
+  "@tavernDraftApplyUnknown": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftBehind": "“{name}” đã thay đổi kể từ khi bản nháp này bắt đầu. Tiếp tục sử dụng phiên bản mới nhất và xem lại các chỉnh sửa của bạn.",
+  "@tavernDraftBehind": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftCatchUp": "Tiếp tục từ bây giờ",
+  "tavernDraftChangedMeanwhile": "Dự thảo vừa thay đổi; đã tải lại",
+  "tavernDraftPending": "Lần viết cuối cùng không được xác nhận; nó chưa thể được áp dụng lại",
+  "tavernDraftDelete": "Xóa bản nháp",
+  "tavernDraftDeleteTitle": "Xóa bản nháp này?",
+  "tavernDraftDeleteBody": "Chỉ có bản nháp đi; những gì đã được áp dụng vẫn còn.",
+  "tavernDraftAskHint": "Thay đổi những gì? ví dụ. một lời chào mát mẻ hơn",
+  "tavernDraftAiSend": "Hỏi AI",
+  "tavernDraftAiStop": "Dừng lại",
+  "tavernDraftAiTitle": "trí tuệ nhân tạo",
+  "tavernDraftAiRunning": "Đang làm việc…",
+  "tavernDraftAiDone": "Xong: những thay đổi ở trên; chọn và áp dụng",
+  "tavernDraftAiStopped": "Đã dừng",
+  "tavernDraftAiConflict": "Trong khi đó dự thảo đã thay đổi; AI đã dừng lại",
+  "tavernDraftAiBudget": "Bốn yêu cầu được sử dụng; nó dừng lại ở đây",
+  "tavernDraftAiFailed": "Đã xảy ra lỗi",
+  "tavernDraftAiInterrupted": "Bị gián đoạn (ứng dụng đã đóng)",
+  "tavernDraftEarlier": "Đã hỏi trước",
+  "tavernDraftRunReceipts": "{changes} chỉnh sửa · {requests} yêu cầu",
+  "@tavernDraftRunReceipts": {
+    "placeholders": {
+      "changes": {
+        "type": "int"
+      },
+      "requests": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftHistory": "Phiên bản",
+  "tavernDraftHistoryEmpty": "Chưa có phiên bản nào được ghi lại",
+  "tavernDraftHistoryNote": "Khôi phục lưu dưới dạng phiên bản mới; các phiên bản, hình ảnh và cuộc trò chuyện mới hơn vẫn được giữ nguyên.",
+  "tavernDraftVersion": "Phiên bản {n}",
+  "@tavernDraftVersion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftVersionCurrent": "hiện tại",
+  "tavernDraftRestore": "Quay lại với nó",
+  "tavernDraftRestoreTitle": "Quay lại phiên bản {n}?",
+  "@tavernDraftRestoreTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRestoreBody": "Nó được lưu dưới dạng phiên bản mới.",
+  "tavernDraftRestored": "Quay lại phiên bản {n}",
+  "@tavernDraftRestored": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftRestoreMoved": "Trong khi đó nó đã thay đổi; thử lại",
+  "tavernDraftPrompt": "Nhắc nhở với dự thảo",
+  "tavernDraftPromptSubtitle": "Lượt tiếp theo sẽ gửi những gì với những thay đổi được đánh dấu; không có gì được gửi",
+  "tavernDraftPromptFrom": "Sau đó trò chuyện",
+  "tavernDraftPromptFirst": "Cuộc trò chuyện mới",
+  "tavernDraftPromptText": "Dòng tiếp theo (tùy chọn)",
+  "tavernDraftPromptTextHint": "Bạn sẽ nói gì",
+  "tavernDraftPromptShow": "Hiển thị lời nhắc",
+  "tavernDraftPromptComplete": "Lời nhắc",
+  "tavernDraftPromptUnsupported": "Không thể kết hợp một phần của thẻ này một cách trung thực trong bản xem trước",
+  "tavernDraftPromptNote": "Các tập lệnh của thẻ không chạy trong bản xem trước.",
+  "tavernDraftUsagePartial": "Đã báo cáo: trong {prompt} · ngoài {completion} (một số yêu cầu không báo cáo gì)",
+  "@tavernDraftUsagePartial": {
+    "placeholders": {
+      "prompt": {
+        "type": "String"
+      },
+      "completion": {
+        "type": "String"
+      }
+    }
+  },
+  "tavernDraftTrial": "Hãy thử nó",
+  "tavernDraftTrialSubtitle": "Một vài dòng với bản nháp trong cuộc trò chuyện riêng; cuộc trò chuyện thực sự không được chạm vào",
+  "tavernDraftTrialNote": "Mô hình thực sự được yêu cầu và thanh toán khi đã qua sử dụng; nhiều nhất là bốn dòng.",
+  "tavernDraftTrialLine": "Dòng {n}",
+  "@tavernDraftTrialLine": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDraftTrialMore": "Thêm một dòng",
+  "tavernDraftTrialPlay": "Bắt đầu",
+  "tavernDraftTrialRunning": "Đang chơi…",
+  "tavernDraftTrialDone": "Xong",
+  "tavernDraftTrialUnsupported": "Chưa thể thử bản nháp này",
+  "tavernImportFromDeepSeek": "Mang lại từ DeepSeek",
+  "tavernImportFromDeepSeekSubtitle": "Chọn ZIP được xuất trong cài đặt của DeepSeek",
+  "tavernDeepSeekTitle": "Mang các cuộc trò chuyện từ DeepSeek sang",
+  "tavernDeepSeekFound": "{count} cuộc trò chuyện được tìm thấy. Đánh dấu vào những cái để tiếp tục.",
+  "@tavernDeepSeekFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekMessages": "{count} tin nhắn",
+  "@tavernDeepSeekMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekUntitled": "Trò chuyện không có tiêu đề",
+  "tavernDeepSeekAlready": "Đã ở đây rồi; nhấn để mở",
+  "tavernDeepSeekMore": "Hiển thị thêm ({count} trái)",
+  "@tavernDeepSeekMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekTake": "Mang qua ({count})",
+  "@tavernDeepSeekTake": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernDeepSeekTaking": "Đưa qua…",
+  "tavernDeepSeekNotExport": "Đây không phải là bản xuất trò chuyện DeepSeek",
+  "tavernDeepSeekNotExportMessage": "Chọn ZIP mà DeepSeek cung cấp cho bạn khi bạn xuất tất cả các cuộc trò chuyện",
+  "tavernDeepSeekFailed": "Không thể mang nó qua; thử lại",
+  "tavernDeepSeekTaken": "{count} cuộc trò chuyện được mang tới; phần còn lại nằm trong danh sách trò chuyện",
+  "@tavernDeepSeekTaken": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tavernIslandStoryWaiting": "Đang tải dữ liệu của tin nhắn này…",
+  "tavernIslandStoryFailed": "Không thể đọc được dữ liệu của tin nhắn này: {reason}",
+  "@tavernIslandStoryFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

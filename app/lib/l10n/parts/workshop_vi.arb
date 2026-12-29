@@ -1,0 +1,206 @@
+{
+  "workshopTitle": "Xưởng",
+  "workshopSubtitle": "Chủ đề, thú cưng và bạn đồng hành do người khác tạo ra. Cài đặt những cái bạn thích",
+  "workshopEntrySubtitle": "Tìm thú cưng và bạn đồng hành của người khác",
+  "workshopTabBrowse": "Duyệt qua",
+  "workshopTabMine": "Video tải lên của tôi",
+  "workshopKindAll": "Tất cả",
+  "workshopKindPet": "Thú cưng Pixel",
+  "workshopKindCompanion": "đồng hành",
+  "workshopKindTheme": "Chủ đề",
+  "workshopSearchHint": "Tìm kiếm tác phẩm, tác giả hoặc thẻ",
+  "workshopCategoryAll": "Tất cả danh mục",
+  "workshopCategoryAi": "trí tuệ nhân tạo",
+  "workshopCategoryGame": "Trò chơi",
+  "workshopCategoryAnimal": "Động vật",
+  "workshopCategoryAnime": "Anime",
+  "workshopCategoryDsh": "DSH",
+  "workshopCategoryFandom": "người hâm mộ",
+  "workshopCategoryMinimal": "Tối thiểu",
+  "workshopCategoryGlass": "Kính",
+  "workshopCategoryRetro": "cổ điển",
+  "workshopCategoryOriginal": "Bản gốc",
+  "workshopCategoryOther": "Khác",
+  "workshopResetFilters": "Đặt lại bộ lọc",
+  "workshopGet": "Nhận",
+  "workshopRefresh": "Làm mới",
+  "workshopByAuthor": "Bởi {author}",
+  "@workshopByAuthor": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopEmptyTitle": "Chưa có gì ở đây",
+  "workshopEmptyMessage": "Chưa có nội dung tải lên nào - hãy là người đầu tiên chia sẻ những gì bạn đã thực hiện.",
+  "workshopNoMatchTitle": "Không có kết quả phù hợp",
+  "workshopNoMatchMessage": "Hãy thử từ khóa khác hoặc đặt lại bộ lọc của bạn.",
+  "workshopUnavailableTitle": "Hội thảo không thể được mở ngay bây giờ",
+  "workshopNotOpenTitle": "Workshop vẫn chưa mở",
+  "workshopNotOpenMessage": "Phiên bản này không được kết nối với dịch vụ Workshop.",
+  "workshopShowingOlder": "Không thể làm mới — hiển thị danh sách được lưu trong bộ nhớ đệm từ {when}.",
+  "@workshopShowingOlder": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopLocalUnknown": "Không thể đọc các lượt cài đặt cục bộ — Huy hiệu “Đã cài đặt” có thể đã lỗi thời.",
+  "workshopStatVersion": "Phiên bản",
+  "workshopStatSize": "Kích thước",
+  "workshopStatLicense": "Giấy phép",
+  "workshopStatUpdated": "Đã cập nhật",
+  "workshopAbout": "Giới thiệu",
+  "workshopNoDescription": "Tác giả không viết mô tả.",
+  "workshopSource": "Nguồn",
+  "workshopMinApp": "Cần DSH Go {version} hoặc mới hơn.",
+  "@workshopMinApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledVersion": "Đã cài đặt {version}",
+  "@workshopInstalledVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopUpdateTo": "Cập nhật lên {version}",
+  "@workshopUpdateTo": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstalledWithdrawn": "Phiên bản bạn cài đặt đã bị rút. Nó vẫn hoạt động; cập nhật nếu có phiên bản mới hơn được liệt kê, nếu không hãy cân nhắc xóa phiên bản đó.",
+  "workshopPhasePreparing": "Đang chuẩn bị…",
+  "workshopPhaseDownloading": "Đang tải xuống",
+  "workshopPhaseVerifying": "Đang xác minh…",
+  "workshopPhaseCancelling": "Đang hủy…",
+  "workshopProgressBytes": "{received} / {total}",
+  "@workshopProgressBytes": {
+    "placeholders": {
+      "received": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopInstallDone": "Đã cài đặt",
+  "workshopInstallDonePet": "Đã cài đặt! Chuyển sang nó trên trang Thú cưng.",
+  "workshopInstallDoneCompanion": "Đã cài đặt! Gặp cô ấy ở phòng Companion.",
+  "workshopInstallDoneTheme": "Đã cài đặt! Chuyển sang nó dưới Giao diện.",
+  "workshopThemePreviewAction": "Xem trước chủ đề",
+  "workshopThemePreviewTitle": "Xem trước chủ đề",
+  "workshopThemePreviewLoading": "Đang chuẩn bị xem trước…",
+  "workshopThemePreviewTabChat": "Trò chuyện",
+  "workshopThemePreviewTabNew": "Trò chuyện mới",
+  "workshopThemePreviewLight": "Ánh sáng",
+  "workshopThemePreviewDark": "Tối",
+  "workshopThemePreviewApplyApp": "Thử trên ứng dụng",
+  "workshopThemePreviewApplyHint": "Chỉ xem trước trong bộ nhớ — việc thoát sẽ khôi phục chủ đề hiện tại của bạn.",
+  "workshopThemePreviewStop": "Thoát xem trước",
+  "workshopThemePreviewInstall": "Cài đặt ngay bây giờ",
+  "workshopThemePreviewActiveBanner": "Xem trước trên ứng dụng - đóng hoàn toàn khi thoát",
+  "workshopInstallDoneRefreshIssue": "Đã cài đặt nhưng không thể làm mới danh sách. Mở lại trang này để xem nó.",
+  "workshopInstallCancelled": "Đã hủy. Không có gì trên điện thoại này đã được thay đổi.",
+  "workshopInstallBusy": "Một cài đặt hoặc gỡ bỏ khác vẫn đang chạy. Hãy thử lại khi nó kết thúc.",
+  "workshopReplaceTitle": "Thay thế những gì trên điện thoại này?",
+  "workshopReplaceMessage": "Một mục có cùng tên từ bên ngoài mục Workshop này đã có trên điện thoại này.\n\nViệc tiếp tục sẽ thay thế mục đó bằng “{title}” và không thể hoàn tác.",
+  "@workshopReplaceMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopReplaceConfirm": "Thay thế",
+  "workshopReport": "Báo cáo",
+  "workshopErrorNetwork": "Không có kết nối. Hãy thử lại sau.",
+  "workshopErrorTimeout": "Yêu cầu đã hết thời gian chờ. Hãy thử lại sau.",
+  "workshopErrorServer": "Lỗi dịch vụ xưởng. Hãy thử lại sau.",
+  "workshopErrorRateLimited": "Quá nhiều yêu cầu. Hãy thử lại sau một thời gian.",
+  "workshopErrorBadData": "Dữ liệu bất ngờ từ Workshop (bỏ qua). Hãy thử lại sau.",
+  "workshopErrorCatalogChanged": "Mục này vừa thay đổi. Làm mới và nhìn lại.",
+  "workshopErrorNotFound": "Không thể tìm thấy mục này. Có thể nó đã bị gỡ xuống.",
+  "workshopErrorWithdrawn": "Phiên bản này đã bị rút và không thể cài đặt được.",
+  "workshopErrorMinApp": "Hãy cập nhật ứng dụng trước để cài đặt ứng dụng này.",
+  "workshopErrorUnsupported": "Phiên bản ứng dụng này không hỗ trợ loại mặt hàng này.",
+  "workshopErrorCompanionOff": "Các mục đi kèm hiện đã bị tắt.",
+  "workshopErrorUploadOff": "Workshop hiện không nhận nội dung tải lên.",
+  "workshopErrorNoSpace": "Không đủ bộ nhớ trên điện thoại này. Giải phóng một số và thử lại.",
+  "workshopErrorStorage": "Không thể đọc hoặc ghi tập tin trên điện thoại này.",
+  "workshopErrorIntegrity": "Tải xuống không xác minh được và bị loại bỏ. Hãy thử lại.",
+  "workshopErrorDowngrade": "Phiên bản mới hơn đã được cài đặt — sẽ không hạ cấp.",
+  "workshopErrorRuntimeMissing": "Mời một nhân vật trong Phòng đồng hành trước khi cài đặt những người bạn đồng hành khác.",
+  "workshopErrorReadersBusy": "Cô ấy đang được sử dụng. Thoát khỏi Phòng đồng hành hoặc đóng cửa sổ nổi rồi thử lại.",
+  "workshopErrorInstallRecord": "Bản ghi cài đặt cục bộ không khớp - không có gì thay đổi.",
+  "workshopErrorOtherOrigin": "Cái này đã được cài đặt từ một Xưởng khác.",
+  "workshopErrorSignIn": "Đăng nhập bằng GitHub trước.",
+  "workshopErrorConsent": "Cho phép Workshop xác minh thông tin đăng nhập của bạn trước.",
+  "workshopErrorAccountMismatch": "Loại tài khoản không khớp với Workshop này. Vui lòng đăng nhập lại.",
+  "workshopErrorAccountDown": "Không thể xác minh danh tính của bạn bằng GitHub. Hãy thử lại sau.",
+  "workshopErrorPreferences": "Không thể lưu bản ghi trên điện thoại này nên bước này không thể tiếp tục.",
+  "workshopErrorBusy": "Bước trước đó vẫn đang chạy. Một khoảnh khắc.",
+  "workshopErrorCancelled": "Đã hủy.",
+  "workshopErrorUnknownResult": "Không rõ liệu điều đó đã đi qua. Hãy làm mới và kiểm tra trước khi thử lại.",
+  "workshopErrorGeneric": "Điều đó không hiệu quả. Hãy thử lại sau.",
+  "workshopErrorWithCode": "Điều đó không hiệu quả. Hãy thử lại sau. ({code})",
+  "@workshopErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopErrorPackage": "Gói chứa các tệp không hợp lệ và không thể tải lên được ({code}).",
+  "@workshopErrorPackage": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopDisclosureTitle": "Hãy để Hội thảo xác nhận danh tính GitHub của bạn",
+  "workshopDisclosureLead": "Để gửi, quản lý nội dung tải lên hoặc báo cáo các mục, Workshop sẽ xác minh tài khoản của bạn bằng cách gửi thông tin xác thực đăng nhập GitHub của bạn đến dịch vụ bên dưới để kiểm tra với GitHub.",
+  "workshopDisclosureWorker": "Hội thảo nhận được chứng chỉ",
+  "workshopDisclosureAccount": "Dịch vụ tài khoản xác nhận bạn là ai",
+  "workshopDisclosureUse": "Chỉ gửi khi gửi, quản lý nội dung tải lên hoặc báo cáo. Chỉ được sử dụng để xác minh danh tính của bạn bằng GitHub — không bao giờ được lưu trữ.",
+  "workshopDisclosureKept": "Thông tin xác thực vẫn còn trên điện thoại này cùng với sự chấp thuận của bạn đối với cả hai địa chỉ. Bạn sẽ được hỏi lại nếu một trong hai thay đổi.",
+  "workshopDisclosureStale": "Các địa chỉ vừa thay đổi. Vui lòng xác nhận những cái được hiển thị bây giờ.",
+  "workshopDisclosureAccept": "Đồng ý và tiếp tục",
+  "workshopDisclosureDecline": "Không phải bây giờ",
+  "workshopDisclosureUnsaved": "Sự đồng ý của bạn hiện được tính nhưng không thể lưu nó trên điện thoại này. Bạn có thể được hỏi lại.",
+  "workshopSignInTitle": "Đăng nhập bằng GitHub",
+  "workshopSignInLead": "Hội thảo xác định tác giả thông qua GitHub. Điều này chỉ đọc hồ sơ công khai của bạn (tên người dùng và ID) và không bao giờ chạm vào kho lưu trữ của bạn.",
+  "workshopSignInPreparing": "Nhận mã từ GitHub…",
+  "workshopSignInSteps": "Nhập mã này vào trang xác minh của GitHub và ủy quyền, sau đó quay lại đây.",
+  "workshopSignInOpen": "Sao chép và mở GitHub",
+  "workshopSignInCopied": "Đã sao chép mã",
+  "workshopSignInWaiting": "Đang chờ bạn ủy quyền trên GitHub…",
+  "workshopSignInExpired": "Mã đã hết hạn.",
+  "workshopSignInDenied": "Bạn đã hủy ủy quyền trên GitHub.",
+  "workshopSignInNetwork": "Không thể truy cập GitHub. Hãy kiểm tra kết nối và thử lại.",
+  "workshopSignInUnconfigured": "Hội thảo này chưa thiết lập đăng nhập GitHub.",
+  "workshopSignInAgain": "Nhận mã mới",
+  "workshopAccountLine": "Tài khoản GitHub {login}",
+  "workshopAccountSignOut": "Đăng xuất",
+  "workshopAccountSignedOut": "Đã đăng xuất. Để thu hồi hoàn toàn quyền truy cập, hãy xóa quyền truy cập đó trong Ứng dụng trong cài đặt GitHub.",
+  "workshopAccountSignOutFailed": "Không thể đăng xuất. Hãy thử lại sau.",
+  "@workshopAccountLine": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  }
+}

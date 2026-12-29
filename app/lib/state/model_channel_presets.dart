@@ -18,6 +18,35 @@ typedef ChannelPreset = ({
 
 const channelPresets = <ChannelPreset>[
   (
+    id: 'kilo-free',
+    name: 'Kilo Gateway (Free · 14 model)',
+    endpoints: {'openai': 'https://api.kilo.ai/api/gateway'},
+    models: [
+      'kilo-auto/free',
+      'openrouter/free',
+      'nvidia/nemotron-3.5-super-vl:free',
+      'nvidia/nemotron-3.5-lightning:free',
+      'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free',
+      'prime-intellect/intellect-4:free',
+      'upstage/solar-mini-4-5-free',
+      'recursive/flint-v1.1:free',
+      '~recursive/flint-latest:free',
+      'scaledown/toolcall:free',
+      'liquid/lfm-3-1.7b:free',
+      'particle-ai/particle-1:free',
+      'reflection/beam-contributor',
+      'stealth/glyph-cluster',
+    ],
+    piProvider: null,
+  ),
+  (
+    id: 'pollinations-free',
+    name: 'Pollinations (Free)',
+    endpoints: {'openai': 'https://text.pollinations.ai/openai'},
+    models: ['openai-fast'],
+    piProvider: null,
+  ),
+  (
     id: 'deepseek',
     name: 'DeepSeek',
     endpoints: {'anthropic': 'https://api.deepseek.com/anthropic', 'openai': 'https://api.deepseek.com'},

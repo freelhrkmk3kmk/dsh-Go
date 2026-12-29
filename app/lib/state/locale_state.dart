@@ -10,6 +10,7 @@ import 'notify_state.dart';
 /// 设置 → 语言.
 enum AppLanguage {
   system,
+  vi,
   zh,
   en,
   ja,
@@ -20,6 +21,7 @@ enum AppLanguage {
   /// The fixed locale, or null to follow the system languages.
   Locale? get locale => switch (this) {
     AppLanguage.system => null,
+    AppLanguage.vi => AppLocale.vi,
     AppLanguage.zh => AppLocale.zhCN,
     AppLanguage.en => AppLocale.en,
     AppLanguage.ja => AppLocale.ja,
@@ -29,7 +31,7 @@ enum AppLanguage {
   };
 
   static AppLanguage parse(String? v) =>
-      AppLanguage.values.firstWhere((l) => l.name == v, orElse: () => AppLanguage.system);
+      AppLanguage.values.firstWhere((l) => l.name == v, orElse: () => AppLanguage.vi);
 }
 
 class AppLanguageController extends Notifier<AppLanguage> {
@@ -40,7 +42,7 @@ class AppLanguageController extends Notifier<AppLanguage> {
   /// What the app starts with: [load] fills it in before runApp so the first
   /// frame is already in the chosen language. Tests pin zh
   /// (test/flutter_test_config.dart).
-  static AppLanguage initial = AppLanguage.system;
+  static AppLanguage initial = AppLanguage.vi;
 
   /// Reads the stored choice into [initial].
   static Future<void> load() async {

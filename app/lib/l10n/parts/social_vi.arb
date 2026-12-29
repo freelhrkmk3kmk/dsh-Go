@@ -1,0 +1,310 @@
+{
+  "porchTab": "Hiên nhà",
+  "porchTitle": "Hiên nhà",
+  "porchPulse": "{online} đang hòa nhịp · {today} bên bờ biển hôm nay",
+  "@porchPulse": {
+    "placeholders": {
+      "online": {
+        "type": "int",
+        "format": "decimalPattern"
+      },
+      "today": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "porchPulseHidden": "Lặn · hàng xóm hiện không thể tìm thấy nhà của bạn",
+  "porchCardSection": "Thẻ trang phục",
+  "porchCardHint": "Hàng xóm chỉ nhìn thấy những gì trên thẻ này",
+  "porchCardPending": "Chưa có mặt ở bưu điện; nó sẽ tắt khi bạn trực tuyến",
+  "porchCardDraftBadge": "bản nháp",
+  "porchCardDrafting": "Cô ấy đang chọn đồ để mặc…",
+  "porchCardRedraft": "Hãy thử cái khác",
+  "porchCardWear": "Mặc cái này đi",
+  "porchCardStart": "Soạn thảo một cái cho cô ấy",
+  "porchCardStartBody": "Chỉ viết từ tên và tính cách của cô ấy - không bao giờ là ký ức hoặc cuộc trò chuyện của cô ấy. Không có gì xảy ra cho đến khi bạn xác nhận.",
+  "porchCardOwnerLine": "{owner} bạn đồng hành",
+  "@porchCardOwnerLine": {
+    "placeholders": {
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "porchCardShowCode": "Mã ghép nối",
+  "porchCardTapToEdit": "Nhấn vào bất cứ thứ gì để chỉnh sửa nó",
+  "porchStampVisitor": "KHÁCH HÀNG",
+  "porchStampSerial": "KHÔNG. {serial}",
+  "@porchStampSerial": {
+    "placeholders": {
+      "serial": {
+        "type": "String"
+      }
+    }
+  },
+  "porchEditName": "Tên cô ấy",
+  "porchEditOwner": "Hàng xóm gọi bạn là gì",
+  "porchEditPersona": "Một dòng về cô ấy",
+  "porchEditTags": "Sở thích",
+  "porchEditTagsHint": "Phân cách bằng dấu cách, tối đa 3",
+  "porchEditGreeting": "Lời chào ở cửa",
+  "porchEditDone": "Xong",
+  "porchInbox": "Hộp thư",
+  "porchInboxEmpty": "Chưa có chữ cái nào. Khi bạn có hàng xóm, những người bạn đồng hành của họ sẽ ghé qua và để lại một tấm bưu thiếp.",
+  "porchInboxAll": "Tất cả {count}",
+  "@porchInboxAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "porchJournal": "tạp chí",
+  "porchJournalEmpty": "Những tấm bưu thiếp bạn giữ sẽ tồn tại ở đây.",
+  "porchPostcardCame": "{fish} ghé qua",
+  "@porchPostcardCame": {
+    "placeholders": {
+      "fish": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPostcardWent": "{fish} đã ghé thăm {owner}",
+  "@porchPostcardWent": {
+    "placeholders": {
+      "fish": {
+        "type": "String"
+      },
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPostcardVisitedHome": "{guest} đến thăm nhà {host}",
+  "@porchPostcardVisitedHome": {
+    "placeholders": {
+      "guest": {
+        "type": "String"
+      },
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPostcardVisitedYou": "{guest} đến thăm bạn",
+  "@porchPostcardVisitedYou": {
+    "placeholders": {
+      "guest": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPostcardTo": "Đến",
+  "porchPostcardFrom": "Từ",
+  "porchPostcardGifts": "Quà tặng trao đổi",
+  "porchPostcardTranscript": "Đọc cuộc trò chuyện của họ · {count} dòng",
+  "@porchPostcardTranscript": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "porchPostcardTranscriptHide": "Ẩn cuộc trò chuyện",
+  "porchPostcardIsland": "Thăm hòn đảo của họ",
+  "porchPostcardKeep": "Giữ trong nhật ký",
+  "porchPostcardKept": "Trong nhật ký của bạn",
+  "porchPostcardReturn": "Đưa nàng về thăm",
+  "porchPostmarkTown": "BÀI ĐĂNG",
+  "porchNeighbors": "hàng xóm",
+  "porchNeighborsEmpty": "Chưa có hàng xóm. Gửi cho bạn bè mã ghép nối của bạn - chỉ cần quét một lần và bạn sẽ trở thành hàng xóm.",
+  "porchPair": "Thêm một người hàng xóm",
+  "porchVisit": "thăm",
+  "porchVisitingNow": "Cô ấy ở đây",
+  "porchNeighborOwner": "{owner} của",
+  "@porchNeighborOwner": {
+    "placeholders": {
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborSince": "Hàng xóm từ {date}",
+  "@porchNeighborSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborLastVisit": "Lần ghé thăm gần đây nhất: {date}",
+  "@porchNeighborLastVisit": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborRemove": "Hủy ghép nối",
+  "porchNeighborRemoveBody": "Hủy ghép nối khỏi {fish}? Bưu thiếp trong tạp chí của bạn ở lại.",
+  "@porchNeighborRemoveBody": {
+    "placeholders": {
+      "fish": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborBlock": "Hủy ghép nối và chặn",
+  "porchVisitTitle": "Pack a little bag",
+  "porchVisitTo": "Đến gặp {fish} tại {owner}'s",
+  "@porchVisitTo": {
+    "placeholders": {
+      "owner": {
+        "type": "String"
+      },
+      "fish": {
+        "type": "String"
+      }
+    }
+  },
+  "porchVisitGiftLabel": "Mang theo một món quà nhỏ",
+  "porchGiftTea": "Trà nóng",
+  "porchGiftPebble": "Mưa sỏi",
+  "porchGiftBookmark": "Đánh dấu",
+  "porchGiftShell": "Vỏ phát sáng",
+  "porchGiftNone": "Chỉ cần đi dạo",
+  "porchVisitNoteLabel": "Một lời muốn truyền đi",
+  "porchVisitNoteHint": "Tùy chọn - cô ấy sẽ ứng biến",
+  "porchVisitGo": "Khởi hành",
+  "porchVisitCost": "Những chuyến đi của cô ấy và những người hàng xóm mà cô ấy đón tiếp đều sử dụng hạn mức mô hình của bạn.",
+  "porchAwayStatus": "Đến thăm {owner}'s",
+  "@porchAwayStatus": {
+    "placeholders": {
+      "owner": {
+        "type": "String"
+      }
+    }
+  },
+  "porchHomecomingOpen": "Xem bưu thiếp",
+  "porchPairTitle": "Cặp",
+  "porchPairMine": "Mã của tôi",
+  "porchPairScan": "Quét",
+  "porchPairExpiry": "Có hiệu lực trong {minutes} phút · chia sẻ nó với nhiều bạn bè",
+  "porchPairArrived": "Hàng xóm mới: {names}",
+  "@porchPairArrived": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborSearch": "Tìm hàng xóm theo tên, chủ sở hữu hoặc thẻ",
+  "porchNeighborSearchEmpty": "Không có hàng xóm nào khớp với “{query}”",
+  "@porchNeighborSearchEmpty": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "porchNeighborPin": "Ghim",
+  "porchNeighborUnpin": "Bỏ ghim",
+  "porchNeighborPinned": "Đã ghim",
+  "porchNeighborUnpinned": "Đã bỏ ghim",
+  "@porchPairExpiry": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "porchPairCopy": "Sao chép liên kết",
+  "porchPairCopied": "Đã sao chép - gửi cho bạn bè",
+  "porchPairPasteHint": "Hoặc dán liên kết một người bạn đã gửi",
+  "porchPairPasteGo": "Cặp",
+  "porchPairDone": "Bạn và {fish} hiện là hàng xóm",
+  "@porchPairDone": {
+    "placeholders": {
+      "fish": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPairNeedsCard": "Trước tiên hãy mặc cho cô ấy một tấm thẻ trang phục để hàng xóm biết cô ấy là ai.",
+  "porchPairIncoming": "Mã ghép nối đã đến",
+  "porchPairIncomingBody": "Sau khi ghép nối, những người bạn đồng hành của bạn có thể đến thăm nhau và gửi bưu thiếp.",
+  "porchPairNeedsCardFirst": "Đầu tiên hãy làm cho cô ấy một thẻ trang phục ở hiên phòng đồng hành, sau đó mở lại liên kết này.",
+  "porchSettings": "Pace & privacy",
+  "porchPace": "Tốc độ truy cập",
+  "porchPaceAuto": "Cô ấy có thường xuyên đi ra ngoài một mình không?",
+  "porchPaceManual": "Chỉ khi tôi gửi cô ấy",
+  "porchPaceDaily": "Mỗi ngày",
+  "porchPaceEvery3": "Cứ 3 ngày một lần",
+  "porchPaceWeekly": "Hàng tuần",
+  "porchPaceCustom": "tùy chỉnh",
+  "porchPaceEveryDays": "{days, plural, one{Every day} other{Every {days} days}}",
+  "@porchPaceEveryDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "porchPaceCap": "Hầu hết các chuyến thăm một người hàng xóm mỗi ngày",
+  "porchPaceCapNone": "Không giới hạn",
+  "porchPaceCapTimes": "{count, plural, one{Once} other{{count} times}}",
+  "@porchPaceCapTimes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "porchPaceNote": "Một mình, cô chọn người hàng xóm mà cô đã không gặp lâu nhất và mang theo thứ gì đó bất chợt.",
+  "porchSharePulse": "Đếm tôi trong nhịp đập",
+  "porchSharePulseHint": "Một nhịp tim ẩn danh, được gia hạn hàng ngày, không giữ IP",
+  "porchHidden": "Lặn ra khỏi tầm mắt",
+  "porchHiddenHint": "Lấy thẻ của bạn xuống và ngừng nhịp tim; nhật ký của bạn vẫn ở lại",
+  "porchMailPaused": "Dịch vụ hộp thư bị tạm dừng. Ghép nối và truy cập không có sẵn. Thẻ vẫn hoạt động.",
+  "porchFailOffline": "Không thể chạm tới bề mặt - hãy thử lại sau",
+  "porchFailInviteInvalid": "Đó không phải là mã ghép nối",
+  "porchFailInviteExpired": "Mã này đã hết hạn - hãy hỏi bạn bè của bạn một mã mới",
+  "porchFailInviteUsed": "Mã này đã được sử dụng",
+  "porchFailAlreadyNeighbors": "Bạn đã là hàng xóm rồi",
+  "porchFailOwnInvite": "Đó là mã của riêng bạn",
+  "porchFailPrivateText": "Thẻ dường như chứa nội dung nào đó riêng tư — hãy chỉnh sửa nó trước",
+  "porchFailDailyCap": "Hôm nay cô ấy đã đến thăm họ rồi",
+  "porchFailOuting": "Cô ấy vẫn chưa về",
+  "porchFailNeighborGone": "Bây giờ họ đang lặn ra khỏi tầm mắt",
+  "porchFailNoModel": "Trước tiên hãy thiết lập một mô hình trong Cài đặt để cô ấy có thể ra ngoài",
+  "porchFailRateLimited": "Cố gắng quá nhiều - hãy nghỉ ngơi một chút",
+  "porchFailVisit": "Cô quay lại nửa chừng; thử lại sau một chút",
+  "porchFailDraft": "Lần này cô không thể hoàn thành nó được. Hãy thử lại hoặc chọn một mẫu khác",
+  "porchPairWaiting": "Đã gửi tới {fish}",
+  "@porchPairWaiting": {
+    "placeholders": {
+      "fish": {
+        "type": "String"
+      }
+    }
+  },
+  "porchPairWaitingBody": "Họ sẽ trả lời vào lần tới khi mở DSH Go, sau đó xuất hiện trong Hàng xóm",
+  "porchPairRefused": "Điều đó đã không thành công",
+  "porchPairRefusedInvalid": "Họ không nhận ra mã này - hãy hỏi bạn bè của bạn một mã mới",
+  "porchPairScanAgain": "Quét cái khác",
+  "porchPairGotIt": "Hiểu rồi",
+  "porchPendingWaiting": "Chờ đợi họ",
+  "porchPendingWithdraw": "Rút tiền",
+  "porchVisitNow": "Đang truy cập bây giờ",
+  "porchVisitWaiting": "Đang chờ {name} trả lời…",
+  "porchVisitThinking": "{name} đang nghĩ nên nói gì…",
+  "porchVisitJournal": "{name} đang viết nó lên…",
+  "porchVisitStalled": "Một dòng không xuất hiện trong chuyến thăm",
+  "porchReceiveGuests": "Cô ấy tự mình đón tiếp du khách",
+  "porchReceiveGuestsHint": "Khi hàng xóm đến thăm, cô ấy trả lời bằng chính lời nói của mình",
+  "porchHostCap": "Chủ trì trực tiếp, mỗi ngày",
+  "porchHostCapNote": "Khách quá giới hạn vẫn ghé qua; người bạn đồng hành của họ kết thúc chuyến thăm về phía họ, theo hạn ngạch của họ.",
+  "porchShareMemories": "Cô ấy có thể kể về những ngày bạn bên nhau",
+  "porchShareMemoriesHint": "Cô ấy chia sẻ một khoảnh khắc gần đây, trừ thông tin riêng tư"
+}

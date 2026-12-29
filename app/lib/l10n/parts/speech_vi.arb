@@ -1,0 +1,140 @@
+{
+  "speechReadAloud": "Đọc to",
+  "speechReadAloudStop": "Dừng đọc",
+  "speechReadSection": "Đọc to",
+  "speechReadFooter": "Được sử dụng bởi phím đọc to dưới câu trả lời, phòng đồng hành và cuộc gọi thoại.",
+  "speechVoiceTitle": "Giọng đọc",
+  "speechVoiceHello": "Xin chào, đây là giọng đọc.",
+  "speechVoiceDeepseek": "tìm kiếm sâu",
+  "speechVoiceDeepseekHint": "Lập hóa đơn cho tài khoản DeepSeek của bạn trước tiên, quay lại khóa API của bạn trong Cài đặt. Không cần thiết lập",
+  "speechVoiceDeepseekFooter": "Được tính phí cho mỗi ký tự đọc được (xem nền tảng DeepSeek để biết giá). Các khối mã, bảng và liên kết bị bỏ qua.",
+  "speechVoiceStella": "Stella (nữ)",
+  "speechVoiceTide": "Thủy triều (nam)",
+  "speechVoiceStellaShort": "Stella",
+  "speechVoiceTideShort": "thủy triều",
+  "speechVoiceFollow": "Tương tự như đọc to",
+  "speechVoiceFollowHint": "Sử dụng giọng nói trong Cài đặt > Giọng nói",
+  "speechNotSetUp": "Chưa đặt giọng đọc—hãy kiểm tra Cài đặt > Giọng nói",
+  "speechNoCredential": "Trước tiên hãy đăng nhập vào DeepSeek hoặc thêm khóa API trong Cài đặt",
+  "speechAccountUnusable": "Tài khoản DeepSeek của bạn không thể sử dụng giọng nói trực tiếp.\nThêm khóa API trong Cài đặt.",
+  "speechSignIn": "Tài khoản DeepSeek không thể sử dụng giọng nói (đăng nhập đã hết hạn hoặc yêu cầu khóa API). Đăng nhập lại hoặc thêm khóa API",
+  "speechUnauthorized": "Khóa API DeepSeek đã bị từ chối. Kiểm tra nó trong Cài đặt",
+  "speechBalance": "Không đủ số dư DeepSeek",
+  "speechRateLimited": "Quá nhiều yêu cầu. Hãy thử lại ngay",
+  "speechNothingToRead": "Trả lời này không có văn bản để đọc",
+  "speechNotHeard": "Không nắm bắt được điều đó. Nói lại lần nữa",
+  "speechTooLong": "Đoạn ghi âm đó dài quá. Hãy thử những phần ngắn hơn",
+  "speechBusy": "Dịch vụ phát biểu đang bận. Hãy thử lại ngay",
+  "speechNetwork": "Không thể kết nối với dịch vụ phát biểu. Kiểm tra mạng",
+  "speechReadFailed": "Không thể đọc to nó",
+  "speechListenFailed": "Không thể nhận ra nó",
+  "speechCloudNotice": "Âm thanh được gửi tới DeepSeek. Chuyển sang mẫu giọng nói để lưu nó trên thiết bị.",
+  "speechCloudNotSetUp": "Không có dịch vụ nhận dạng đám mây nào được thiết lập",
+  "speechCallTile": "Cuộc gọi thoại",
+  "speechCallSection": "Cuộc gọi thoại",
+  "speechCallFooter": "Trong một cuộc gọi, hãy tạm dừng sau khi bạn nói và cuộc gọi sẽ được gửi đi; câu trả lời được đọc trong khi nó được viết.",
+  "speechCallBargeIn": "Ngắt lời bằng cách nói",
+  "speechCallBargeInHint": "Khi bạn nói qua AI, nó sẽ im lặng; “ừ” cứ để nó tiếp tục, còn gì nữa thì dừng lại",
+  "speechCallSpoken": "Câu trả lời bằng giọng nói",
+  "speechCallSpokenHint": "Tin nhắn đầu tiên của cuộc gọi yêu cầu những câu trả lời ngắn gọn, mang tính đàm thoại",
+  "speechCallSpeaker": "Loa ngoài theo mặc định",
+  "speechCallSpeakerHint": "Tai nghe luôn thắng khi kết nối",
+  "speechCallHint": "(Đây là cuộc gọi thoại; những gì tôi nói đều thông qua tính năng nhận dạng giọng nói. Vui lòng trả lời ngắn gọn và mang tính trò chuyện mà không cần đánh dấu, danh sách, bảng hoặc khối mã.)",
+  "speechCallCutNote": "(Tôi ngắt lời bạn ở “{heard}”; phần còn lại tôi không nghe thấy.)",
+  "@speechCallCutNote": {
+    "placeholders": {
+      "heard": {
+        "type": "String"
+      }
+    }
+  },
+  "speechCallCutEarly": "(Tôi ngắt lời bạn trước khi bạn nói bất cứ điều gì; tôi không nghe thấy câu trả lời đó.)",
+  "speechCallCue": "Âm thanh suy nghĩ",
+  "speechCallCueHint": "Một tiếng chuông nhẹ khi câu trả lời bắt đầu chậm",
+  "speechCallBackground": "Giữ cuộc gọi ở chế độ nền",
+  "speechCallBackgroundHint": "Tiếp tục nói khi chuyển đổi ứng dụng hoặc khóa màn hình; kết thúc nếu bị tắt hoặc hạn chế bởi hệ thống",
+  "speechLiveSection": "Phụ đề trực tiếp",
+  "speechLiveName": "Trình nhận dạng phát trực tuyến",
+  "speechLiveSystemName": "Trình nhận dạng hệ thống (tiếng phổ thông)",
+  "speechLiveSystemReadyNote": "Được cung cấp bởi HarmonyOS, không cần tải xuống mô hình; cuộc gọi sẽ tự động sử dụng nó",
+  "speechLiveSystemBusy": "Đang sử dụng",
+  "speechLiveSystemBusyNote": "Đầu vào bằng giọng nói hoặc nhận dạng khác đang sử dụng nó; nhấn Thử lại khi hoàn tất",
+  "speechLiveSystemFailedNote": "Tính năng nhận dạng hệ thống hiện không khả dụng trên điện thoại này: {reason}",
+  "@speechLiveSystemFailedNote": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveSystemFooter": "Phụ đề trực tiếp và nội dung trực tiếp chạy cục bộ trên HarmonyOS.\n\nVăn bản gửi tới AI vẫn sử dụng trình nhận dạng ở trên (tải âm thanh lên đám mây).",
+  "speechLiveAbsentNote": "Hiển thị các từ khi bạn nói và phản ứng nhanh hơn khi bạn cắt ngang. Giới thiệu về {mb}, chạy cục bộ trên điện thoại của bạn",
+  "@speechLiveAbsentNote": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveReadyNote": "Sử dụng {mb}. Cuộc gọi sẽ tự động sử dụng nó",
+  "@speechLiveReadyNote": {
+    "placeholders": {
+      "mb": {
+        "type": "String"
+      }
+    }
+  },
+  "speechLiveBlocked": "Tắt",
+  "speechLiveBlockedNote": "Phụ đề trực tiếp gặp sự cố trên điện thoại này và đã bị tắt (cuộc gọi vẫn hoạt động). Xóa và tải lại để thử lại.",
+  "speechLiveFooter": "Phụ đề trực tiếp và chạy nhanh trên thiết bị.\n\nVăn bản gửi tới AI vẫn sử dụng trình nhận dạng ở trên (tải âm thanh lên đám mây).",
+  "speechLiveDeleteTitle": "Xóa trình nhận dạng phát trực tuyến?",
+  "speechLiveDeleteBody": "Cuộc gọi sẽ ngừng hiển thị phụ đề trực tiếp. Bạn có thể tải lại nó bất cứ lúc nào.",
+  "speechCallStarting": "Đang kết nối",
+  "speechCallListening": "Nghe",
+  "speechCallHearing": "Bạn đang nói",
+  "speechCallThinking": "suy nghĩ",
+  "speechCallSpeaking": "Đang nói. Nhấn vào đèn để bỏ qua",
+  "speechCallMuted": "Đã tắt tiếng",
+  "speechCallEnded": "Cuộc gọi đã kết thúc",
+  "speechCallEndPermission": "Không có quyền sử dụng micrô",
+  "speechCallEndMicrophone": "Micrô đang bận hoặc không thể mở được",
+  "speechCallEndNoRecognizerSignedIn": "Không thể nhận dạng âm thanh cuộc gọi: tài khoản đã đăng nhập của bạn không thể thanh toán cho giọng nói DeepSeek trên kết nối này (DSH cũ hơn hoặc qua DSH Remote).\n\nThêm khóa API DeepSeek trong Cài đặt hoặc tải xuống mẫu giọng nói trong Cài đặt > Giọng nói.",
+  "speechCallEndNoRecognizer": "Cuộc gọi cần nhận dạng giọng nói: đăng nhập vào DeepSeek, thêm khóa API hoặc tải xuống mẫu giọng nói.",
+  "speechCallEndBackground": "Cuộc gọi kết thúc khi ứng dụng chạy ở chế độ nền",
+  "speechCallEndFailed": "Ghi không thành công; cuộc gọi đã kết thúc",
+  "speechCallSendFailed": "Điều đó đã không thành công. Nói lại lần nữa",
+  "speechCallSkipHint": "Bỏ qua câu trả lời này",
+  "speechCallTranscript": "Chú thích",
+  "speechCallTranscriptHint": "Mọi điều đã nói trong cuộc gọi này",
+  "speechCallTranscriptEmpty": "Chưa có gì nói. Những gì cả hai bạn nói đều được viết ra đây, từng dòng một.",
+  "speechCallTranscriptCut": "Bạn cắt ngang ở đây",
+  "speechCallMute": "Tắt tiếng",
+  "speechCallUnmute": "Bật tiếng",
+  "speechCallHangUp": "Cúp máy",
+  "speechCallSpeakerOn": "Loa",
+  "speechCallEarpiece": "Tai nghe",
+  "speechBackdropTitle": "Nền cuộc gọi",
+  "speechCallSettings": "Cài đặt cuộc gọi",
+  "speechCallPause": "Tạm dừng trước khi cô ấy trả lời",
+  "speechCallPauseQuick": "ngắn",
+  "speechCallPauseNormal": "Trung bình",
+  "speechCallPausePatient": "Dài",
+  "speechCallPauseHint": "Chọn Dài nếu cô ấy cắt ngang trong khi bạn tạm dừng; Ngắn nếu cô ấy cảm thấy trả lời chậm.",
+  "speechCallSpeechSection": "Giọng nói và nhận dạng",
+  "speechCallVoice": "Giọng nói của cô ấy",
+  "speechCallSpeechHint": "Những thay đổi được áp dụng từ câu tiếp theo.",
+  "speechBackdropSea": "Biển sâu",
+  "speechBackdropImage": "Hình ảnh của tôi",
+  "speechBackdropImagePick": "Chọn một hình ảnh",
+  "speechBackdropCompanion": "đồng hành",
+  "speechBackdropHint": "Hình ảnh được làm mềm và tối đi để chú thích vẫn có thể đọc được. Với người bạn đồng hành của bạn, cô ấy nói cùng với giọng nói.",
+  "speechBackdropHintChange": "Nhấn lại vào Ảnh của tôi để thay đổi nó. Với người bạn đồng hành của bạn, cô ấy nói cùng với giọng nói.",
+  "speechBackdropNoCompanion": "Trước tiên hãy sắp xếp cô ấy vào phòng đồng hành để đưa cô ấy tham gia các cuộc gọi.",
+  "speechBackdropReplace": "Thay đổi hình ảnh",
+  "speechBackdropPickFailed": "Hình ảnh đó không thể được sử dụng. Hãy thử cái khác",
+  "speechCallVisual": "Ánh sáng",
+  "speechCallVisualRing": "Nhẫn",
+  "speechCallVisualMono": "dòng",
+  "speechCallVisualGlass": "quả cầu",
+  "speechInsecure": "URL dịch vụ không phải là HTTPS—sẽ không gửi khóa của bạn."
+}

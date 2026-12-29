@@ -1,0 +1,12 @@
+{
+  "usageStatsTitle": "Gửi số liệu thống kê sử dụng ẩn danh",
+  "usageStatsSection": "Cải thiện DSH Go",
+  "usageStatsFooter": "Chỉ bao gồm số lượng tính năng dsh-go, mức sử dụng mã thông báo và thông tin thiết bị/phiên bản—không có cuộc trò chuyện, thẻ, tệp hoặc tài khoản. Không kiểm soát SDK Google ML Kit.",
+  "usageNoticeBody": "Không có cuộc trò chuyện hoặc thông tin cá nhân.\nTắt bất cứ lúc nào.",
+  "usageUpgradeNotice": "Mới: số liệu thống kê sử dụng ẩn danh để giúp cải thiện DSH Go.\nKhông có cuộc trò chuyện hoặc thông tin cá nhân.",
+  "usageV4Welcome": "Tóm tắt tính năng và mã thông báo hàng ngày. Không có cuộc trò chuyện nào. Tắt bất cứ lúc nào.",
+  "usageV4Notice": "Bản tóm tắt hàng ngày về việc sử dụng tính năng, số lượng mã thông báo và sự cố. Không có cuộc trò chuyện nào.",
+  "usageUpgradeLearn": "Tìm hiểu thêm",
+  "usageUpgradeOff": "Tắt",
+  "usageStatsAndroidFooter": "Gửi số liệu thống kê về tính năng ẩn danh (không có cuộc trò chuyện, tệp hoặc tài khoản). Khi tắt, Android chỉ thu thập số lượng hoạt động hàng ngày."
+}

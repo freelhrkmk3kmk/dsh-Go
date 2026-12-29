@@ -1,0 +1,31 @@
+{
+  "agentCustomTitle": "Đại lý tùy chỉnh",
+  "agentCustomIntro": "Bất kỳ tác nhân dòng lệnh nào nói ACP đều có thể được thêm vào. Nó chạy trên máy chủ này.",
+  "agentCustomEmpty": "Chưa có đại lý tùy chỉnh",
+  "agentCustomAdd": "Thêm đại lý",
+  "agentCustomAdding": "Đang thêm…",
+  "agentCustomLoadFailed": "Không thể tải đại lý tùy chỉnh",
+  "agentCustomPresets": "chung",
+  "agentCustomCommand": "Lệnh",
+  "agentCustomCommandHelper": "Chạy trên máy chủ. Cài đặt nó ở đó đầu tiên.",
+  "agentCustomRuns": "Chạy",
+  "agentCustomCopyCommand": "Sao chép lệnh",
+  "agentCustomRemoveTitle": "Xóa “{name}”?",
+  "@agentCustomRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentCustomRemoveBody": "Nó chỉ để lại danh sách đại lý của máy chủ này. Chương trình vẫn được cài đặt.",
+  "agentCustomRemoveFailed": "Không thể xóa: {detail}",
+  "@agentCustomRemoveFailed": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentCustomEntryHint": "Thêm bất kỳ tác nhân dòng lệnh nào nói ACP"
+}

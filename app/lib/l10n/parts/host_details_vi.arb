@@ -1,0 +1,4 @@
+{
+  "hostDetailsConnectionType": "Kiểu kết nối",
+  "hostDetailsSshNetworkHint": "Sử dụng đường hầm SSH. Kiểm tra tuyến đường LAN/P2P và đo độ trễ không khả dụng cho kết nối này."
+}

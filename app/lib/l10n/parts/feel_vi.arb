@@ -1,0 +1,16 @@
+{
+  "feelSection": "Âm thanh & xúc giác",
+  "feelHaptics": "Phản hồi xúc giác",
+  "feelHapticsHint": "Một cú chạm nhẹ khi bạn nhấn hoặc chuyển đổi; xong, chờ bạn đồng ý, câu hỏi và lỗi, mỗi câu hỏi đều có nhịp điệu riêng",
+  "feelStreamHaptics": "Haptics trong khi trả lời",
+  "feelStreamHapticsHint": "Cảm nhận được khi có câu trả lời: từ ngữ mờ nhạt, đoạn văn mới chắc chắn hơn một chút, mã sắc nét hơn, một cú nhấn khi mỗi công cụ khởi động và quay trở lại",
+  "feelStreamHapticsCoarse": "Động cơ rung của điện thoại này không thể phát các nhịp yếu liên tiếp mà không bị mờ thành tiếng vo ve, vì vậy, nó sẽ tiếp tục nhấn, chuyển đổi và kết quả",
+  "feelSounds": "âm thanh giao diện người dùng",
+  "feelSoundsHint": "Âm thanh ngắn khi bạn gửi, khi trả lời kết thúc hoặc bạn dừng nó, khi có điều gì đó chờ bạn đồng ý, đối với các câu hỏi, lỗi, chuyển đổi, nhấn lâu, giọng nói và chế độ chuyển đổi. Họ tuân theo âm lượng phương tiện (phím âm lượng được đặt trong ứng dụng) và giữ im lặng khi điện thoại ở chế độ im lặng hoặc rung",
+  "feelSoundsHintIos": "Âm thanh ngắn khi bạn gửi, khi trả lời kết thúc hoặc bạn dừng nó, khi có điều gì đó chờ bạn đồng ý, đối với các câu hỏi, lỗi, chuyển đổi, nhấn lâu, giọng nói và chế độ chuyển đổi. Họ làm theo âm lượng chuông và giữ im lặng ở chế độ im lặng",
+  "feelLaunchSound": "Âm thanh khởi động",
+  "feelLaunchSoundHint": "Một âm thanh ngắn kèm theo màn hình khởi chạy khi mở ứng dụng",
+  "searchKwFeelHaptics": "rung, rung, xúc giác, taptic, phản hồi chạm",
+  "searchKwFeelSounds": "âm thanh, âm thanh, hiệu ứng âm thanh, chuông, âm thanh, im lặng, âm lượng, âm lượng phương tiện, chuông",
+  "searchKwFeelLaunchSound": "âm thanh khởi chạy, âm thanh khởi động, giật gân, màn hình khởi chạy, chuông"
+}

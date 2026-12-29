@@ -1,0 +1,385 @@
+{
+  "hubSessionDetails": "Chi tiết trò chuyện",
+  "hubTerminal": "thiết bị đầu cuối",
+  "hubSessionNoTurns": "Chưa có lượt quay hoàn chỉnh",
+  "hubSessionElapsed": "thời gian",
+  "hubSessionSteps": "bước",
+  "hubSessionChangedFiles": "Tập tin đã thay đổi",
+  "hubSessionTrajectoryHint": "Các bước và thời gian mỗi lượt xuất hiện ở đây",
+  "hubSessionLoadEarlier": "Tải các lượt trước đó",
+  "hubSessionShowInChat": "Hiển thị trong cuộc trò chuyện",
+  "hubSessionShowSteps": "Hiển thị các bước",
+  "hubSessionError": "Lỗi",
+  "hubSessionInterrupted": "Bị gián đoạn",
+  "hubSessionOutputLimit": "Output limit reached",
+  "hubSessionNoChanges": "Chưa có tập tin nào được thay đổi",
+  "hubSessionShellChangesHint": "Các tệp được thay đổi bằng lệnh shell không được hiển thị ở đây",
+  "hubSessionChanges": "Thay đổi trò chuyện",
+  "hubSessionChangesNote": "Chỉ những thay đổi được thực hiện bằng công cụ ghi và chỉnh sửa trong lịch sử đã tải mới được bao gồm",
+  "hubSessionNoGoal": "Chưa có mục tiêu hoặc việc cần làm",
+  "hubSessionGoalHint": "AI liệt kê việc cần làm cho các nhiệm vụ phức tạp. Theo dõi tiến trình của họ tại đây",
+  "hubSessionGoal": "Mục tiêu",
+  "hubSessionPlanMode": "Chế độ kế hoạch",
+  "hubSessionPlanSwitching": "Chuyển đổi chế độ kế hoạch",
+  "hubSessionPlanHint": "AI lập kế hoạch trước mà không thay đổi tập tin",
+  "hubSessionTodos": "Việc cần làm",
+  "hubSessionNotStarted": "Chưa bắt đầu",
+  "hubSessionTokenSpeed": "mã thông báo/giây",
+  "hubSessionTurnUsage": "Lần lượt sử dụng",
+  "hubSessionNoSubagents": "No subagents sent",
+  "hubSessionDelegations": "Lịch sử đoàn đại biểu",
+  "hubTabTrajectory": "Quỹ đạo",
+  "hubTabChanges": "Thay đổi",
+  "hubTabFiles": "Tập tin",
+  "hubTabProgress": "Tiến độ",
+  "hubTabContext": "Bối cảnh",
+  "hubTabSubagents": "Chất phụ",
+  "hubTabJobs": "Việc làm",
+  "hubSessionJobs": "Việc làm",
+  "hubPlugins": "Plugin",
+  "hubSettingsFullAccessTitle": "Bật toàn quyền truy cập?",
+  "hubSettingsFullAccessBody": "AI sẽ không hỏi trước khi chạy lệnh hoặc thay đổi tệp.",
+  "hubSettingsStorageTitle": "Cho phép AI truy cập tập tin điện thoại?",
+  "hubSettingsStorageAllow": "Cho phép truy cập",
+  "hubSettingsStorageDenied": "Quyền truy cập bộ nhớ không được cấp. Cho phép “Quyền truy cập tất cả các tệp” cho DSH Go trong cài đặt hệ thống, sau đó thử lại.",
+  "hubSettingsRestartRequired": "Có hiệu lực sau khi khởi động lại động cơ",
+  "hubSettingsRestartNow": "Khởi động lại ngay bây giờ",
+  "hubSettingsInterface": "Giao diện",
+  "hubSettingsChat": "Trò chuyện",
+  "hubSettingsAutoCommands": "Lệnh tự động chạy",
+  "hubSettingsPhoneFiles": "Truy cập tập tin điện thoại",
+  "hubSettingsPhoneFilesHint": "AI có thể đọc và ghi bộ nhớ điện thoại",
+  "hubSettingsVisualReplies": "Trả lời trực quan",
+  "hubSettingsVisualRepliesHint": "Biểu đồ, so sánh và các tùy chọn có thể nhấn",
+  "hubSettingsPhoneControl": "Điều khiển điện thoại",
+  "hubSettingsPhoneControlHint": "Xem màn hình của bạn và nhấn cho bạn",
+  "hubSettingsPreferences": "Sở thích cá nhân",
+  "hubSettingsAppearance": "Ngoại hình",
+  "hubSettingsChatTextSize": "Kích thước văn bản trò chuyện",
+  "hubSettingsCollapseSteps": "Thu gọn các bước khi hoàn tất",
+  "hubSettingsCollapseStepsHint": "Gấp các lệnh gọi tư duy và công cụ thành một dòng",
+  "hubSettingsWebPhoneLayout": "Bố cục điện thoại web",
+  "hubSettingsWebPhoneLayoutHint": "Thích ứng DSH Web với màn hình điện thoại",
+  "hubSettingsEngineExtensions": "Động cơ và phần mở rộng",
+  "hubSettingsEngine": "Động cơ cục bộ",
+  "hubSettingsProviders": "Người mẫu",
+  "hubSettingsEngineSettings": "Thông số động cơ",
+  "hubSettingsShareConfig": "Chia sẻ cấu hình",
+  "hubSettingsAllFeatures": "Tất cả các tính năng",
+  "hubSettingsAbout": "Giới thiệu",
+  "hubSettingsCommunity": "cộng đồng",
+  "hubSettingsLicenses": "Giấy phép nguồn mở",
+  "hubSettingsAccount": "Tài khoản DeepSeek",
+  "hubSettingsSigningIn": "Đang đăng nhập…",
+  "hubSettingsInvalidKey": "Khóa API không hợp lệ. Không thể kiểm tra số dư",
+  "hubSettingsNoApiKey": "Không có khóa API nào được đặt",
+  "hubSettingsApiKeyHint": "Thêm khóa API để bắt đầu trò chuyện",
+  "hubSettingsSignInAccount": "Đăng nhập vào DeepSeek",
+  "hubSettingsOrApiKey": "Hoặc thêm khóa API",
+  "hubPluginShare": "Chia sẻ plugin",
+  "hubPluginDetails": "Chi tiết plugin",
+  "hubPluginFeatured": "Lựa chọn của biên tập viên",
+  "hubPluginWebOnly": "Chỉ trên web",
+  "hubPluginStars": "Ngôi sao",
+  "hubPluginSource": "Nguồn",
+  "hubPluginInstalledVersion": "Phiên bản đã cài đặt",
+  "hubPluginRequiresDsh": "Yêu cầu DSH",
+  "hubPluginPackageName": "Tên gói",
+  "hubPluginHomepage": "Trang chủ",
+  "hubPluginRepository": "Kho lưu trữ",
+  "hubPluginManageTitle": "Quản lý plugin",
+  "hubPluginManage": "Quản lý",
+  "hubPluginSafeModeInstall": "Không thể cài đặt ở chế độ An toàn",
+  "hubPluginInstallCommand": "Nhận lệnh cài đặt",
+  "hubPluginInstallComputer": "Cài đặt trên máy tính",
+  "hubPluginInstalling": "Đang cài đặt…",
+  "hubPluginAllowBuilds": "Cho phép tập lệnh và thử lại",
+  "hubPluginRetryInstall": "Thử cài đặt lại",
+  "hubPluginOfficial": "DSH chính thức",
+  "hubPluginNotLoaded": "Không thể tải",
+  "hubPluginComponents": "Linh kiện",
+  "hubPluginSafeModeRemove": "Không thể gỡ cài đặt ở chế độ An toàn",
+  "hubPluginRemoveCommand": "Nhận lệnh gỡ cài đặt",
+  "hubPluginRemoveComputer": "Gỡ cài đặt trên máy tính",
+  "hubPluginUninstall": "Gỡ cài đặt",
+  "hubSessionTurns": "{count, plural, =1{1 turn} other{{count} turns}}",
+  "hubSessionTurnsRunning": "{count, plural, =1{1 turn · In progress} other{{count} turns · In progress}}",
+  "hubSessionStepCount": "{count, plural, =1{1 step} other{{count} steps}}",
+  "hubSessionWaitTime": "Đã đợi {duration} cho bạn",
+  "hubSessionTurn": "Xoay {turn}",
+  "hubSessionFileCount": "{count, plural, =1{Changed 1 file} other{Changed {count} files}}",
+  "hubSessionEditCount": "{count, plural, =1{Edited once} other{Edited {count} times}}",
+  "hubSessionTurnOf": "Xoay {turn} / {total}",
+  "hubSessionCacheHit": "{percent} đã lưu vào bộ nhớ đệm",
+  "hubSessionBlocked": "Bị chặn",
+  "hubSessionBlockedReason": "Bị chặn: {reason}",
+  "hubSessionTodoSemantics": "{content}, {status}",
+  "hubSettingsStorageBody": "AI có thể đọc và thay đổi ảnh, nội dung tải xuống và tài liệu của bạn. Động cơ khởi động lại một lần.",
+  "hubSettingsBalance": "Số dư {amount}",
+  "hubSettingsBalanceLow": "Số dư {amount} · Số dư thấp",
+  "hubSettingsAccountSemantics": "Tài khoản: {title}, {subtitle}",
+  "hubSettingsHostSemantics": "Máy chủ từ xa: {name}, {status}",
+  "hubSettingsApiKey": "Khóa API DeepSeek",
+  "hubPluginBrowserFailed": "Không thể mở trình duyệt. Truy cập {address} theo cách thủ công",
+  "hubPluginYearMonth": "{month, select, 1{Jan} 2{Feb} 3{Mar} 4{Apr} 5{May} 6{Jun} 7{Jul} 8{Aug} 9{Sep} 10{Oct} 11{Nov} 12{Dec} other{{month}}} {year}",
+  "hubPluginUpdateTo": "Cập nhật lên {version}",
+  "hubPluginInstallOn": "Cài đặt trên {host}",
+  "hubPluginComponentCount": "{count, plural, =1{1 component} other{{count} components}}",
+  "hubPluginComponentSeparator": ",",
+  "hubGroupAi": "trí tuệ nhân tạo",
+  "hubGroupCapabilities": "Khả năng",
+  "hubGroupGeneral": "chung",
+  "hubGroupHosts": "Máy chủ",
+  "hubGroupHelp": "Trợ giúp và về",
+  "hubPersonalization": "Cá nhân hóa",
+  "hubPersonalizationAboutYou": "Về bạn",
+  "hubPersonalizationReplies": "Trả lời",
+  "hubPersonalizationWorkStyle": "Phong cách làm việc",
+  "hubPrivacy": "Quyền riêng tư và chia sẻ",
+  "hubPrivacySharing": "Chia sẻ",
+  "hubInterfaceHome": "Trang chủ",
+  "hubInterfaceWebHint": "Ứng dụng web riêng của DSH",
+  "hubInterfaceOpenWeb": "Mở ứng dụng web",
+  "hubInterfacePhoneLayout": "Bố cục điện thoại",
+  "hubTableTint": "Màu bảng",
+  "hubTableTintFollow": "chủ đề",
+  "hubTableTintFill": "nhuộm màu",
+  "hubTableTintNone": "đồng bằng",
+  "hubTableTintFillHint": "Các hàng xen kẽ, dễ dàng quét các bảng dài hơn",
+  "hubTableTintFollowHint": "Chỉ có màu tiêu đề, phần nội dung theo sau câu trả lời",
+  "hubTableTintNoneHint": "Chỉ có đường lưới, nhẹ nhất",
+  "hubAbout": "Giới thiệu về DSH Go",
+  "hubAboutAuthor": "Tác giả gốc của DSH Go",
+  "hubAboutWebsite": "Trang web cá nhân",
+  "hubAboutBilibili": "Hồ sơ mật khẩu",
+  "hubAboutX": "Hồ sơ X",
+  "hubAboutGithub": "Hồ sơ GitHub",
+  "hubAboutNewVersion": "Đã có bản cập nhật",
+  "hubValueSet": "Đặt",
+  "hubValueOff": "Tắt",
+  "hubValueOneStep": "Còn một bước nữa",
+  "hubValueAllowed": "Được phép",
+  "hubValueNeedsSetup": "thiết lập",
+  "hubValueHosts": "{count, plural, =1{1 host} other{{count} hosts}}",
+  "@hubValueHosts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubValueNoHosts": "không có",
+  "hubValuePlugins": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "@hubValuePlugins": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubEngineStartup": "Khởi động",
+  "hubThemeLightDark": "Ánh sáng và bóng tối",
+  "hubPermissionPhone": "Điện thoại",
+  "hubPermissionPhoneConfirm": "Xác nhận điều khiển điện thoại",
+  "hubHardwareEnterSends": "Gửi bằng phần cứng Enter",
+  "hubHardwareEnterSendsHint": "Khi bật, Shift+Enter sẽ chèn một dòng mới. Bàn phím trên màn hình giữ các dòng mới; Ctrl/⌘+Enter luôn gửi.",
+  "hubQuickPanel": "Phím tắt vuốt sang trái",
+  "hubQuickPanelSwipe": "Mở bằng thao tác vuốt sang trái",
+  "hubQuickPanelSwipeHint": "Vuốt từ phải sang trái trong cuộc trò chuyện. Các khối mã, bảng và nội dung khác cuộn sang một bên sẽ không bị ảnh hưởng.",
+  "hubQuickPanelItems": "Nó liệt kê những gì",
+  "hubQuickPanelItemsNone": "Không có gì được chọn: vuốt sang trái sẽ không mở được",
+  "easterEggKnockHint": "{remaining, plural, =1{1 knock left} other{{remaining} knocks left}}",
+  "@easterEggKnockHint": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      }
+    }
+  },
+  "easterEggKeepsakePill": "{unlocked}/{total} vật kỷ niệm",
+  "@easterEggKeepsakePill": {
+    "placeholders": {
+      "unlocked": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "easterEggTicketEyebrow": "SONAR BIỂN SÂU · KÊNH ẨN",
+  "easterEggTicketTitle": "Bạn tìm thấy cánh cửa dưới ống khói",
+  "easterEggTicketBody": "Cảm ơn bạn đã nhấn vào đây. DSH Go là một chú cá bay nhỏ đang bơi trong điện thoại của bạn—có thể nó sẽ giúp biến những ý tưởng điên rồ nhất của bạn thành hiện thực.",
+  "easterEggTicketFirstEcho": "Tiếng vang đầu tiên",
+  "easterEggTicketHull": "Thân tàu",
+  "easterEggTicketBadges": "Đồ lưu niệm",
+  "easterEggOpenCabinet": "Open keepsake box",
+  "easterEggKeepTicket": "Giữ thẻ",
+  "easterEggCabinetTitle": "Kỷ vật biển sâu",
+  "easterEggCabinetSubtitle": "Dấu vết lặng suốt hành trình, sẵn sàng cho những ván bài cá chuồn tương lai",
+  "easterEggViewTicket": "Xem thẻ lên máy bay",
+  "easterEggBadgeUnlit": "Không sáng",
+  "easterEggBadgeKnockerTitle": "Máy gõ ống khói",
+  "easterEggBadgeKnockerDesc": "Mười lần gõ tên tác giả, vang vọng trong ống khói",
+  "easterEggBadgeNightTitle": "Canh đêm",
+  "easterEggBadgeNightDesc": "Hòa mình vào biển sâu trong những giờ yên tĩnh sau nửa đêm",
+  "easterEggBadgeNightHint": "Manh mối: Hãy đến đây từ nửa đêm đến 5 giờ sáng",
+  "easterEggBadgeCabinTitle": "Người bạn tâm sự của cabin",
+  "easterEggBadgeCabinDesc": "Có người sống trong Cabin đồng hành để chia sẻ bí mật",
+  "easterEggBadgeCabinHint": "Manh mối: Mời ai đó vào Cabin đồng hành và nghe những gì cô ấy nói",
+  "easterEggBadgeVoyagerTitle": "Du hành chân trời",
+  "easterEggBadgeVoyagerDesc": "Đã ghé thăm bờ ống khói.ai hoặc liên kết với một máy chủ ở xa",
+  "easterEggBadgeVoyagerHint": "Manh mối: Hãy truy cập ống khói.ai ở trên hoặc thêm máy chủ từ xa",
+  "easterEggBadgeWorkshopTitle": "Người tạo hội thảo",
+  "easterEggBadgeWorkshopDesc": "Tác phẩm của bạn hiện có trong Xưởng để các thuyền trưởng khác thưởng thức",
+  "easterEggBadgeWorkshopHint": "Manh mối: Xuất bản một tác phẩm đã được phê duyệt trong Workshop",
+  "stargazerBadgeTitle": "Nhà chiêm tinh",
+  "stargazerBadgeDesc": "Thắp sáng một ngôi sao cho DSH Đi trên GitHub · Đã khắc cho @{login}",
+  "@stargazerBadgeDesc": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerBadgeHint": "Manh mối: Star DSH Truy cập GitHub và xác minh trên trang Giới thiệu để rèn huy chương mạ vàng này",
+  "stargazerInviteEyebrow": "STARGAZER · HUY CHƯƠNG KEEPSAKE",
+  "stargazerInviteTitle": "Thẻ Pixel Stargazer",
+  "stargazerInviteBody": "Gắn dấu sao trên GitHub để khảm ngôi sao vàng và đóng dấu vào mặt sau",
+  "stargazerInviteAction": "Kiểm tra",
+  "stargazerPlaqueEyebrow": "THẺ NGÔI SAO",
+  "stargazerPlaqueTitle": "Nhấn để kiểm tra ở chế độ 3D",
+  "stargazerTiltHint": "Kéo 360° để kiểm tra · Lật để xem mặt sau tem",
+  "stargazerSheetTitle": "Kiểm tra thẻ",
+  "stargazerInspectFront": "phía trước",
+  "stargazerInspectBack": "Quay lại",
+  "stargazerInspectZoom": "Vĩ mô",
+  "stargazerSheetLead": "Mỗi Ngôi sao GitHub là một ngọn hải đăng hướng dẫn chú cá bay nhỏ bé này ra khơi xa hơn. Xác minh bằng quyền truy cập GitHub ở phạm vi 0 chỉ đọc để khắc vĩnh viễn địa chỉ của bạn.",
+  "stargazerSignInTitle": "Kết nối GitHub để xác minh Star",
+  "stargazerSignInLead": "Chỉ đọc hồ sơ công khai và trạng thái ngôi sao công khai của bạn (không có phạm vi repo hoặc ghi).",
+  "stargazerVerifySignedIn": "Xác minh @{login} & rèn huy chương",
+  "@stargazerVerifySignedIn": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerConnectAndVerify": "Kết nối GitHub và xác minh",
+  "stargazerOpenRepo": "Sao DSH Đi trên GitHub",
+  "stargazerChecking": "Đang kiểm tra trạng thái sao GitHub cho @{login}…",
+  "@stargazerChecking": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerNotYetStarred": "Đã kết nối với tên @{login}, nhưng chưa tìm thấy ngôi sao nào trên repo. Gắn dấu sao cho kho lưu trữ bên dưới, sau đó nhấn Xác minh lần nữa để rèn huy chương của bạn!",
+  "@stargazerNotYetStarred": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "stargazerVerifyAgain": "Đã gắn dấu sao - xác minh lại",
+  "stargazerNetworkError": "Không thể truy cập GitHub ngay bây giờ. Vui lòng thử lại sau giây lát.",
+  "stargazerUnconfigured": "Đăng nhập GitHub không được định cấu hình trong bản dựng này.",
+  "stargazerForgedTitle": "Huy chương Ngôi sao mạ vàng của bạn đã bị giả mạo",
+  "stargazerForgedBody": "Được hiển thị vĩnh viễn trên Giới thiệu và trong Hộp lưu niệm của bạn—và ai đó trong Cabin đồng hành có lời cảm ơn đang chờ bạn.",
+  "stargazerEngravedAccount": "Khắc cho",
+  "stargazerEngravedDate": "Được gắn dấu sao vào",
+  "stargazerSwitchAccount": "Chuyển tài khoản GitHub",
+  "whaleIslandTitle": "Đảo Cá Voi · Cabin 3D",
+  "whaleIslandNumberedTitle": "Đảo Cá Voi #{serialNo}",
+  "@whaleIslandNumberedTitle": {
+    "placeholders": {
+      "serialNo": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandCardLitPendingSubtitle": "Đèn ấm đang thắp sáng · Đồng bộ số đảo toàn cầu của bạn",
+  "whaleIslandOneTapStarCta": "Gắn sao trên GitHub và khẳng định hòn đảo của bạn",
+  "whaleIslandVerifyNowSignedIn": "Đã được gắn dấu sao? Xác minh @{login}",
+  "@whaleIslandVerifyNowSignedIn": {
+    "placeholders": {
+      "login": {
+        "type": "String"
+      }
+    }
+  },
+  "whaleIslandVerifyNowConnect": "Đã được gắn dấu sao? Kết nối GitHub để yêu cầu",
+  "whaleIslandReturnGuideSignedIn": "Quay lại đây sau khi gắn dấu sao—chúng tôi sẽ tự động xác minh và khắc số của bạn",
+  "whaleIslandReturnGuideSignIn": "Sau khi bạn đã gắn dấu sao, hãy kết nối GitHub trong một bước để nhận số duy nhất của bạn",
+  "whaleIslandDaysTogether": "{days, plural, =1{1 day together} other{{days} days together}}",
+  "@whaleIslandDaysTogether": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandMoodNight": "Đêm",
+  "whaleIslandMoodSunset": "Hoàng hôn",
+  "whaleIslandMoodMorning": "buổi sáng",
+  "whaleIslandCamOverview": "Tổng quan",
+  "whaleIslandCamWhale": "cá voi",
+  "whaleIslandCamPlaque": "Mảng bám",
+  "whaleIslandSyncNumber": "Đồng bộ số đảo",
+  "whaleIslandSyncingNumber": "Xác nhận số đảo toàn cầu của bạn…",
+  "whaleIslandClaimSyncError": "Ngôi sao của bạn đã được xác minh! Không thể truy cập cơ quan đăng ký đảo ngay bây giờ—nhấn Đồng bộ hóa số đảo bất kỳ lúc nào để xác nhận số thứ tự của bạn.",
+  "whaleIslandClaimUnauthorized": "Đăng nhập GitHub của bạn đã hết hạn. Kết nối lại GitHub để đồng bộ hóa số đảo của bạn.",
+  "whaleIslandStageLoading": "Thắp đèn cabin 3D…",
+  "whaleIslandStageUnavailable": "Hiện không thể tải cảnh Đảo Cá voi 3D. Vui lòng thử lại.",
+  "whaleIslandZeroScopeNote": "Phạm vi ghi bằng 0 · Chỉ kiểm tra trạng thái sao công khai",
+  "whaleIslandUnlockCelebration": "Chào mừng người canh giữ Đảo Cá Voi về nhà #{serialNo}",
+  "@whaleIslandUnlockCelebration": {
+    "placeholders": {
+      "serialNo": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandStatsScarcity": "{claimed} người ngắm sao đã ổn định · Tiếp theo KHÔNG. {nextSerial}",
+  "@whaleIslandStatsScarcity": {
+    "placeholders": {
+      "claimed": {
+        "type": "int"
+      },
+      "nextSerial": {
+        "type": "String"
+      }
+    }
+  },
+  "whaleIslandSettingsEntryTitle": "Đảo Cá Voi · Mô hình 3D",
+  "whaleIslandSettingsEntryUnlit": "Đánh dấu sao để yêu cầu số của riêng bạn",
+  "whaleIslandEntryValueUnlit": "Ngôi sao để yêu cầu",
+  "whaleIslandSettingsEntryLit": "Đảo #{serial} · Nhập cảnh tầm sâu 360°",
+  "@whaleIslandSettingsEntryLit": {
+    "placeholders": {
+      "serial": {
+        "type": "int"
+      }
+    }
+  },
+  "whaleIslandStarPromptCardTitle": "Gắn dấu sao để nhận mô hình 3D được đánh số độc đáo của bạn",
+  "whaleIslandStarPromptCardSub": "829.440 phòng độc đáo · Bảng tên nối tiếp nổi",
+  "whaleIslandStarPromptPreviewBtn": "Xem trước 3D",
+  "whaleIslandPosterBtn": "Thẻ",
+  "whaleIslandPosterTitle": "Thẻ đảo cá voi",
+  "whaleIslandPosterSave": "Lưu vào Ảnh",
+  "whaleIslandPosterShare": "Chia sẻ thẻ",
+  "whaleIslandPosterSaved": "Đã lưu vào Ảnh",
+  "whaleIslandPosterSaveFailed": "Không thể lưu—thay vào đó hãy thử chia sẻ hệ thống",
+  "whaleIslandPosterUnlitHint": "Sao DSH Tới lấy số của bạn",
+  "whaleIslandCardUnnumbered": "Đảo Cá Voi · vô số",
+  "whaleIslandCardPalette": "Màu thẻ",
+  "whaleIslandCardVerseCreamStudio": "Ánh chiều trên canvas.\nKhông việc gì phải vội.",
+  "whaleIslandCardVerseMidnightGalaxy": "Trong đêm sâu\nnhững ngôi sao và ngọn đèn vẫn còn thức.",
+  "whaleIslandCardVerseForestLetter": "Viết được nửa thư,\ncây cối bên ngoài đã xanh hơn một chút.",
+  "whaleIslandCardVerseSunsetAmber": "Khi mặt trời lặn\n ngôi nhà nhỏ bừng sáng.",
+  "whaleIslandCardVerseDeepseaCabin": "Bên ngoài là biển sâu.\nBên trong là ngọn đèn ấm áp.",
+  "whaleIslandCardVerseSakuraLoft": "Trà sắp nguội,\n hoa vẫn rơi."
+}

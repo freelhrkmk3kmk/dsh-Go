@@ -1,0 +1,137 @@
+{
+  "agentSendSteer": "chỉ đạo",
+  "agentQueued": "Đã xếp hàng",
+  "agentCompactedTokens": "Đã nén: {before} → {after} mã thông báo",
+  "@agentCompactedTokens": {
+    "placeholders": {
+      "before": {
+        "type": "int"
+      },
+      "after": {
+        "type": "int"
+      }
+    }
+  },
+  "agentPlansTitle": "kế hoạch",
+  "agentPlanOpen": "Đang chờ phê duyệt",
+  "agentRelaysTitle": "Tin nhắn giữa các đại lý",
+  "agentRelayMain": "Đại lý chính",
+  "agentRelaySent": "Đã gửi",
+  "agentRelayDelivered": "Đã giao",
+  "agentRelayHeld": "Được tổ chức",
+  "agentRelayRefused": "Từ chối",
+  "agentRelayExpired": "Đã hết hạn",
+  "agentGoalPause": "Tạm dừng",
+  "agentLaneEarlier": "Trước đó",
+  "agentMcpReconnect": "Kết nối lại",
+  "agentMcpEnable": "Bật",
+  "agentMcpDisable": "Tắt",
+  "agentMcpActionFailed": "Cách đó không hiệu quả: {reason}",
+  "@agentMcpActionFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "agentContextTools": "Công cụ",
+  "agentContextDetail": "Chi tiết",
+  "agentContextMore": "{count} thêm",
+  "@agentContextMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentRunningHintQueue": "Đang hoạt động · tin nhắn của bạn sẽ đợi",
+  "agentRunningHintInterrupt": "Đang làm việc · gửi làm gián đoạn nó",
+  "agentRunningHintBusy": "Đang làm việc · giữ gửi để ngắt",
+  "agentPlanReviewTitle": "Kế hoạch đã sẵn sàng để xem xét",
+  "agentPlanReviewExpand": "Hiển thị toàn bộ kế hoạch",
+  "agentPlanReviewCollapse": "Thu gọn",
+  "agentPlanReviewNoteHint": "Những gì cần thay đổi (tùy chọn)",
+  "agentPlanReviewSendNote": "Tiếp tục lập kế hoạch",
+  "agentAuthTitle": "Cần đăng nhập",
+  "agentAuthOpenLink": "Mở trang đăng nhập",
+  "agentAuthInputHint": "Dán nó ở đây",
+  "agentAuthSubmit": "Gửi",
+  "agentLaneTitle": "chất phụ",
+  "agentLaneRunning": "Đang chạy",
+  "agentLaneDone": "Xong",
+  "agentLaneFailed": "thất bại",
+  "agentLaneCancelled": "Đã dừng",
+  "agentLaneUnknown": "Chưa bắt đầu",
+  "agentLaneTools": "{count} công dụng của công cụ",
+  "@agentLaneTools": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentLaneTokens": "{count} mã thông báo",
+  "@agentLaneTokens": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentSlashNewHint": "Bắt đầu một cuộc trò chuyện mới; cái hiện tại vẫn ở trên Máy chủ",
+  "agentSlashLoginHint": "Đăng nhập đại lý này vào tài khoản của nó",
+  "agentSlashClearLabel": "Xóa",
+  "agentSlashLoginLabel": "Đăng nhập",
+  "agentSlashModeHint": "Chuyển chế độ làm việc của tác nhân này",
+  "agentSlashInitLabel": "Ban đầu",
+  "agentSlashInitHint": "Yêu cầu đại lý đọc dự án và viết ghi chú cho chính nó",
+  "agentSlashContextLabel": "Bối cảnh",
+  "agentSlashContextHint": "Xem lượng ngữ cảnh được sử dụng",
+  "agentHandoffTitle": "Tiếp tục ở đại lý khác",
+  "agentHandoffIntro": "Chọn đại lý tiếp quản. Bạn sẽ thấy điều gì sẽ xảy ra và không có gì được gửi cho đến khi bạn xác nhận.",
+  "agentHandoffNone": "Chưa có tác nhân nào khác sẵn sàng trên Máy chủ này.",
+  "agentHandoffTo": "Bàn giao cho {name}",
+  "@agentHandoffTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffPreview": "Điều này sẽ được đưa vào trình soạn thảo của cuộc trò chuyện mới dưới dạng tin nhắn đầu tiên; chỉnh sửa nó trước khi gửi nếu bạn muốn.",
+  "agentHandoffStart": "Bắt đầu trong {name}",
+  "@agentHandoffStart": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffBack": "Chọn cái khác",
+  "agentHandoffFailed": "Không thể đọc nhật ký của phiên này. Hãy thử lại sau giây lát.",
+  "agentHandoffLead": "Chúng tôi đã hoàn thành được một phần việc này trong {source}; xin vui lòng tiếp tục. Đây là những gì phiên đó đã ghi lại:",
+  "@agentHandoffLead": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHandoffGoal": "Mục tiêu:",
+  "agentHandoffAsked": "Những gì tôi yêu cầu:",
+  "agentHandoffDone": "Xong:",
+  "agentHandoffTodo": "Vẫn phải làm:",
+  "agentHandoffFiles": "Các tập tin đã thay đổi:",
+  "agentHandoffChecks": "Các lệnh chạy:",
+  "agentHandoffExit": "mã thoát {code}",
+  "@agentHandoffExit": {
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
+  },
+  "agentHandoffAsk": "Trước tiên hãy xem mọi thứ đang diễn ra như thế nào, sau đó cho tôi biết bạn dự định tiếp tục như thế nào.",
+  "agentAlreadyAllowed": "Đã được phép trên thiết bị khác",
+  "agentAlreadyRefused": "Đã bị từ chối trên một thiết bị khác"
+}

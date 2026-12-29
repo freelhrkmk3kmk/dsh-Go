@@ -1,0 +1,9 @@
+{
+  "viewFullOpen": "Xem toàn màn hình",
+  "viewFullReset": "Đặt lại chế độ xem",
+  "viewFullPlotHint": "Chụm để thu phóng · kéo để xoay · nhấn đúp để đặt lại",
+  "viewFullChartHint": "Chụm để thu phóng · vuốt sang một bên",
+  "viewFullChart": "Biểu đồ",
+  "viewFullPlot": "Lô",
+  "viewFullTable": "Bảng"
+}

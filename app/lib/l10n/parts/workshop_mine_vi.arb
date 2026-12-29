@@ -1,0 +1,101 @@
+{
+  "workshopMinePublish": "Gửi",
+  "workshopMinePublishHint": "Hiển thị trong Khám phá sau khi được phê duyệt",
+  "workshopMineCreatorStats": "Số liệu thống kê về người sáng tạo",
+  "workshopMineCreatorWorks": "Tác phẩm đã được phê duyệt",
+  "workshopMineCreatorDownloads": "Tổng số lượt cài đặt",
+  "workshopMineCreatorLikes": "Tổng số lượt thích",
+  "workshopMineSignInTitle": "Bài gửi thuộc về tài khoản GitHub",
+  "workshopMineSignInMessage": "Đăng nhập để xem những gì bạn đã gửi vào.",
+  "workshopMineConsentTitle": "Một bước nữa",
+  "workshopMineConsentMessage": "Hội thảo sẽ kiểm tra bạn là ai bằng thông tin đăng nhập GitHub của bạn. Đồng ý với điều đó để xem bài nộp của bạn.",
+  "workshopMineConsentAction": "Xem chi tiết",
+  "workshopMineEmptyTitle": "No submissions yet",
+  "workshopMineEmptyMessage": "Làm thú cưng hay bạn đồng hành? Gửi nó cho người khác sử dụng.",
+  "workshopMineEmptyFiltered": "Không có gì với trạng thái này",
+  "workshopMineLoadFailed": "Không thể tải bài nộp của bạn",
+  "workshopMineStale": "Không thể có được bản mới nhất. Hiển thị những gì đã được tải trước đó.",
+  "workshopMineLoadMore": "Tải thêm",
+  "workshopMineStatusPending": "Đang xem xét",
+  "workshopMineStatusApproved": "Đã được phê duyệt",
+  "workshopMineStatusRejected": "Bị từ chối",
+  "workshopMineStatusWithdrawn": "Đã rút",
+  "workshopMineStatusDraft": "bản nháp",
+  "workshopMineDetailTitle": "Gửi",
+  "workshopMineRefreshOne": "Làm mới cái này",
+  "workshopMineAboutPending": "Đã gửi và đang chờ xem xét. Nó hiển thị trong Discover sau khi được phê duyệt.",
+  "workshopMineAboutApproved": "Đã được phê duyệt. Liệu nó có được công khai ngay bây giờ hay không là những gì Discover cho thấy.",
+  "workshopMineAboutRejected": "Không được phê duyệt.",
+  "workshopMineAboutWithdrawn": "Đã rút tiền. Không thể hoàn tác việc này.",
+  "workshopMineAboutDraft": "File chưa tải lên xong nên chưa được xem xét.",
+  "workshopMineReviewReason": "Ghi chú của người đánh giá",
+  "workshopMineWithdrawReason": "Lý do rút tiền",
+  "workshopMineWithdrawReasonHint": "Ví dụ: sai file, muốn thay đổi trước",
+  "workshopMineCreatedAt": "Đã gửi",
+  "workshopMineUpdatedAt": "Cập nhật lần cuối",
+  "workshopMineDetailStale": "Không thể làm mới cái này. Hiển thị trạng thái đã tải trước đó.",
+  "workshopMineAccountChanged": "Tài khoản đã thay đổi",
+  "workshopMineAccountChangedMessage": "Nội dung gửi này thuộc về tài khoản trước đó và không còn được hiển thị.",
+  "workshopMineWithdraw": "Rút tiền",
+  "workshopMineWithdrawConfirmTitle": "Rút lại bài nộp này?",
+  "workshopMineWithdrawConfirmMessage": "Không thể hoàn tác việc này. Nếu \"{title}\" đã được công khai thì không ai có thể tải xuống phiên bản này và số phiên bản tương tự sẽ không thể được xuất bản lại.",
+  "@workshopMineWithdrawConfirmMessage": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopMineWithdrawConfirm": "Rút tiền",
+  "workshopMineWithdrawing": "Đang rút…",
+  "workshopMineWithdrawDone": "Đã rút bài nộp",
+  "workshopMineWithdrawUnknown": "Không chắc chắn liệu nó có bị thu hồi hay không. Kiểm tra kết quả trước; đừng rút tiền nữa.",
+  "workshopMineWithdrawQuery": "Kiểm tra kết quả",
+  "workshopMineWithdrawStill": "Nó chưa được rút lại. Bạn có thể rút lại nếu bạn vẫn muốn.",
+  "workshopMineWithdrawReconciled": "Bây giờ nó đã được rút lại.",
+  "workshopMineReasonEmpty": "Viết lý do trước.",
+  "workshopMineReasonTooLong": "Nhiều nhất {max} ký tự. Chuyện này quá dài.",
+  "@workshopMineReasonTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopMineReasonBadChars": "Nó chứa các ký tự không thể sử dụng được. Hãy loại bỏ chúng và thử lại.",
+  "workshopMineReasonRejected": "Lý do này không được chấp nhận. Hãy thay đổi nó và thử lại.",
+  "workshopReportTarget": "{title} · {version}",
+  "@workshopReportTarget": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopReportReason": "Lý do",
+  "workshopReportReasonHint": "Có gì sai với nó, ví dụ: nội dung vi phạm hoặc không phù hợp",
+  "workshopReportNote": "Người đánh giá sẽ xem xét báo cáo này. Báo cáo không tự mình gỡ mục đó xuống.",
+  "workshopReportSubmit": "Gửi báo cáo",
+  "workshopReportSending": "Đang gửi…",
+  "workshopReportDone": "Đã nhận được báo cáo. Một người đánh giá sẽ xem xét nó.",
+  "workshopReportSignInTitle": "Báo cáo cần có tài khoản GitHub",
+  "workshopReportSignInMessage": "Đăng nhập để gửi báo cáo.",
+  "workshopReportConsentMessage": "Hội thảo sẽ kiểm tra bạn là ai bằng thông tin đăng nhập GitHub của bạn. Đồng ý để báo cáo.",
+  "workshopReportUnknownTitle": "Không chắc nó đã đến",
+  "workshopReportUnknownMessage": "Báo cáo cuối cùng có thể đã được nhận hoặc chưa và không có cách nào để kiểm tra. Gửi lại có thể tạo ra một bản sao.",
+  "workshopReportUnknownOther": "Báo cáo đó là về {id} {version}.",
+  "@workshopReportUnknownOther": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      },
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "workshopReportUnknownAgain": "Mình hiểu rồi, viết lại nhé"
+}

@@ -1,0 +1,251 @@
+{
+  "desktopChats": "Trò chuyện",
+  "desktopDevices": "Thiết bị",
+  "desktopAgents": "Đại lý",
+  "desktopFoldSidebar": "Ẩn thanh bên",
+  "desktopUnfoldSidebar": "Hiển thị thanh bên",
+  "desktopResizeSidebar": "Kéo để thay đổi kích thước thanh bên",
+  "desktopMinimize": "Giảm thiểu",
+  "desktopMaximize": "Tối đa hóa",
+  "desktopRestore": "Khôi phục",
+  "desktopClose": "Đóng",
+  "desktopRecent": "Gần đây",
+  "desktopThisComputer": "Máy tính này",
+  "desktopStarting": "Bắt đầu",
+  "desktopFailed": "Không chạy",
+  "desktopFailedText": "Máy chủ trên máy tính này không khởi động",
+  "desktopDevicesOnline": "{count, plural, =1{1 device online} other{{count} devices online}}",
+  "@desktopDevicesOnline": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopNoDeviceOnline": "Không có thiết bị trực tuyến",
+  "desktopShortcuts": "Phím tắt",
+  "desktopKeySearch": "Tìm kiếm cuộc trò chuyện",
+  "desktopKeyNewChat": "Trò chuyện mới",
+  "desktopKeySections": "Trò chuyện, Tổ ong, Thiết bị, Đại lý",
+  "desktopKeySidebar": "Ẩn hoặc hiển thị thanh bên",
+  "desktopKeySettings": "Cài đặt",
+  "desktopKeyBack": "Quay lại",
+  "desktopKeySend": "Gửi",
+  "desktopKeyNewLine": "Dòng mới",
+  "desktopKeyHelp": "Phím tắt",
+  "desktopRenameComputer": "Đổi tên máy tính này",
+  "desktopComputerName": "Tên máy tính",
+  "desktopPairTitle": "Kết nối điện thoại",
+  "desktopPairHint": "Scan bằng DSH Go trên điện thoại",
+  "desktopPairExpires": "Hết hạn sau {time}",
+  "@desktopPairExpires": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopPairExpired": "Đã hết hạn",
+  "desktopPairRenew": "Mã mới",
+  "desktopPairCopy": "Sao chép liên kết",
+  "desktopPaired": "Đã kết nối",
+  "desktopPairAnother": "Kết nối cái khác",
+  "desktopDevicesKnown": "Thiết bị được ghép nối",
+  "desktopDevicesKnownHint": "Họ có thể tiếp cận các đặc vụ trên máy tính này",
+  "desktopDevicesNone": "Chưa có thiết bị nào",
+  "desktopDevicesNoneHint": "Quét mã để kết nối điện thoại",
+  "desktopOnline": "Trực tuyến",
+  "desktopAway": "Ngoại tuyến",
+  "desktopAwaySince": "Ngoại tuyến · {ago}",
+  "@desktopAwaySince": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopPathLan": "Mạng cục bộ",
+  "desktopPathP2p": "trực tiếp",
+  "desktopPathRelay": "Rơle",
+  "desktopRemove": "Xóa",
+  "desktopRemoveAsk": "Xóa “{name}”?",
+  "@desktopRemoveAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopRemoveText": "Nó ngắt kết nối ngay lập tức; quét lại để kết nối lại",
+  "desktopJoin": "Tham gia một máy tính khác",
+  "desktopJoinHint": "Dán liên kết ghép nối của máy tính đó",
+  "desktopJoinAction": "Tham gia",
+  "desktopJoinFailed": "Không thể tham gia; liên kết có thể đã hết hạn",
+  "desktopHiveRooms": "Phòng",
+  "desktopHiveActivity": "Hoạt động",
+  "desktopDshRunning": "Đang chạy",
+  "desktopDshFound": "Đã tìm thấy",
+  "desktopNeedsPart": "Cần một thành phần",
+  "desktopWelcome": "Chào mừng đến với DSH Go",
+  "desktopWelcomeText": "Đầu tiên máy tính này có gì, sau đó là điện thoại của bạn",
+  "desktopStepComputer": "Máy tính này",
+  "desktopStepPhone": "Điện thoại",
+  "desktopStepStart": "Bắt đầu",
+  "desktopScanTitle": "Đại lý trên máy tính này",
+  "desktopScanText": "Mỗi cái được tìm thấy đều hoạt động ở đây và với điện thoại của bạn",
+  "desktopScanLooking": "Đang tìm…",
+  "desktopCanInstall": "Có thể được cài đặt",
+  "desktopSignIn": "Đăng nhập",
+  "desktopNext": "Tiếp theo",
+  "desktopSkip": "Bỏ qua",
+  "desktopStart": "Bắt đầu",
+  "desktopPhoneTitle": "Kết nối điện thoại của bạn",
+  "desktopReadyTitle": "Đã hoàn tất",
+  "desktopReadyText": "Kết nối điện thoại sau trong Thiết bị",
+  "desktopReadyAgents": "{count, plural, =1{1 agent ready} other{{count} agents ready}}",
+  "@desktopReadyAgents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopReadyPhone": "{name} đã kết nối",
+  "@desktopReadyPhone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopTipSteer": "Trong khi nó hoạt động, nhấp chuột phải vào Gửi để chỉ đạo, xếp hàng hoặc ngắt",
+  "desktopTipReplyMenu": "Nhấp chuột phải vào câu trả lời để sao chép, trích dẫn hoặc tạo lại nó",
+  "desktopTipEditResend": "Nhấp chuột phải vào tin nhắn của bạn để chỉnh sửa và gửi lại — bản gốc vẫn được giữ nguyên",
+  "desktopTipDrawerMenu": "Bấm chuột phải vào cuộc trò chuyện trong thanh bên để ghim, đổi tên hoặc lưu trữ cuộc trò chuyện đó",
+  "desktopTipCopyPath": "Bấm chuột phải vào tệp trong thẻ thay đổi để sao chép đường dẫn của nó",
+  "desktopTipShortcuts": "Enter gửi, Shift+Enter thêm một dòng — nhấn {keys} cho tất cả các phím tắt",
+  "desktopTipSearch": "Nhấn {keys} để tìm kiếm cuộc trò chuyện, sau đó sử dụng mũi tên và Enter để mở",
+  "desktopAgentRunningHintBusy": "Đang làm việc · nhấp chuột phải vào gửi để ngắt",
+  "desktopActivityTipSpeed": "Nhấp chuột phải vào viên thuốc để có tốc độ trực tiếp",
+  "desktopActivityTipSendModes": "Nhấp chuột phải vào Gửi đến hàng đợi/dừng",
+  "desktopActivityTipFork": "Nhấp chuột phải vào trả lời rẽ nhánh/thử lại",
+  "desktopActivityTipEditResend": "Nhấp chuột phải vào tin nhắn để chỉnh sửa",
+  "desktopActivityTipSearch": "Nhấn {keys} để tìm kiếm cuộc trò chuyện",
+  "desktopActivityTipShortcuts": "Nhấn {keys} cho tất cả các phím tắt",
+  "desktopFirewallMissingTitle": "Cho phép truy cập mạng cục bộ",
+  "desktopFirewallMissingBody": "Để các điện thoại dùng chung Wi-Fi tìm thấy máy tính này, Windows cần cho phép máy chủ DSH Go trên mạng riêng (xác nhận một lần).",
+  "desktopFirewallMissingAction": "Cho phép trong Tường lửa",
+  "desktopFirewallBlockedTitle": "Bị chặn bởi tường lửa Windows",
+  "desktopFirewallBlockedBody": "Quy tắc chặn Tường lửa của Windows đang ngăn các điện thoại trên cùng một Wi-Fi tìm thấy máy tính này. Xác nhận để thay thế nó bằng quy tắc cho phép mạng riêng.",
+  "desktopFirewallBlockedAction": "Sửa quy tắc tường lửa",
+  "desktopFirewallAllowing": "Đang chờ xác nhận…",
+  "desktopFirewallCancelled": "Xác nhận bị hủy bỏ. Máy tính này hoạt động như bình thường, tuy nhiên điện thoại có kết nối Wi-Fi chưa thể kết nối — bạn có thể thử lại bất kỳ lúc nào.",
+  "desktopFirewallFailed": "Không thể thêm quy tắc tường lửa. Vui lòng thử lại.",
+  "desktopCloseToTray": "Thu nhỏ vào khay khi đóng",
+  "desktopCloseToTrayHint": "Giữ máy chủ chạy trong khay; tắt để thoát khi đóng cửa sổ",
+  "desktopFeelSoundsHint": "Âm thanh ngắn khi bạn gửi, khi trả lời kết thúc hoặc dừng, khi phê duyệt, câu hỏi, lỗi và chuyển đổi",
+  "desktopEnterSends": "Gửi bằng Enter",
+  "desktopEnterSendsHint": "Khi bật, Enter sẽ gửi và Shift+Enter sẽ chèn một dòng mới. Khi tắt, Ctrl/⌘+Enter sẽ gửi.",
+  "desktopSoundsSection": "Âm thanh",
+  "desktopKeyPasteAttachment": "Dán hình ảnh hoặc tập tin",
+  "desktopDropTitle": "Thả để đính kèm",
+  "desktopDropTitleCount": "{count, plural, =1{Drop to attach 1 file} other{Drop to attach {count} files}}",
+  "@desktopDropTitleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "desktopDropHint": "Hình ảnh và tập tin",
+  "desktopDropImagesOnlyHint": "Hình ảnh chỉ có ở đây",
+  "desktopFoldersNotSupported": "Các thư mục không thể được đính kèm trực tiếp",
+  "desktopStepPrefs": "Tùy chọn",
+  "desktopBack": "Quay lại",
+  "desktopAutoStart": "Bắt đầu đăng nhập",
+  "desktopAutoStartHint": "Khởi chạy được thu nhỏ vào khay hệ thống khi đăng nhập để máy chủ này luôn sẵn sàng",
+  "desktopReopenWizard": "Mở lại trình hướng dẫn thiết lập",
+  "desktopReopenWizardHint": "Xem lại các đại lý địa phương, tùy chọn và ghép nối điện thoại",
+  "desktopPrefsTitle": "Điều chỉnh máy tính để bàn theo quy trình làm việc của bạn",
+  "desktopPrefsText": "Xem trước giao diện và thói quen nền trực tiếp—bạn có thể điều chỉnh mọi thứ sau trong Cài đặt.",
+  "desktopPrefsAutoUpdate": "Tự động kiểm tra các bản cập nhật trên máy tính để bàn",
+  "desktopPrefsAutoUpdateHint": "Kiểm tra âm thầm hàng ngày và hỗ trợ cập nhật trong ứng dụng chỉ bằng một cú nhấp chuột",
+  "desktopScanSummaryReady": "{count} sẵn sàng",
+  "desktopScanSummaryInstallable": "{count} có thể cài đặt được",
+  "desktopScanSummarySignIn": "{count} cần đăng nhập",
+  "desktopPhoneStepsTitle": "Ghép nối theo ba bước",
+  "desktopPhoneStep1": "Mở DSH Go trên điện thoại của bạn và truy cập Thiết bị",
+  "desktopPhoneStep2": "Nhấn vào Quét và hướng camera vào mã QR",
+  "desktopPhoneStep3": "Kết nối tức thì trên cùng một mạng LAN; bật Rơle tự lưu trữ hoặc Điều khiển từ xa DSH trong Thiết bị để truy cập từ xa",
+  "desktopFirewallAllowed": "Quy tắc gửi đến mạng LAN được cho phép",
+  "desktopReadyCardAgents": "Đại lý địa phương",
+  "desktopReadyCardAgentsNone": "Cài đặt bất cứ lúc nào từ Đại lý",
+  "desktopReadyCardDesktop": "Thói quen trên máy tính để bàn",
+  "desktopReadyCardPhone": "Ghép nối điện thoại",
+  "desktopReadyCardPhoneLater": "Quét bất kỳ lúc nào từ Thiết bị",
+  "desktopUpdateAvailablePill": "Đã có bản cập nhật {version}",
+  "desktopUpdateReadyPill": "Đã sẵn sàng cập nhật {version}",
+  "desktopCrossNetworkSection": "Đa mạng",
+  "desktopRelayTitle": "Rơle tự lưu trữ",
+  "desktopRelayNoLoginBadge": "Không đăng nhập",
+  "desktopRelayHint": "Không cần tài khoản - nhập URL chuyển tiếp của bạn để truy cập mạng chéo được mã hóa",
+  "desktopRelayDeployNote": "Triển khai độc lập với Docker hoặc Cloudflare Workers — độc lập với DSH Remote",
+  "desktopRelayStatusOff": "Tắt",
+  "desktopRelayStatusStandby": "Chế độ chờ",
+  "desktopRelayStatusConnecting": "Đang kết nối…",
+  "desktopRelayStatusConnected": "Đã kết nối",
+  "desktopRelayStatusError": "Lỗi",
+  "desktopRelayConfigure": "Cấu hình",
+  "desktopRelayUrlLabel": "URL chuyển tiếp",
+  "desktopRelayUrlHint": "https://relay.example.com",
+  "desktopRelayInvalidUrl": "Nhập URL chuyển tiếp https:// hợp lệ (http:// chỉ được phép đối với máy chủ cục bộ/riêng tư)",
+  "desktopRelayTokenLabel": "Mã thông báo truy cập (tùy chọn)",
+  "desktopRelayTokenHint": "Chỉ khi rơle yêu cầu RELAY_TOKEN",
+  "desktopRelayTokenKeepHint": "Đã định cấu hình - để trống để giữ",
+  "desktopRelayTokenConfigured": "Đã định cấu hình mã thông báo",
+  "desktopRelayTokenClear": "Xóa mã thông báo",
+  "desktopRelayTokenWillClear": "Mã thông báo sẽ bị xóa khi lưu",
+  "desktopRelaySaveFailed": "Không thể lưu cài đặt chuyển tiếp. Vui lòng thử lại.",
+  "desktopJoinRelayTokenBody": "Rơle trong liên kết này yêu cầu mã thông báo truy cập. Nhập nó để tiếp tục tham gia.",
+  "desktopJoinRelayAuthFailed": "Không thể tham gia; mã thông báo truy cập chuyển tiếp đã bị từ chối",
+  "desktopRemoteAccountTitle": "Điều khiển từ xa DSH",
+  "desktopRemoteOptionalBadge": "Tùy chọn",
+  "desktopRemoteAccountHint": "Kết nối nhiều máy tính qua mạng bằng một tài khoản hoặc sử dụng máy chủ tự lưu trữ",
+  "desktopRemoteHostOnline": "Lưu trữ trực tuyến",
+  "desktopRemoteHostOnlyBadge": "Chế độ máy chủ được ghép nối",
+  "desktopRemoteHostOnlyHint": "Trực tuyến qua ghép nối QR điện thoại; điện thoại có thể kết nối từ xa. Đăng nhập bằng tài khoản để tham gia Hive của anh chị em chủ nhà.",
+  "desktopRemoteServerLabel": "URL máy chủ",
+  "desktopRemoteServerApply": "Áp dụng",
+  "desktopRemoteInvalidServer": "Nhập URL máy chủ https:// hợp lệ (http:// chỉ được phép đối với máy chủ cục bộ/riêng tư)",
+  "desktopRemoteOAuthWaiting": "Hoàn tất việc đăng nhập vào trình duyệt của bạn…",
+  "desktopRemotePairStart": "Ghép nối với QR điện thoại",
+  "desktopRemotePairQrHint": "Scan bằng DSH Go trên điện thoại, sau đó nhập mã 8 số như hình vào đó",
+  "desktopRemotePairClaimedBy": "Được quét bởi “{name}”",
+  "@desktopRemotePairClaimedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "desktopRemotePairCodeHint": "Nhập mã 8 chữ số",
+  "desktopRemotePairConfirm": "Xác nhận ghép nối",
+  "desktopRemotePasswordLogin": "Email và mật khẩu",
+  "desktopRemote2faHint": "Nhập mã hai yếu tố của bạn",
+  "desktopRemote2faSubmit": "Xác minh và đăng nhập",
+  "desktopRemoteSiblingHosts": "Các máy chủ khác trên tài khoản này",
+  "desktopRemoteNoSiblingHosts": "Chưa có máy chủ nào khác - nhấp vào làm mới để kiểm tra",
+  "desktopRemoteJoinHive": "Tham gia tổ ong",
+  "desktopRemoteDisconnectHive": "Ngắt kết nối",
+  "desktopRemoteInHive": "trong tổ ong",
+  "desktopRemoteActionFailed": "Không thể hoàn tất hành động. Hãy thử lại.",
+  "desktopRemoteCollapse": "Ẩn",
+  "desktopSshTitle": "Máy chủ SSH",
+  "desktopSshHint": "Kết nối trực tiếp với máy chủ của riêng bạn - không cần chuyển tiếp hoặc DSH",
+  "desktopSshLeaveHive": "Rời khỏi tổ ong",
+  "desktopSshHiveEnabled": "Đã bật tổ ong",
+  "desktopSshHiveUnverified": "Dấu vân tay chưa được xác minh",
+  "desktopPairScopeLanOnly": "QR chỉ dành cho mạng LAN · Bật Rơle tự lưu trữ hoặc Điều khiển từ xa DSH ở bên phải để truy cập từ xa",
+  "desktopPairScopeRelay": "Bao gồm rơle tự lưu trữ · Sẵn sàng cho nhiều mạng",
+  "desktopPairScopeLanWithRemote": "LAN QR · Hoạt động đa mạng thông qua DSH Remote"
+}

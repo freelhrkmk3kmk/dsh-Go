@@ -1,0 +1,244 @@
+{
+  "mediaGenerateTile": "Tạo",
+  "mediaAiGenerated": "do AI tạo ra",
+  "mediaCostEstimate": "Về {amount}",
+  "@mediaCostEstimate": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaSavedCount": "Đã lưu {count} vào Ảnh",
+  "@mediaSavedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaRegenerate": "tái sinh",
+  "mediaCopyPrompt": "Sao chép lời nhắc",
+  "mediaFileGone": "Tập tin đã biến mất",
+  "mediaKindImage": "Hình ảnh",
+  "mediaKindVideo": "Video",
+  "mediaTitleImage": "Hình ảnh mới",
+  "mediaTitleVideo": "Video mới",
+  "mediaOpenElsewhere": "Open in another app",
+  "mediaShowInFiles": "Hiển thị trong tập tin",
+  "mediaGenerating": "Đang tạo",
+  "mediaGeneratingProgress": "Đang tạo · {progress}",
+  "@mediaGeneratingProgress": {
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaCancelled": "Đã hủy",
+  "mediaNotGenerated": "Chưa được tạo",
+  "mediaPartial": "{done} của {total}",
+  "@mediaPartial": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaCount": "{count, plural, =1{1 image} other{{count} images}}",
+  "@mediaCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaSeconds": "{seconds} giây",
+  "@mediaSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaImageOf": "Hình ảnh {index} của {count}",
+  "@mediaImageOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaPageOf": "{index} / {count}",
+  "@mediaPageOf": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaErrorPolicyInput": "Mô tả không vượt qua được quá trình xem xét nội dung",
+  "mediaErrorPolicyOutput": "Kết quả không vượt qua được phần đánh giá nội dung",
+  "mediaErrorAuth": "Dịch vụ không được ủy quyền",
+  "mediaErrorBalance": "Số dư không đủ",
+  "mediaErrorQuota": "Hạn mức hôm nay đã được sử dụng hết",
+  "mediaErrorUnavailable": "Dịch vụ hiện không có sẵn",
+  "mediaErrorExpired": "Kết quả đã hết hạn",
+  "mediaErrorGeneric": "Không thể tạo nó",
+  "mediaVary": "Thay đổi",
+  "mediaEdit": "Chỉnh sửa",
+  "mediaRevise": "Sửa lại",
+  "mediaUpscale": "cao cấp",
+  "mediaMakeVideo": "Làm một video",
+  "mediaDetailModel": "người mẫu",
+  "mediaDetailSize": "Kích thước",
+  "mediaDetailCost": "Chi phí",
+  "mediaDetailProvenance": "Xuất xứ",
+  "mediaDetailFile": "tập tin",
+  "mediaOriginalPrompt": "Bản gốc: {text}",
+  "@mediaOriginalPrompt": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaProvenanceC2pa": "C2PA",
+  "mediaProvenanceImplicit": "Đã nhúng",
+  "mediaProvenanceVisible": "Dấu hiệu có thể nhìn thấy",
+  "mediaModeExit": "Rời khỏi chế độ tạo",
+  "mediaModeLabel": "Tạo cài đặt: {summary}",
+  "@mediaModeLabel": {
+    "placeholders": {
+      "summary": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaParamModel": "người mẫu",
+  "mediaParamAspect": "Khía cạnh",
+  "mediaParamCount": "Số",
+  "mediaParamQuality": "chất lượng",
+  "mediaParamDuration": "Chiều dài",
+  "mediaQualityAuto": "Tự động",
+  "mediaQualityStandard": "Tiêu chuẩn",
+  "mediaQualityHigh": "HD",
+  "mediaQuality4k": "4K",
+  "mediaQualityLevelLow": "Thấp",
+  "mediaQualityLevelMedium": "Trung bình",
+  "mediaQualityLevelHigh": "Cao",
+  "mediaModelPick": "chọn",
+  "mediaPickModelFirst": "Chọn một mô hình đầu tiên",
+  "mediaPricePerImage": "{price}/ảnh",
+  "@mediaPricePerImage": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaPricePerSecond": "{price}/giây",
+  "@mediaPricePerSecond": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "mediaManageModels": "Quản lý",
+  "mediaHintImage": "Hãy miêu tả hình ảnh…",
+  "mediaHintVideo": "Hãy tả lại khung cảnh và cảnh quay…",
+  "mediaHintEdit": "Nó nên thay đổi như thế nào…",
+  "mediaFirstFrame": "đầu tiên",
+  "mediaLastFrame": "Cuối cùng",
+  "mediaNoLastFrame": "Mô hình này không có khung hình cuối cùng",
+  "mediaNoRefs": "Mô hình này không có hình ảnh tham khảo",
+  "mediaRefLimit": "Tối đa {count} hình ảnh tham khảo",
+  "@mediaRefLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mediaNoDescription": "Hãy mô tả nó đầu tiên",
+  "mediaDescriptionTooLong": "Quá lâu để tạo ra. Rút ngắn mô tả",
+  "mediaInstallTitle": "Hình ảnh và video",
+  "mediaInstallBody": "Máy chủ này chưa có plugin hình ảnh và video",
+  "mediaInstallAction": "Cài đặt trên máy chủ này",
+  "mediaUnavailableTitle": "Chế độ tạo không khả dụng",
+  "mediaUnavailableBody": "Plugin hình ảnh và video trên máy chủ này không tương thích. Bạn vẫn có thể mô tả những gì bạn muốn trong cuộc trò chuyện.",
+  "mediaUnavailableAction": "Quản lý plugin",
+  "mediaSettingsTitle": "Hình ảnh và video",
+  "searchKwMediaGeneration": "tạo hình ảnh,chuyển văn bản thành hình ảnh,tạo video,nghệ thuật AI,tạo hình ảnh,tạo video",
+  "mediaSettingsDefaults": "Mặc định",
+  "mediaSettingsLegacyDefault": "Mặc định chung cũ hơn",
+  "mediaSettingsLegacyDefaultHint": "Cài đặt 0.2.x; được sử dụng khi một loại không có giá trị mặc định của riêng nó",
+  "mediaSettingsLegacyDefaultStale": "Dịch vụ của nó không có sẵn; xóa nó để thế hệ không thất bại",
+  "mediaSettingsLegacyDefaultClear": "Xóa mặc định chung cũ hơn",
+  "mediaSettingsDefaultModel": "Mô hình mặc định",
+  "mediaSettingsDefaultFooterLegacy": "Một plugin cũ hơn có một mô hình mặc định; cập nhật nó để đặt hình ảnh và video riêng biệt.",
+  "mediaSettingsDefaultsFooter": "Chọn kiểu mặc định cho hình ảnh và video; để nó ở chế độ Tự động để sử dụng cái có sẵn đầu tiên.",
+  "mediaSettingsNoVideoModels": "Danh mục của máy chủ này chưa có mẫu video nào",
+  "mediaSettingsServices": "Dịch vụ",
+  "mediaSettingsAddService": "Thêm dịch vụ",
+  "mediaSettingsAddServiceHint": "Bắt đầu từ cài đặt trước của nhà cung cấp; điểm cuối, giao thức và mô hình được điền vào",
+  "mediaSettingsServiceLimit": "Lên tới {count} dịch vụ",
+  "mediaSettingsNoServices": "Chưa có dịch vụ nào Thêm nhà cung cấp để bắt đầu tạo hình ảnh hoặc video.",
+  "mediaSettingsNoModels": "Không có mẫu nào được chọn",
+  "mediaSettingsKeyMissing": "Không có khóa API",
+  "mediaSettingsCatalogMissing": "Plugin trên máy chủ này không cung cấp danh mục mẫu. Các dịch vụ hiện tại vẫn có thể được chỉnh sửa nhưng không thể thêm gì và chưa chọn mặc định nào.",
+  "mediaSettingsCatalogBroken": "Không thể đọc được danh mục mô hình (nó có thể là phiên bản không tương thích). Các dịch vụ hiện tại vẫn có thể được chỉnh sửa nhưng không thể thêm gì và chưa chọn mặc định nào.",
+  "mediaSettingsCatalogEmpty": "Danh mục mô hình chưa có mô hình nào. Các dịch vụ hiện tại vẫn có thể được chỉnh sửa nhưng không thể thêm gì và chưa chọn mặc định nào.",
+  "mediaSettingsNoPresets": "Chưa có dịch vụ nào để thêm vào danh mục này.",
+  "mediaSettingsLimits": "Giới hạn yêu cầu",
+  "mediaSettingsLimitsHint": "Giới hạn hình ảnh và byte theo yêu cầu; mặc định là giới hạn cứng của plugin",
+  "mediaSettingsMaxImages": "Hình ảnh theo yêu cầu",
+  "mediaSettingsMaxImageBytes": "Số byte tối đa cho mỗi bản gốc",
+  "mediaSettingsMaxResponseBytes": "Số byte phản hồi của nhà cung cấp tối đa",
+  "mediaSettingsMaxTotalImageBytes": "Số byte hình ảnh tối đa cho mỗi yêu cầu",
+  "mediaSettingsMaxVideoBytes": "Byte video tối đa",
+  "mediaSettingsBudget": "Bảo vệ chi phí",
+  "mediaSettingsDailyBudget": "Ngân sách hàng ngày (CNY)",
+  "mediaSettingsDailyBudgetHint": "Đặt lại vào ngày Thượng Hải; thế hệ tạm dừng khi nó được sử dụng hết",
+  "mediaSettingsUnknownPriceHold": "Giữ theo yêu cầu khi chưa biết giá (CNY)",
+  "mediaSettingsUnknownPriceHoldHint": "Dành riêng cho mỗi yêu cầu; không phải là giới hạn mà nhà cung cấp tính phí",
+  "mediaSettingsApiKey": "Khóa API",
+  "mediaSettingsReuseKey": "Chìa khóa tái sử dụng",
+  "mediaSettingsReuseKeyHint": "Hình ảnh và video từ một nhà cung cấp có thể chia sẻ một khóa API; không cần phải nhập lại.",
+  "mediaSettingsReuseKeyNone": "Chưa có dịch vụ nào khác từ nhà cung cấp này.",
+  "mediaSettingsReuseKeyShared": "Đã chia sẻ",
+  "mediaSettingsModels": "Người mẫu",
+  "mediaSettingsModelsEmpty": "Danh mục không có mô hình cho giao thức này",
+  "mediaSettingsModelKeepOne": "Giữ ít nhất một mô hình",
+  "mediaSettingsModelMissing": "Không có trong danh mục",
+  "mediaSettingsAdvanced": "Nâng cao",
+  "mediaSettingsBaseUrl": "URL cơ sở API",
+  "mediaSettingsBaseUrlInvalid": "Địa chỉ phải bắt đầu bằng https://",
+  "mediaSettingsProvider": "Id nhà cung cấp",
+  "mediaSettingsKeyRef": "Tên thông tin xác thực",
+  "mediaSettingsKeyRefInvalid": "Chỉ sử dụng chữ cái, chữ số và dấu gạch dưới",
+  "mediaSettingsResponseFormat": "Định dạng phản hồi",
+  "mediaSettingsResponseFormatAuto": "Theo giao thức",
+  "mediaSettingsServiceId": "ID dịch vụ",
+  "mediaSettingsServiceGone": "Dịch vụ này đã biến mất",
+  "mediaSettingsServiceGoneBody": "Nó có thể đã được gỡ bỏ ở nơi khác. Quay lại để thêm nó một lần nữa.",
+  "mediaSettingsDelete": "Xóa dịch vụ",
+  "mediaSettingsDeleteTitle": "Xóa “{name}”?",
+  "mediaSettingsDeleteBody": "Chỉ mục nhập dịch vụ của máy chủ này bị xóa; khóa API được giữ lại. Mặc định trỏ vào nó cũng bị xóa.",
+  "mediaSettingsNoImageModels": "Danh mục chưa có mẫu hình ảnh nào",
+  "mediaSettingsNoAvailableService": "Chưa có dịch vụ nào sẵn sàng (thêm một dịch vụ và nhập khóa của nó)",
+  "mediaSettingsNoImageService": "Chưa có dịch vụ hình ảnh nào sẵn sàng (thêm một dịch vụ và nhập khóa của nó)",
+  "mediaSettingsNoVideoService": "Chưa có dịch vụ video nào sẵn sàng (thêm một dịch vụ và nhập khóa của nó)",
+  "mediaSettingsKeyExternal": "Được quản lý bởi cài đặt khác; chỉ được tham khảo ở đây",
+  "mediaSettingsEnabledHint": "Tắt dịch vụ này cho thế hệ"
+}

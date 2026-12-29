@@ -1,0 +1,87 @@
+{
+  "viewUiTimerStart": "Bắt đầu",
+  "viewUiTimerPause": "Tạm dừng",
+  "viewUiTimerResume": "Tiếp tục",
+  "viewUiTimerReset": "Đặt lại",
+  "viewUiTimerPaused": "Đã tạm dừng",
+  "viewUiTimerDone": "Hết giờ rồi",
+  "viewUiTimerDays": "{count, plural, =1{day} other{days}}",
+  "@viewUiTimerDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiTimerLeftTitle": "Đếm ngược",
+  "viewUiTimerSinceTitle": "Kể từ khi",
+  "viewUiTimerLeft": "{days, plural, =1{1 day} other{{days} days}} {rest} left",
+  "@viewUiTimerLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "rest": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiTimerSince": "{days, plural, =1{1 day} other{{days} days}} {rest} ago",
+  "@viewUiTimerSince": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "rest": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiTimerUntil": "Việc đếm ngược cần có thời gian để có thể đọc được (chẳng hạn như 2026-12-31T00:00:00+08:00)",
+  "viewUiTimerSeconds": "Đồng hồ hẹn giờ chạy từ 1 giây đến 1 ngày",
+  "viewUiSummaryTimer": "Hẹn giờ: {value}",
+  "@viewUiSummaryTimer": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiChecklistFirst": "Hiển thị các mục {limit} đầu tiên",
+  "@viewUiChecklistFirst": {
+    "placeholders": {
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiChecklistProgress": "{done}/{total}",
+  "@viewUiChecklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "viewUiChecklistAllDone": "Tất cả đã xong",
+  "viewUiChecklistClear": "Xóa dấu tích",
+  "viewUiSummaryChecklist": "Danh sách kiểm tra: {value}",
+  "@viewUiSummaryChecklist": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "viewUiSummaryApp": "[Ứng dụng nhỏ] {value}",
+  "@viewUiSummaryApp": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "voiceScribeReadFailed": "Không thể đọc cài đặt giọng nói. Thử lại.",
+  "voiceScribeSavedReadFailed": "Đã lưu. Hãy làm mới để xem các cài đặt mới nhất.",
+  "voiceScribeSaveUnconfirmed": "Không thể xác nhận việc lưu. Làm mới hoặc thử lại.",
+  "voiceScribeTitle": "Cài đặt giọng nói",
+  "voiceScribePolishPrompt": "Lời nhắc tiếng Ba Lan",
+  "voiceScribeLanguage": "Ngôn ngữ nhận dạng",
+  "voiceScribeRefresh": "Làm mới",
+  "voiceScribeHostChanged": "Kết nối đã thay đổi. Mở lại để tiếp tục.",
+  "voiceScribeUnsupported": "Cài đặt giọng nói không khả dụng trên kết nối này.",
+  "voiceScribePluginDefault": "Mặc định",
+  "voiceScribeBuiltInPrompt": "Lời nhắc tích hợp",
+  "voiceScribeProviders": "Dịch vụ công nhận",
+  "voiceScribeKeySet": "Bộ chìa khóa",
+  "voiceScribeNoKey": "Không có chìa khóa",
+  "voiceScribeHotwords": "Từ nóng",
+  "voiceScribeHotwordRules": "{count, plural, =1{1 rule} other{{count} rules}}",
+  "@voiceScribeHotwordRules": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

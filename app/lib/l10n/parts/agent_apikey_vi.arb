@@ -1,0 +1,65 @@
+{
+  "agentApiKeyUseAccount": "Đăng nhập bằng tài khoản",
+  "agentApiKeyAccountSignedIn": "Đã đăng nhập",
+  "agentApiKeyAccountBrowser": "Đăng nhập vào ChatGPT trên trình duyệt",
+  "agentApiKeyUse": "Sử dụng khóa API",
+  "agentApiKeyClaudeHint": "Anthropic hoặc nhà cung cấp tương thích như DeepSeek, Kimi hoặc Zhipu",
+  "agentApiKeyCodexHint": "OpenAI hoặc dịch vụ tương thích với API phản hồi",
+  "agentApiKeyUseGemini": "Sử dụng khóa API Gemini",
+  "agentApiKeyGeminiHint": "Khóa được tạo trong Google AI Studio",
+  "agentApiKeyGeminiHelper": "Được tạo trong Google AI Studio; chỉ giữ trên máy chủ và không hiển thị lại",
+  "agentApiKeyNewChatsOnly": "Những thay đổi áp dụng cho các cuộc trò chuyện mới; các cuộc trò chuyện đã mở hãy giữ cuộc trò chuyện của họ.",
+  "agentApiKeySwitched": "Các cuộc trò chuyện mới sẽ sử dụng khóa API {name}",
+  "@agentApiKeySwitched": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeySwitchFailed": "Không thể chuyển đổi: {reason}",
+  "@agentApiKeySwitchFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyRemoveTitle": "Xóa khóa API {name}?",
+  "@agentApiKeyRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyRemoveBody": "Key lưu trên Host cũng bị xóa. Các cuộc trò chuyện đã mở sẽ không bị ảnh hưởng.",
+  "agentApiKeyProvider": "nhà cung cấp",
+  "agentApiKeyOfficial": "chính thức",
+  "agentApiKeyCustom": "tùy chỉnh",
+  "agentApiKeyCustomClaudeHint": "Điểm cuối tương thích với con người",
+  "agentApiKeyCustomCodexHint": "Điểm cuối nói API phản hồi OpenAI",
+  "agentApiKeyUrlInvalid": "Sử dụng địa chỉ https:// không có thông tin xác thực, truy vấn hoặc khóa trong đó",
+  "agentApiKeyMissing": "Nhập khóa API",
+  "agentApiKeyInvalid": "Khóa không được chứa dấu cách hoặc ký tự không phải ASCII",
+  "agentApiKeyStaysOnHost": "Chỉ lưu trên Host và không hiển thị lại",
+  "agentApiKeyReplaces": "Thay thế khóa đã lưu ({tail})",
+  "@agentApiKeyReplaces": {
+    "placeholders": {
+      "tail": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApiKeyModel": "Mô hình (tùy chọn)",
+  "agentApiKeyModelHint": "Để trống theo mặc định của nhà cung cấp",
+  "agentApiKeySaving": "Đang lưu…",
+  "agentApiKeySaveFailed": "Không thể lưu: {reason}",
+  "@agentApiKeySaveFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

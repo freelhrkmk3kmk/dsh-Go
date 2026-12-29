@@ -1,0 +1,8 @@
+{
+  "mediaVideoLoading": "Đang tải video…",
+  "mediaVideoCannotPlay": "Không thể phát video này ở đây. Hãy thử lại hoặc mở nó trong một ứng dụng khác.",
+  "mediaVideoUnsupported": "Tính năng phát lại video trong ứng dụng không khả dụng trong bản dựng này. Lưu video hoặc mở nó trong một ứng dụng khác.",
+  "mediaVideoPlay": "Chơi",
+  "mediaVideoPause": "Tạm dừng",
+  "mediaVideoSaveFailed": "Không thể lưu video. Hãy thử lại."
+}

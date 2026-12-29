@@ -1,0 +1,232 @@
+{
+  "plugslotsSurfaceComposerTools": "Công cụ bảng cộng",
+  "plugslotsSurfaceSessionActions": "Hành động trò chuyện",
+  "plugslotsSurfaceTurnNote": "Bật ghi chú",
+  "plugslotsSurfaceComposerActions": "Nút soạn thảo",
+  "plugslotsSurfaceMessageActions": "Trình đơn tin nhắn",
+  "plugslotsSurfaceComposerStrip": "Dòng trạng thái",
+  "plugslotsSurfacePanel": "Tấm",
+  "plugslotsNativeUi": "Giao diện người dùng gốc",
+  "plugslotsIssueCount": "{count, plural, =1{1 problem} other{{count} problems}}",
+  "@plugslotsIssueCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsAllGood": "Không có vấn đề gì",
+  "plugslotsViewSize": "Xem {size}",
+  "@plugslotsViewSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsInvokeMs": "{ms} ms",
+  "@plugslotsInvokeMs": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsLastView": "Lần xem cuối cùng",
+  "plugslotsLastInvoke": "Phản hồi cuối cùng",
+  "plugslotsProblems": "Vấn đề",
+  "plugslotsNoProblems": "Không có vấn đề gì",
+  "plugslotsWantsDraft": "{plugin} muốn đọc bản nháp của bạn",
+  "@plugslotsWantsDraft": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsClipboard": "{plugin} muốn đọc clipboard của bạn",
+  "@plugslotsWantsClipboard": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsBoth": "{plugin} muốn đọc bản nháp và bảng nhớ tạm của bạn",
+  "@plugslotsWantsBoth": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsWantsWhen": "Chỉ khi bạn chạm vào nó",
+  "plugslotsAllow": "Cho phép",
+  "plugslotsNoResponse": "{plugin} không trả lời",
+  "@plugslotsNoResponse": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsFailed": "{plugin} gặp sự cố",
+  "@plugslotsFailed": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsNeedsChat": "Trước tiên hãy mở cuộc trò chuyện",
+  "plugslotsFromPlugin": "Từ {plugin}",
+  "@plugslotsFromPlugin": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsPanelOffline": "Không thể truy cập plugin",
+  "plugslotsIssueTooMany": "Lên đến {max}; phần còn lại được ẩn",
+  "@plugslotsIssueTooMany": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsIssueTrimmed": "Hơn {max} ký tự; shortened",
+  "@plugslotsIssueTrimmed": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsIssueNeedsApp": "Cần DSH Go {version} hoặc mới hơn",
+  "@plugslotsIssueNeedsApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueNewerProtocol": "Cần một ứng dụng mới hơn",
+  "plugslotsIssueUnknownIcon": "Biểu tượng không xác định; sử dụng mặc định",
+  "plugslotsIssueUnknownEffect": "Hiệu ứng không được hỗ trợ \"{name}\"",
+  "@plugslotsIssueUnknownEffect": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueLate": "Đã quay lại hơn 3 giây sau khi nhấn; bỏ qua",
+  "plugslotsIssueHttps": "Chỉ liên kết https",
+  "plugslotsIssueUnknownPage": "Không có trang nào có tên \"{page}\"",
+  "@plugslotsIssueUnknownPage": {
+    "placeholders": {
+      "page": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueThrottled": "Thông báo quá thường xuyên; bỏ qua",
+  "plugslotsIssueInvoke": "Cuộc gọi không thành công: {message}",
+  "@plugslotsIssueInvoke": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueStream": "Dữ liệu không thành công: {message}",
+  "@plugslotsIssueStream": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsIssueMissing": "Thiếu trường bắt buộc",
+  "plugslotsIssueDuplicate": "Id trùng lặp; bỏ qua",
+  "plugslotsIssueNoPlacement": "Không nơi nào để hiển thị nó",
+  "plugslotsWantsMessage": "{plugin} muốn đọc câu trả lời này",
+  "@plugslotsWantsMessage": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsCodeInvalidManifest": "Tuyên bố không hợp lệ; phần bản địa đã tắt",
+  "plugslotsCodeInvalidField": "Định dạng sai; bỏ qua",
+  "plugslotsCodeUnknownField": "Trường không xác định; bỏ qua",
+  "plugslotsCodeUnknownSurface": "Chưa được hỗ trợ ở đây; bỏ qua",
+  "plugslotsCodeTooMany": "Quá nhiều; các tính năng bổ sung được ẩn",
+  "plugslotsCodeTooLong": "Quá dài; rút ngắn",
+  "plugslotsCodeNoHandler": "Chưa được plugin xử lý; ẩn giấu",
+  "plugslotsCodeUndeclared": "Đã đăng ký nhưng không khai báo; bỏ qua",
+  "plugslotsCodeViewFile": "Không thể đọc tệp xem",
+  "plugslotsCodeBadEffect": "Hành động không đúng định dạng; bỏ qua",
+  "plugslotsCodeViolation": "Failed {count, plural, =1{once} other{{count} times}}",
+  "@plugslotsCodeViolation": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsCodeDegraded": "Quá nhiều lỗi; tắt cho đến lần bắt đầu tiếp theo",
+  "plugslotsCodeTimeout": "Plugin không trả lời kịp thời",
+  "plugslotsCodeRateLimited": "Nhấn quá nhanh",
+  "plugslotsCodeNotFound": "Plugin bị tắt hoặc bị thiếu",
+  "plugslotsCodePluginError": "Plugin không thành công",
+  "plugslotsCodeInvalidView": "Chế độ xem không hợp lệ",
+  "plugslotsCodeLimit": "Quá nhiều đăng ký",
+  "plugslotsCodeOther": "Vấn đề khác",
+  "plugslotsCodeUnknownEffect": "Hành động không được hỗ trợ; bỏ qua",
+  "plugslotsNotDone": "Chưa hoàn thành",
+  "plugslotsWorking": "Đang làm việc",
+  "plugslotsTapToCancel": "Nhấn để hủy",
+  "plugslotsCodeTooManyPending": "Hai người vẫn đang chạy",
+  "plugslotsCodeNoStream": "Kết nối bị rớt",
+  "plugslotsVoiceAsk": "Hãy cho {plugin} nghe bạn nói nhé?",
+  "@plugslotsVoiceAsk": {
+    "placeholders": {
+      "plugin": {
+        "type": "String"
+      }
+    }
+  },
+  "plugslotsVoiceWhen": "Việc đọc dừng lại ngay khi bạn nói. Giọng nói của bạn đã được kiểm tra trên điện thoại này, chưa bao giờ được lưu hoặc gửi",
+  "plugslotsVoiceDeny": "Không cho phép",
+  "plugslotsVoiceSwitch": "Nghe bạn nói",
+  "plugslotsPickerUnavailable": "Lựa chọn tệp không khả dụng trên thiết bị này",
+  "plugslotsPickerBusy": "Trước tiên hãy hoàn tất việc lựa chọn tệp hiện tại",
+  "plugslotsPickerLimit": "Tối đa {count} tệp, mỗi tệp 8 MiB và tổng cộng 16 MiB",
+  "@plugslotsPickerLimit": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "plugslotsPickerFailed": "Không thể chia sẻ tập tin với plugin này. Thử lại",
+  "plugslotsWebPlacesTitle": "Trong DSH Web",
+  "plugslotsPlaceBesideComposer": "Bên cạnh nhà soạn nhạc",
+  "plugslotsPlaceHeader": "Tiêu đề cuộc hội thoại",
+  "plugslotsPlaceMessages": "Trong tin nhắn",
+  "plugslotsPlaceOverlay": "Lớp nổi",
+  "plugslotsPlaceSidebar": "Thanh bên",
+  "plugslotsPlaceRightbar": "Thanh bên phải",
+  "plugslotsPlaceFiles": "Xem trước tệp",
+  "plugslotsPlaceSettings": "Cài đặt",
+  "plugslotsPlacePlugins": "Trang plugin",
+  "plugslotsPlaceNewChat": "Cuộc trò chuyện mới",
+  "plugslotsPlaceElsewhere": "Ở nơi khác",
+  "plugslotsPlaceUnknown": "Giao diện web của nó",
+  "plugslotsChatEntry": "Plugin",
+  "plugslotsChatWebFrom": "Plugin web · {names}"
+}

@@ -1,0 +1,85 @@
+{
+  "androidShellTitle": "Vỏ Android",
+  "androidShellEntryHint": "Kênh lệnh hệ thống riêng biệt, tắt theo mặc định",
+  "androidShellSubtitle": "Chạy các lệnh hệ thống Android trên điện thoại này thông qua Shizuku hoặc self-ADB (tách biệt với bash Ubuntu).",
+  "androidShellEnable": "Cho phép Android Shell",
+  "androidShellEnableHint": "Độc lập với chế độ không gây rối và xác nhận trên màn hình.\n\nChỉ thêm kênh lệnh Android; Các công cụ Ubuntu như bash và run_code tiếp tục hoạt động song song.",
+  "androidShellConfirmationNote": "Mọi lệnh đều cần xác nhận và có thể thay đổi cài đặt hệ thống và tệp.",
+  "androidShellMasterOff": "Trước tiên hãy bật Điều khiển điện thoại ở trang trước.",
+  "androidShellRiskTitle": "Cho phép các lệnh hệ thống Android?",
+  "androidShellRiskBody": "Chạy với UID thực tế của kênh và có thể sửa đổi ứng dụng, cài đặt cũng như tệp được chia sẻ—quy tắc ứng dụng trên màn hình không thể chặn hoàn toàn kênh đó.\n\nMọi lệnh vẫn cần có sự phê duyệt gốc. Chỉ cho phép các lệnh mà bạn tin tưởng.",
+  "androidShellRiskAction": "Cho phép Android Shell",
+  "androidShellBackend": "Phương thức kết nối",
+  "androidShellDetails": "Chi tiết",
+  "androidShellReady": "Đã kết nối",
+  "androidShellShizukuHint": "Sử dụng Shizuku đang chạy (cần có sự cho phép riêng). Không cần Android 14, khả năng hỗ trợ tiếp cận hoặc chế độ không gây gián đoạn.",
+  "androidShellAdb": "Tự ADB",
+  "androidShellAdbHint": "Kết nối với tính năng gỡ lỗi không dây của điện thoại này chỉ bằng thông tin nhận dạng ADB riêng tư của ứng dụng.",
+  "androidShellInstalled": "Shizuku đã cài đặt",
+  "androidShellRunning": "Shizuku đang chạy",
+  "androidShellGranted": "Shizuku ủy quyền",
+  "androidShellPaired": "ADB đã ghép nối",
+  "androidShellConnected": "ADB đã kết nối",
+  "androidShellAuthorize": "Yêu cầu ủy quyền của Shizuku",
+  "androidShellAuthorizeHint": "Cài đặt và khởi động Shizuku trước, sau đó nhấn vào đây để ủy quyền cho dsh-Go. Việc mở hoặc làm mới trang này sẽ không nhắc.",
+  "androidShellStatus": "Trạng thái thực thi",
+  "androidShellUid": "UID thực tế",
+  "androidShellUidUnknown": "Chưa được báo cáo",
+  "androidShellRefresh": "Trạng thái làm mới",
+  "androidShellStop": "Dừng Android Shell",
+  "androidShellStopHint": "Hủy các lệnh đang chạy và dừng Android Shell; điều khiển màn hình vẫn bật.",
+  "androidShellPairingGuide": "Trong Tùy chọn nhà phát triển → Gỡ lỗi không dây, chạm vào “Ghép nối thiết bị bằng mã ghép nối”. Mã chỉ có một lần—không bao giờ được lưu hoặc ghi lại.",
+  "androidShellStartPairing": "Hướng dẫn ghép nối mở",
+  "androidShellPair": "Nhập mã ghép nối",
+  "androidShellPairSubmit": "Cặp",
+  "androidShellPairCode": "Mã ghép nối sáu chữ số",
+  "androidShellPairPort": "Cổng ghép nối (tùy chọn)",
+  "androidShellPairPortHint": "Cổng hiển thị trong hộp thoại ghép nối (không phải cổng gỡ lỗi không dây chính). Để trống để tự động phát hiện.",
+  "androidShellConnect": "Kết nối ADB",
+  "androidShellConnectChannel": "Kết nối kênh đã chọn",
+  "androidShellConnectPort": "Cổng kết nối (tùy chọn)",
+  "androidShellConnectPortHint": "Cổng trong “Địa chỉ IP & cổng” trên trang Gỡ lỗi không dây (không phải cổng ghép nối). Chỉ kết nối với điện thoại này; để trống để tự động phát hiện.",
+  "androidShellErrorCode": "Mã lỗi: {code}",
+  "@androidShellErrorCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "androidShellLimits": "Tối đa {seconds} giây và {bytes} byte đầu ra cho mỗi lệnh",
+  "@androidShellLimits": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      },
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "androidShellErrorDisabled": "Android Shell đã tắt.",
+  "androidShellErrorNotConnected": "Kênh đã chọn không được kết nối.",
+  "androidShellErrorShizukuMissing": "Cài đặt Shizuku trước.",
+  "androidShellErrorShizukuStopped": "Khởi động Shizuku, sau đó làm mới trạng thái.",
+  "androidShellErrorPermissionRequired": "Cần có sự cho phép rõ ràng ở Shizuku.",
+  "androidShellErrorAdbNotPaired": "Ghép nối điện thoại này với chức năng gỡ lỗi không dây, sau đó kết nối ADB.",
+  "androidShellErrorConnectFailed": "Kết nối không thành công. Hãy kiểm tra kênh đã chọn và cổng gỡ lỗi không dây, sau đó thử lại.",
+  "androidShellErrorIdentityChanged": "Danh tính kênh đã thay đổi. Dừng lại, sau đó ủy quyền hoặc kết nối lại.",
+  "androidShellErrorHelperStartFailed": "Trình trợ giúp Android Shell không khởi động được. Lệnh không chạy.",
+  "androidShellErrorBusy": "Một hoạt động khác đang được tiến hành. Hãy thử lại sau hoặc dừng Android Shell.",
+  "androidShellErrorInvalidArguments": "Đầu vào không hợp lệ: nhập mã ghép nối gồm 6 chữ số và cổng từ 1–65535.",
+  "androidShellErrorCancelled": "Hoạt động đã bị hủy bỏ.",
+  "androidShellErrorTimeout": "Đã hết thời gian hoạt động. Trước tiên hãy xác minh kết quả của nó; không bao giờ tự động thử lại lệnh được gửi đi.",
+  "androidShellErrorConfirmationDenied": "Lệnh không được chấp thuận.",
+  "androidShellErrorCleanupFailed": "Việc dọn dẹp chưa kết thúc. Thử dừng lại trước khi chạy bất kỳ lệnh mới nào.",
+  "androidShellErrorLocked": "Điện thoại đã bị khóa. Mở khóa nó và thử lại.",
+  "androidShellErrorConfirmationUnavailable": "Xác nhận gốc không thể được hiển thị. Quay lại ứng dụng và kiểm tra quyền thông báo.",
+  "androidShellErrorTransportLost": "Kênh bị ngắt kết nối. Trước tiên hãy kiểm tra kết quả—không bao giờ tự động thử lại lệnh đã gửi. Kết nối lại nếu cần.",
+  "androidShellErrorProtocolMismatch": "Bản dựng này không hỗ trợ giao thức Shell. Cập nhật ứng dụng.",
+  "androidShellErrorNativeUnavailable": "Mô-đun gốc Android Shell không có sẵn trong bản dựng này.",
+  "androidShellErrorInvalidResponse": "Không nhận được trạng thái gốc hợp lệ. Làm mới hoặc cập nhật ứng dụng.",
+  "androidShellErrorStopped": "Vòng này đã kết thúc hoặc bị tạm dừng. Bật lại và thử lại.",
+  "androidShellErrorStopFailed": "Việc dừng lại chưa được xác nhận. Làm mới trạng thái và thử dừng lại.",
+  "androidShellErrorUnknown": "Kết quả không thể được xác nhận. Hãy xác minh nó trước; không bao giờ tự động thử lại lệnh được gửi đi."
+}

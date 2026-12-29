@@ -1,0 +1,58 @@
+{
+  "agentHostUse": "Chạy các tác nhân trên máy tính này",
+  "agentHostUseHint": "Claude, Codex và những người khác làm việc trên chính máy tính và tiếp tục khi điện thoại ngắt kết nối",
+  "agentHostTitle": "Dịch vụ đại lý trên máy tính",
+  "agentHostInstalling": "Đang cài đặt trên máy tính…",
+  "agentHostStarting": "Bắt đầu…",
+  "agentHostStopping": "Đang dừng…",
+  "agentHostRemoving": "Đang xóa…",
+  "agentHostRunning": "Đang chạy · {version}",
+  "@agentHostRunning": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostUpdating": "Một phiên bản mới đã sẵn sàng và tiếp quản khi các đại lý không hoạt động",
+  "agentHostRolledBack": "Phiên bản mới chưa bắt đầu; vẫn còn trên {version}",
+  "@agentHostRolledBack": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostAutostart": "Bắt đầu với máy tính",
+  "agentHostAutostartHint": "Tự chạy sau khi khởi động lại",
+  "agentHostAutostartLogin": "Bắt đầu khi bạn đăng nhập vào máy tính, dừng khi bạn đăng xuất",
+  "agentHostAutostartUnsupported": "Máy tính này không thể tự động khởi động",
+  "agentHostAutoUpdate": "Cập nhật tự động",
+  "agentHostAutoUpdateHint": "Theo sau DSH Go; chuyển đổi khi các đại lý không hoạt động",
+  "agentHostRemove": "Xóa khỏi máy tính",
+  "agentHostRemoveTitle": "Xóa dịch vụ đại lý khỏi máy tính?",
+  "agentHostRemoveBody": "Các tác nhân đang chạy dừng lại, chương trình và khởi động tự động sẽ bị xóa. Cuộc trò chuyện, kênh và cài đặt vẫn còn trên máy tính.",
+  "agentHostRemoveAction": "Xóa",
+  "agentHostStopTitle": "Dừng các tác nhân trên máy tính?",
+  "agentHostStopBody": "Một đại lý vẫn đang làm việc và lượt này sẽ không kết thúc. Cuộc trò chuyện được lưu giữ.",
+  "agentHostStopAction": "Dừng lại",
+  "agentHostNoNode": "Không tìm thấy Node.js trên máy tính. Cài đặt phiên bản 22 hoặc mới hơn và thử lại",
+  "agentHostOldNode": "Máy tính có Node.js {version}; cần có phiên bản 22 hoặc mới hơn",
+  "@agentHostOldNode": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "agentHostNoShell": "Các lệnh không thể chạy trên máy tính",
+  "agentHostFailed": "Dịch vụ đại lý không thể chạy trên máy tính",
+  "agentHostChangeFailed": "Không thể thay đổi: {reason}",
+  "@agentHostChangeFailed": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  }
+}

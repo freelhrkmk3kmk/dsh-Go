@@ -1,0 +1,14 @@
+{
+  "mediaImageLoading": "Đang tải hình ảnh",
+  "mediaImageReload": "Tải lại hình ảnh",
+  "mediaImageReloadHint": "Đọc lại tập tin; không tạo lại hoặc phát sinh phí phát điện",
+  "mediaVideoNoPoster": "Nhấn để phát video",
+  "mediaSavedFilesCount": "Đã lưu tệp {count} vào thư viện",
+  "@mediaSavedFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "viewAppUntitled": "Ứng dụng nhỏ",
+  "viewAppStreaming": "Viết một ứng dụng nhỏ",
+  "viewAppWriting": "Viết",
+  "viewAppLines": "{count, plural, =1{1 line} other{{count} lines}}",
+  "viewAppIncomplete": "Ứng dụng mini vẫn chưa hoàn thành",
+  "viewAppTooLarge": "Ứng dụng nhỏ này có dung lượng {size} KB, vượt quá giới hạn {limit} KB nên không chạy được",
+  "viewAppUnsupported": "Ứng dụng nhỏ không thể chạy trên thiết bị này. Đây là nguồn của nó.",
+  "viewAppStarting": "Đang khởi động ứng dụng nhỏ",
+  "viewAppTapToRun": "Nhấn để chạy",
+  "viewAppInFullscreen": "Chạy toàn màn hình",
+  "viewAppFullscreen": "Toàn màn hình",
+  "viewAppReload": "Chạy lại",
+  "viewAppSource": "Nguồn",
+  "viewAppClosed": "Ứng dụng nhỏ đã dừng",
+  "viewAppErrors": "{count, plural, =1{1 error} other{{count} errors}}",
+  "viewAppFix": "Yêu cầu AI khắc phục",
+  "viewAppFixMessage": "Ứng dụng mini “{title}” đã gặp lỗi:\n>{errors}\n Vui lòng sửa chúng và gửi lại ứng dụng dsh hoàn chỉnh.",
+  "viewAppOpenLink": "Mở {host} trong trình duyệt?",
+  "viewAppOk": "được rồi",
+  "viewAppLeft": "Ứng dụng đã cố gắng rời khỏi trang của nó và được tải lại"
+}

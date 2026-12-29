@@ -1,0 +1,13 @@
+{
+  "phoneStartupFailureStopping": "Khởi động thất bại; dừng lại",
+  "phoneStartupFailureStoppingDetail": "Khởi động thất bại; dừng lại. {reason}",
+  "@phoneStartupFailureStoppingDetail": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "phoneStartupTokenTimeout": "Đã hết thời gian khởi động (không có mã thông báo khởi động sau 180 giây). Kiểm tra nhật ký.",
+  "phoneStartupPortNotReady": "Đã nhận được mã thông báo khởi động nhưng cổng dịch vụ cục bộ chưa sẵn sàng. Kiểm tra nhật ký."
+}

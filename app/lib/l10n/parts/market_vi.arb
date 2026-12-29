@@ -1,0 +1,151 @@
+{
+  "marketDisclaimerTitle": "Rủi ro và tuyên bố từ chối trách nhiệm trên thị trường plugin",
+  "marketDisclaimerBody": "Các plugin của bên thứ ba do các nhà phát triển của họ gửi và duy trì. Việc được liệt kê hoặc vượt qua kiểm tra tự động không phải là sự chứng thực chính thức của DSH Go hay sự đảm bảo về tính bảo mật, quyền riêng tư hoặc khả năng tương thích. Các liên kết bên ngoài, chương trình khuyến mãi và dịch vụ trả phí trong plugin không phải là dịch vụ DSH Go chính thức.\n\n Các plugin có thể kết nối với Internet, tải nội dung từ xa hoặc đọc, thay đổi và truyền dữ liệu trong phạm vi quyền mà chúng chạy. Trước khi cài đặt hoặc cập nhật, hãy kiểm tra thông tin về nhà phát triển, nguồn, quyền và quyền riêng tư. Không chia sẻ mật khẩu, khóa API hoặc thông tin nhạy cảm khác với các plugin không đáng tin cậy hoặc đăng nhập hay thanh toán qua các liên kết lạ.\n\nCác nhà phát triển bên thứ ba chịu trách nhiệm về các plugin và dịch vụ của họ theo yêu cầu của pháp luật. Tuyên bố từ chối trách nhiệm này không giới hạn các quyền hợp pháp của bạn hoặc loại trừ bất kỳ trách nhiệm pháp lý nào mà DSH Go có theo luật hiện hành. Nếu có điều gì đó không ổn, hãy tắt plugin và báo cáo tên, phiên bản của nó cũng như những gì đã xảy ra thông qua các kênh phản hồi của dự án. Không bao gồm các khóa hoặc nhật ký chưa được xác minh.",
+  "marketDisclaimerLeave": "Không phải bây giờ",
+  "marketDisclaimerAccept": "Tôi đã đọc cái này. Tiếp tục",
+  "marketSectionOfficial": "chính thức",
+  "marketSectionAdapted": "Dành cho DSH Go",
+  "marketSectionAll": "Tất cả",
+  "marketSectionLoading": "Đang tải…",
+  "marketSectionFailed": "Danh mục chính thức không tải",
+  "marketSectionEmpty": "Chưa có",
+  "marketTierOfficial": "chính thức",
+  "marketTierAdapted": "Dành cho DSH Go",
+  "marketRiskMedium": "Rủi ro trung bình",
+  "marketRiskHigh": "Rủi ro cao",
+  "marketFlagInstallScripts": "Chạy tập lệnh cài đặt",
+  "marketFlagInstallScriptsBody": "Chạy các tập lệnh riêng của gói trong khi cài đặt (cài đặt trước, cài đặt hoặc cài đặt sau)",
+  "marketFlagNativeCode": "Mã gốc",
+  "marketFlagNativeCodeBody": "Chứa mã gốc được biên dịch (.node, bind.gyp hoặc mã nhị phân) không thể đọc được dưới dạng nguồn",
+  "marketFlagShell": "Chạy lệnh",
+  "marketFlagShellBody": "Mã của nó chạy các lệnh hệ thống (child_process)",
+  "marketFlagNetwork": "Truy cập mạng",
+  "marketFlagNetworkBody": "Mã của nó thực hiện các yêu cầu mạng (tìm nạp, http, WebSocket)",
+  "marketFlagFilesystem": "Viết bên ngoài không gian làm việc",
+  "marketFlagFilesystemBody": "Ghi vào các đường dẫn bên ngoài không gian làm việc",
+  "marketFlagObfuscated": "Khó để xem xét",
+  "marketFlagObfuscatedBody": "Có các tệp được rút gọn hoặc bị xáo trộn lớn; thật khó để nói họ làm gì",
+  "marketFlagNotAdapted": "Không dành cho DSH Go",
+  "marketFlagNotAdaptedBody": "Khai báo không có giao thức gốc DSH Go, vì vậy nó không có màn hình gốc trong ứng dụng",
+  "marketFlagOtherBody": "Một đặc điểm khác mà việc kiểm tra tự động đã báo cáo",
+  "marketChecksTitle": "Kiểm tra tự động",
+  "marketChecksClean": "Không tìm thấy đặc điểm nguy hiểm",
+  "marketChecksNote": "Đặc điểm kiểm tra tự động được tìm thấy; điều đó không có nghĩa là plugin độc hại",
+  "marketCheckedOn": "Đã kiểm tra {date}",
+  "@marketCheckedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "marketScreenshot": "Ảnh chụp màn hình {index}",
+  "@marketScreenshot": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "marketRiskConfirmTitle": "{name} có những đặc điểm nguy hiểm",
+  "@marketRiskConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "marketRiskConfirmAction": "Vẫn cài đặt",
+  "marketPinnedVersion": "Phiên bản được ghim",
+  "marketRequiresApp": "Yêu cầu DSH Go",
+  "marketNeedsApp": "Cần DSH Go {version} hoặc mới hơn",
+  "@marketNeedsApp": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketUpdateAvailable": "Đã có bản cập nhật",
+  "marketBlockedTitle": "Phiên bản này đã bị thu hồi",
+  "marketBlockedMessage": "{version} đã cài đặt đã bị rút khỏi thị trường plugin. Gỡ cài đặt nó được khuyến khích.",
+  "@marketBlockedMessage": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketBlockedRow": "Phiên bản đã rút: khuyến nghị gỡ cài đặt",
+  "marketBlockedBadge": "Đã rút",
+  "marketVerifying": "Đang kiểm tra phiên bản…",
+  "marketMismatchTitle": "Kiểm tra phiên bản không thành công",
+  "marketMismatchMessage": "{version} trên npm không phải là gói mà thị trường plugin đã kiểm tra. Không có gì được cài đặt.",
+  "@marketMismatchMessage": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "marketSubmit": "Gửi một plugin",
+  "marketSubmitHint": "Trên GitHub; được liệt kê sau khi kiểm tra tự động vượt qua",
+  "marketLinkNotFound": "{name} không có trên thị trường plugin",
+  "@marketLinkNotFound": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "marketVerificationUnavailableTitle": "Không thể xác minh phiên bản",
+  "marketVerificationUnavailableBody": "npm không trả về thông tin toàn vẹn. Quá trình cài đặt chưa bắt đầu. Hãy kiểm tra kết nối của bạn và thử lại.",
+  "marketCombinedCount": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "@marketCombinedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "marketViewOfficial": "Chợ DSH Go",
+  "marketViewCommunity": "cộng đồng",
+  "marketAllCategories": "Tất cả danh mục",
+  "marketResetFilters": "Đặt lại bộ lọc",
+  "marketNoFilteredPlugins": "Không có plugin phù hợp",
+  "marketSourcePro": "DSH thị trường chuyên nghiệp",
+  "marketSourceDshfind": "dshfind",
+  "marketSwitchSource": "Chuyển nguồn",
+  "marketSourceNotePro": "Thư mục cộng đồng của bên thứ ba được duy trì bởi Bruce Van (MIT). Không phải là dịch vụ DSH Go chính thức; danh sách không phải là một đánh giá an ninh.",
+  "marketSourceNoteDshfind": "Thư mục cộng đồng của bên thứ ba từ dshfind. Không phải là dịch vụ DSH Go chính thức; danh sách không phải là một đánh giá an ninh.",
+  "marketOfficialEmpty": "Chưa có plugin nào trên thị trường chính thức",
+  "marketTagsTitle": "Thẻ",
+  "marketFeaturesTitle": "Tính năng DSH Go",
+  "marketFeatureNativeSlots": "Vị trí gốc",
+  "marketFeatureNativeCards": "Thẻ gốc",
+  "marketFeatureMedia": "Tạo phương tiện truyền thông",
+  "marketFeatureSettingsPage": "Cài đặt gốc",
+  "marketGitBadge": "Git",
+  "marketGitInstallNote": "Plugin này cài đặt từ kho Git và yêu cầu quyền truy cập vào GitHub.",
+  "marketSortLabel": "Sắp xếp",
+  "marketSortDefault": "Mặc định",
+  "marketSortTrending": "Xu hướng",
+  "marketSortDownloads": "Được cài đặt nhiều nhất",
+  "marketSortLikes": "Thích nhất",
+  "marketSortNewest": "Mới nhất",
+  "marketStatsDownloads": "Số lượt cài đặt",
+  "marketStatsLikes": "Lượt thích",
+  "marketLikeAction": "thích",
+  "marketLikedAction": "Đã thích",
+  "marketLikeRateLimited": "Quá nhiều yêu cầu. Hãy thử lại ngay.",
+  "marketLikeFailed": "Không thể lưu. Hãy thử lại sau.",
+  "marketReactionsTitle": "Ấn tượng của cộng đồng",
+  "marketReactionsHint": "Chọn lên đến 2",
+  "marketReactionsLimitNotice": "Bạn có thể chọn tối đa 2 thẻ",
+  "marketReactionStable": "đáng tin cậy",
+  "marketReactionAdapted": "Thích nghi tốt",
+  "marketReactionUseful": "Hữu ích",
+  "marketReactionCute": "Cái nhìn tuyệt vời",
+  "marketReactionPolished": "đánh bóng",
+  "marketReactionFun": "vui vẻ"
+}

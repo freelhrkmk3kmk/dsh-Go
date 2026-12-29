@@ -414,6 +414,7 @@ Future<void> _addFreeProviders(
   ProvidersSnapshot snapshot,
 ) async {
   final backend = ref.read(providerBackendProvider);
+  if (backend == null) return;
   final existing = {for (final p in snapshot.providers) p.id};
   final messenger = ScaffoldMessenger.maybeOf(context);
   try {
@@ -424,7 +425,7 @@ Future<void> _addFreeProviders(
         const ProviderProfile(
           route: 'kilo-free',
           displayName: 'Kilo Gateway (Free · 14 model)',
-          api: ProviderApi.openaiCompletions,
+          api: 'openai-completions',
           baseUrl: 'https://api.kilo.ai/api/gateway',
           apiKeyEnv: refName,
           models: [
@@ -453,7 +454,7 @@ Future<void> _addFreeProviders(
         const ProviderProfile(
           route: 'pollinations-free',
           displayName: 'Pollinations (Free)',
-          api: ProviderApi.openaiCompletions,
+          api: 'openai-completions',
           baseUrl: 'https://text.pollinations.ai/openai',
           apiKeyEnv: refName,
           models: [

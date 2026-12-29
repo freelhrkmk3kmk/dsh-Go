@@ -7,7 +7,7 @@
       }
     }
   },
-  "viewTimerAlarmHours": "{count, plural, =1{1 hour} other{{count} hours}}",
+  "viewTimerAlarmHours": "{count, plural, =1{1 giờ} other{{count} giờ}}",
   "@viewTimerAlarmHours": {
     "placeholders": {
       "count": {
@@ -15,7 +15,7 @@
       }
     }
   },
-  "viewTimerAlarmMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "viewTimerAlarmMinutes": "{count, plural, =1{1 phút} other{{count} phút}}",
   "@viewTimerAlarmMinutes": {
     "placeholders": {
       "count": {
@@ -23,7 +23,7 @@
       }
     }
   },
-  "viewTimerAlarmSeconds": "{count, plural, =1{1 second} other{{count} seconds}}",
+  "viewTimerAlarmSeconds": "{count, plural, =1{1 giây} other{{count} giây}}",
   "@viewTimerAlarmSeconds": {
     "placeholders": {
       "count": {

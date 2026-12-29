@@ -1,7 +1,7 @@
 {
   "launchScreenTitle": "Màn hình khởi chạy",
   "launchDefault": "Mặc định",
-  "launchCustom": "tùy chỉnh",
+  "launchCustom": "Tùy chỉnh",
   "launchFit": "Phù hợp",
   "launchFitFill": "Điền vào",
   "launchFitCenter": "trung tâm",
@@ -39,5 +39,5 @@
   "iconShortcutUnsupported": "Màn hình chính này không có phím tắt",
   "iconShortcutFailed": "Không thể thêm nó. Hãy thử lại sau.",
   "searchKwLaunchScreen": "giật gân,khởi động,khởi động hoạt hình,màn hình mở,âm thanh khởi chạy,khởi chạy video",
-  "searchKwIconShortcut": "phím tắt, biểu tượng tùy chỉnh, hình ảnh màn hình chính"
+  "searchKwIconShortcut": "phím tắt, biểu tượng Tùy chỉnh, hình ảnh màn hình chính"
 }

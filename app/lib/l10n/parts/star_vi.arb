@@ -1,5 +1,5 @@
 {
-  "starPromptTitle": "{hours, plural, =0{I’ve kept you company in DSH Go for half an hour now~} =1{I’ve kept you company in DSH Go for an hour now~} other{I’ve kept you company in DSH Go for {hours} hours now~}}",
+  "starPromptTitle": "{hours, plural, =0{Tôi đã đồng hành cùng bạn trong DSH Go được nửa giờ rồi~} =1{Tôi đã đồng hành cùng bạn trong DSH Go được một giờ rồi~} other{Tôi đã đồng hành cùng bạn trong DSH Go được {hours} giờ rồi~}}",
   "@starPromptTitle": {
     "placeholders": {
       "hours": {

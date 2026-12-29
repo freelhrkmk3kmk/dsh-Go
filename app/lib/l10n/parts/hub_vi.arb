@@ -11,7 +11,7 @@
   "hubSessionShowSteps": "Hiển thị các bước",
   "hubSessionError": "Lỗi",
   "hubSessionInterrupted": "Bị gián đoạn",
-  "hubSessionOutputLimit": "Output limit reached",
+  "hubSessionOutputLimit": "Đã đạt đến giới hạn đầu ra",
   "hubSessionNoChanges": "Chưa có tập tin nào được thay đổi",
   "hubSessionShellChangesHint": "Các tệp được thay đổi bằng lệnh shell không được hiển thị ở đây",
   "hubSessionChanges": "Thay đổi trò chuyện",
@@ -26,7 +26,7 @@
   "hubSessionNotStarted": "Chưa bắt đầu",
   "hubSessionTokenSpeed": "mã thông báo/giây",
   "hubSessionTurnUsage": "Lần lượt sử dụng",
-  "hubSessionNoSubagents": "No subagents sent",
+  "hubSessionNoSubagents": "Không có đại lý phụ nào được gửi",
   "hubSessionDelegations": "Lịch sử đoàn đại biểu",
   "hubTabTrajectory": "Quỹ đạo",
   "hubTabChanges": "Thay đổi",
@@ -62,7 +62,7 @@
   "hubSettingsWebPhoneLayoutHint": "Thích ứng DSH Web với màn hình điện thoại",
   "hubSettingsEngineExtensions": "Động cơ và phần mở rộng",
   "hubSettingsEngine": "Động cơ cục bộ",
-  "hubSettingsProviders": "Người mẫu",
+  "hubSettingsProviders": "Mô hình",
   "hubSettingsEngineSettings": "Thông số động cơ",
   "hubSettingsShareConfig": "Chia sẻ cấu hình",
   "hubSettingsAllFeatures": "Tất cả các tính năng",
@@ -102,13 +102,13 @@
   "hubPluginRemoveCommand": "Nhận lệnh gỡ cài đặt",
   "hubPluginRemoveComputer": "Gỡ cài đặt trên máy tính",
   "hubPluginUninstall": "Gỡ cài đặt",
-  "hubSessionTurns": "{count, plural, =1{1 turn} other{{count} turns}}",
-  "hubSessionTurnsRunning": "{count, plural, =1{1 turn · In progress} other{{count} turns · In progress}}",
-  "hubSessionStepCount": "{count, plural, =1{1 step} other{{count} steps}}",
+  "hubSessionTurns": "{count, plural, =1{1 lượt} other{{count} lượt}}",
+  "hubSessionTurnsRunning": "{count, plural, =1{1 lượt · Đang tiến hành} other{{count} lượt · Đang tiến hành}}",
+  "hubSessionStepCount": "{count, plural, =1{1 bước} other{{count} bước}}",
   "hubSessionWaitTime": "Đã đợi {duration} cho bạn",
   "hubSessionTurn": "Xoay {turn}",
-  "hubSessionFileCount": "{count, plural, =1{Changed 1 file} other{Changed {count} files}}",
-  "hubSessionEditCount": "{count, plural, =1{Edited once} other{Edited {count} times}}",
+  "hubSessionFileCount": "{count, plural, =1{Đã thay đổi 1 tập tin} other{Đã thay đổi tệp {count}}}",
+  "hubSessionEditCount": "{count, plural, =1{Đã chỉnh sửa một lần} other{Đã chỉnh sửa {count} lần}}",
   "hubSessionTurnOf": "Xoay {turn} / {total}",
   "hubSessionCacheHit": "{percent} đã lưu vào bộ nhớ đệm",
   "hubSessionBlocked": "Bị chặn",
@@ -124,7 +124,7 @@
   "hubPluginYearMonth": "{month, select, 1{Jan} 2{Feb} 3{Mar} 4{Apr} 5{May} 6{Jun} 7{Jul} 8{Aug} 9{Sep} 10{Oct} 11{Nov} 12{Dec} other{{month}}} {year}",
   "hubPluginUpdateTo": "Cập nhật lên {version}",
   "hubPluginInstallOn": "Cài đặt trên {host}",
-  "hubPluginComponentCount": "{count, plural, =1{1 component} other{{count} components}}",
+  "hubPluginComponentCount": "{count, plural, =1{1 thành phần} other{{count} thành phần}}",
   "hubPluginComponentSeparator": ",",
   "hubGroupAi": "trí tuệ nhân tạo",
   "hubGroupCapabilities": "Khả năng",
@@ -160,7 +160,7 @@
   "hubValueOneStep": "Còn một bước nữa",
   "hubValueAllowed": "Được phép",
   "hubValueNeedsSetup": "thiết lập",
-  "hubValueHosts": "{count, plural, =1{1 host} other{{count} hosts}}",
+  "hubValueHosts": "{count, plural, =1{1 máy chủ} other{{count} chủ nhà}}",
   "@hubValueHosts": {
     "placeholders": {
       "count": {
@@ -169,7 +169,7 @@
     }
   },
   "hubValueNoHosts": "không có",
-  "hubValuePlugins": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "hubValuePlugins": "{count, plural, =1{1 plugin} other{{count} plugin}}",
   "@hubValuePlugins": {
     "placeholders": {
       "count": {
@@ -188,7 +188,7 @@
   "hubQuickPanelSwipeHint": "Vuốt từ phải sang trái trong cuộc trò chuyện. Các khối mã, bảng và nội dung khác cuộn sang một bên sẽ không bị ảnh hưởng.",
   "hubQuickPanelItems": "Nó liệt kê những gì",
   "hubQuickPanelItemsNone": "Không có gì được chọn: vuốt sang trái sẽ không mở được",
-  "easterEggKnockHint": "{remaining, plural, =1{1 knock left} other{{remaining} knocks left}}",
+  "easterEggKnockHint": "{remaining, plural, =1{còn 1 tiếng gõ cửa} other{{remaining} gõ trái}}",
   "@easterEggKnockHint": {
     "placeholders": {
       "remaining": {
@@ -213,7 +213,7 @@
   "easterEggTicketFirstEcho": "Tiếng vang đầu tiên",
   "easterEggTicketHull": "Thân tàu",
   "easterEggTicketBadges": "Đồ lưu niệm",
-  "easterEggOpenCabinet": "Open keepsake box",
+  "easterEggOpenCabinet": "Mở hộp kỷ niệm",
   "easterEggKeepTicket": "Giữ thẻ",
   "easterEggCabinetTitle": "Kỷ vật biển sâu",
   "easterEggCabinetSubtitle": "Dấu vết lặng suốt hành trình, sẵn sàng cho những ván bài cá chuồn tương lai",
@@ -313,7 +313,7 @@
   "whaleIslandVerifyNowConnect": "Đã được gắn dấu sao? Kết nối GitHub để yêu cầu",
   "whaleIslandReturnGuideSignedIn": "Quay lại đây sau khi gắn dấu sao—chúng tôi sẽ tự động xác minh và khắc số của bạn",
   "whaleIslandReturnGuideSignIn": "Sau khi bạn đã gắn dấu sao, hãy kết nối GitHub trong một bước để nhận số duy nhất của bạn",
-  "whaleIslandDaysTogether": "{days, plural, =1{1 day together} other{{days} days together}}",
+  "whaleIslandDaysTogether": "{days, plural, =1{1 ngày bên nhau} other{{days} ngày bên nhau}}",
   "@whaleIslandDaysTogether": {
     "placeholders": {
       "days": {

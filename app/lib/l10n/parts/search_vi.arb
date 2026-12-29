@@ -92,7 +92,7 @@
   "searchKwWorkspaceShare": "chia sẻ không gian làm việc,SAF,DocumentsProvider,thư mục,Trình quản lý MT,truy cập bên ngoài",
   "searchKwRootMaintenance": "rootfs,chế độ bảo trì,sửa chữa,libc,SAF,khóa khởi động,chroot",
   "searchKwOpenDocumentsUi": "trình quản lý tệp, mount, SAF, Tệp tài liệu, Trình quản lý MT, DocumentsUI",
-  "searchKwAddProvider": "thêm mô hình, nhà cung cấp mới, mô hình tùy chỉnh, url cơ sở",
+  "searchKwAddProvider": "thêm mô hình, nhà cung cấp mới, mô hình Tùy chỉnh, url cơ sở",
   "searchKwSubagentDepth": "độ sâu, cấp độ",
   "searchKwParallelCalls": "các cuộc gọi song song, đồng thời",
   "searchKwCommandTimeout": "hết thời gian, giới hạn thời gian",
@@ -134,5 +134,5 @@
   "searchNeedsSlimShown": "Đặt ở chế độ Đơn giản",
   "searchKwSlimMode": "đơn giản,đơn giản hóa,ẩn,sắp xếp,quá nhiều tính năng,cồng kềnh,bạn đồng hành,phòng,quán rượu,thú cưng,đảo cá voi,cộng đồng,diễn đàn",
   "searchKwAgents": "đại lý,Claude,Codex,Anti Gravity,agy,tác nhân bên ngoài,đăng nhập đại lý,chế độ cấp phép",
-  "searchKwAgentChannels": "kênh tùy chỉnh, kênh của bên thứ ba, chuyển tiếp, công cụ tổng hợp, khóa API, đăng nhập chính thức, OAuth, cổng cục bộ, chuyển kênh"
+  "searchKwAgentChannels": "kênh Tùy chỉnh, kênh của bên thứ ba, chuyển tiếp, công cụ tổng hợp, khóa API, đăng nhập chính thức, OAuth, cổng cục bộ, chuyển kênh"
 }

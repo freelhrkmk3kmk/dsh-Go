@@ -1,7 +1,7 @@
 {
   "visitCalendarTitle": "Những ngày bạn ghé qua",
   "visitStreakLabel": "liên tiếp",
-  "visitDaysUnit": "{count, plural, =1{day} other{days}}",
+  "visitDaysUnit": "{count, plural, =1{ngày} other{ngày}}",
   "@visitDaysUnit": {
     "placeholders": {
       "count": {
@@ -28,7 +28,7 @@
   "visitMilestone30": "Ba mươi ngày - một tháng bong bóng",
   "visitMilestone100": "Một trăm ngày - một phần biển này là của bạn",
   "visitMilestone365": "Cả một năm - cảm ơn bạn vì mỗi ngày",
-  "visitTopLine": "{count, plural, =1{{count} day here} other{{count} days here}}",
+  "visitTopLine": "{count, plural, =1{{count} ngày ở đây} other{{count} ngày ở đây}}",
   "@visitTopLine": {
     "placeholders": {
       "count": {
@@ -46,7 +46,7 @@
     }
   },
   "talkHeatPastYear": "Cuộc trò chuyện trong năm qua",
-  "talkHeatTurnsUnit": "{count, plural, =1{turn} other{turns}}",
+  "talkHeatTurnsUnit": "{count, plural, =1{xoay} other{lần lượt}}",
   "@talkHeatTurnsUnit": {
     "placeholders": {
       "count": {
@@ -56,7 +56,7 @@
   },
   "talkHeatLess": "Ít hơn",
   "talkHeatMore": "Thêm",
-  "talkHeatBest": "{count, plural, =1{Most in a day: 1 turn} other{Most in a day: {count} turns}}",
+  "talkHeatBest": "{count, plural, =1{Nhiều nhất trong ngày: 1 lượt} other{Nhiều nhất trong một ngày: {count} lượt}}",
   "@talkHeatBest": {
     "placeholders": {
       "count": {

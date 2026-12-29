@@ -348,7 +348,7 @@
     }
   },
   "roomLatest": "Mới nhất",
-  "roomMadeCount": "{count, plural, =1{1 file} other{{count} files}}",
+  "roomMadeCount": "{count, plural, =1{1 tập tin} other{{count} tập tin}}",
   "roomMade": "Kết quả",
   "roomMadeGone": "Tệp đã biến mất hoặc quá lớn để hiển thị ở đây",
   "roomMadeNoPreview": "Loại tập tin này không thể được hiển thị ở đây",
@@ -473,7 +473,7 @@
   "hiveMsgFinalReviewBody": "Tất cả các nhiệm vụ được thực hiện. Kiểm tra xem toàn bộ có khớp với nhau không và tóm tắt kết quả.",
   "hiveMsgNotice": "tin nhắn tổ ong",
   "hiveMsgEmptyReply": "Làm xong không nói gì",
-  "hiveMsgContextTasks": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "hiveMsgContextTasks": "{count, plural, =1{1 nhiệm vụ} other{{count} nhiệm vụ}}",
   "@hiveMsgContextTasks": {
     "placeholders": {
       "count": {
@@ -481,7 +481,7 @@
       }
     }
   },
-  "hiveMsgContextNews": "{count, plural, =1{1 update} other{{count} updates}}",
+  "hiveMsgContextNews": "{count, plural, =1{1 bản cập nhật} other{{count} cập nhật}}",
   "@hiveMsgContextNews": {
     "placeholders": {
       "count": {
@@ -591,7 +591,7 @@
   "roomMemberNameHint": "Để trống cho tên ô tô",
   "roomMemberNameInvalidAt": "Tên không được chứa @",
   "roomMemberModelCustomHint": "Để trống theo mặc định hoặc nhập ID mẫu",
-  "roomMemberModelCustom": "ID mẫu tùy chỉnh",
+  "roomMemberModelCustom": "ID mẫu Tùy chỉnh",
   "roomMemberCwdFollowRoom": "Theo dõi thư mục phòng",
   "roomMemberCwdBrowse": "Duyệt qua",
   "roomMemberCwdPathHint": "Để trống cho thư mục phòng hoặc nhập đường dẫn",

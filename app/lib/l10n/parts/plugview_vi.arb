@@ -39,7 +39,7 @@
       }
     }
   },
-  "plugViewArgsLimit": "Action args exceed {limit, plural, =1{1 byte} other{{limit} bytes}}; ignored",
+  "plugViewArgsLimit": "Đối số hành động vượt quá {giới hạn, số nhiều, =1{1 byte} other{{limit} byte}}; bỏ qua",
   "@plugViewArgsLimit": {
     "placeholders": {
       "limit": {
@@ -72,7 +72,7 @@
     }
   },
   "plugViewBadMax": "max phải là một số trên 0; sử dụng 100",
-  "plugViewColumnLimit": "{first, plural, =1{1 column} other{{first} columns}}, exceeding the limit of {second}",
+  "plugViewColumnLimit": "{first, plural, =1{1 cột} other{{first} cột}}, exceeding the limit of {second}",
   "@plugViewColumnLimit": {
     "placeholders": {
       "first": {

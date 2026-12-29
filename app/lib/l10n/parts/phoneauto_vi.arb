@@ -27,7 +27,7 @@
   "phoneUnlockBanks": "Ứng dụng ngân hàng và thanh toán",
   "phoneUnlockBanksHint": "Thay đổi trong quy tắc ứng dụng",
   "phoneUnlockNone": "không bật",
-  "phoneUnlockCount": "{count, plural, =1{1 on} other{{count} on}}",
+  "phoneUnlockCount": "{count, plural, =1{1 trên} other{{count} bật}}",
   "@phoneUnlockCount": {
     "placeholders": {
       "count": {

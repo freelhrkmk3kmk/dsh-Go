@@ -1,7 +1,7 @@
 {
   "chatBackgroundTaskNotice": "Thông báo tác vụ nền",
   "chatBackgroundTaskMessage": "Thông báo tác vụ nền",
-  "chatHeaderJobs": "{count, plural, =1{1 background job} other{{count} background jobs}}",
+  "chatHeaderJobs": "{count, plural, =1{1 công việc nền} other{{count} công việc nền}}",
   "chatDeclineQuestion": "Bỏ qua",
   "chatChats": "Trò chuyện",
   "chatViewChatDetails": "Xem chi tiết trò chuyện",
@@ -25,10 +25,10 @@
   "chatRegenerateQueueUnknown": "Không thể kiểm tra cuộc trò chuyện mới để tìm các tin nhắn được xếp hàng đợi được chuyển tiếp, vì vậy lời nhắc của bạn sẽ quay lại hộp để gửi khi sẵn sàng",
   "chatOpenedInNewChatReattach": "Gửi lưu một phiên bản mới. Thêm tệp đính kèm một lần nữa.",
   "chatOpenedInNewChat": "Chỉnh sửa. Gửi để lưu phiên bản mới.",
-  "chatForkQueuedLeft": "{left, plural, =1{{message} (1 queued message stayed behind)} other{{message} ({left} queued messages stayed behind)}}",
+  "chatForkQueuedLeft": "{left, plural, =1{{message} (1 tin nhắn được xếp hàng đợi bị bỏ lại)} other{{message} ({left} tin nhắn được xếp hàng đợi ở lại)}}",
   "chatReturnToOriginal": "Quay lại cuộc trò chuyện ban đầu",
-  "chatWaitingCount": "{count, plural, =1{1 item needs approval} other{{count} items need approval}}",
-  "chatWaitingBackToBottom": "{count, plural, =1{1 item needs approval, back to bottom} other{{count} items need approval, back to bottom}}",
+  "chatWaitingCount": "{count, plural, =1{1 mục cần phê duyệt} other{{count} mục cần phê duyệt}}",
+  "chatWaitingBackToBottom": "{count, plural, =1{1 mục cần phê duyệt, quay lại cuối} other{{count} mục cần được phê duyệt, quay lại cuối trang}}",
   "chatBackToBottom": "Quay lại phía dưới",
   "chatCreateFailed": "Không thể tạo cuộc trò chuyện",
   "chatPresetFallback": "Giá trị đặt trước “{missing}” không được tải nên cuộc trò chuyện này bắt đầu bằng “{used}”",
@@ -69,7 +69,7 @@
   },
   "chatWithdrawnEditable": "Hoàn tác. Chỉnh sửa và gửi lại.",
   "chatWithdrawn": "Hoàn tác",
-  "chatAttachmentLimit": "{count, plural, =1{Up to 1 attachment per message} other{Up to {count} attachments per message}}",
+  "chatAttachmentLimit": "{count, plural, =1{Tối đa 1 tệp đính kèm cho mỗi tin nhắn} other{Tối đa {count} tệp đính kèm cho mỗi tin nhắn}}",
   "chatAttachmentPermission": "Cần có quyền - kích hoạt nó trong cài đặt hệ thống.",
   "chatOpenAttachmentFailed": "Không thể mở tệp đính kèm",
   "chatReadFailed": "Không thể đọc",
@@ -114,7 +114,7 @@
   "chatTodoSemantics": "Việc cần làm {count}, {label}",
   "chatCollapseTodos": "Thu gọn danh sách",
   "chatExpandTodos": "Mở rộng danh sách",
-  "chatDockFolded": "{count, plural, =1{1 status bar stacked} other{{count} status bars stacked}}",
+  "chatDockFolded": "{count, plural, =1{1 thanh trạng thái xếp chồng lên nhau} other{{count} thanh trạng thái xếp chồng lên nhau}}",
   "@chatDockFolded": {
     "placeholders": {
       "count": {
@@ -138,11 +138,11 @@
   "chatQuote": "Trích dẫn",
   "chatOpenFolder": "Mở thư mục",
   "chatJustNow": "Vừa rồi",
-  "chatMentionAgeMinutes": "{count, plural, =1{1 min} other{{count} min}}",
-  "chatMentionAgeHours": "{count, plural, =1{1 h} other{{count} h}}",
-  "chatMentionAgeDays": "{count, plural, =1{1 day} other{{count} days}}",
-  "chatMentionAgeMonths": "{count, plural, =1{1 month} other{{count} months}}",
-  "chatMentionAgeYears": "{count, plural, =1{1 year} other{{count} years}}",
+  "chatMentionAgeMinutes": "{count, plural, =1{1 phút} other{{count} phút}}",
+  "chatMentionAgeHours": "{count, plural, =1{1 giờ} other{{count} giờ}}",
+  "chatMentionAgeDays": "{count, plural, =1{1 ngày} other{{count} ngày}}",
+  "chatMentionAgeMonths": "{count, plural, =1{1 tháng} other{{count} tháng}}",
+  "chatMentionAgeYears": "{count, plural, =1{1 năm} other{{count} năm}}",
   "chatMermaidChart": "Biểu đồ nàng tiên cá",
   "chatPreview": "Xem trước",
   "chatUnwrapLines": "Bỏ ngắt dòng",
@@ -181,8 +181,8 @@
   "chatTranscribing": "Phiên âm",
   "chatCancelVoiceInput": "Hủy nhập bằng giọng nói",
   "chatViewTurnTrace": "Xem quỹ đạo rẽ",
-  "chatTokensPerSecond": "{count, plural, =1{About 1 token/s} other{About {count} tokens/s}}",
-  "chatNoTokensStreaming": "No text streaming",
+  "chatTokensPerSecond": "{count, plural, =1{Khoảng 1 mã thông báo/giây} other{Khoảng {count} token/giây}}",
+  "chatNoTokensStreaming": "Không có văn bản truyền phát",
   "chatCurrentStep": "Bước này {step}",
   "chatTodoProgress": "Tiến độ việc cần làm {done}/{total}",
   "chatProgress": "Tiến độ {done}/{total}",
@@ -200,15 +200,15 @@
   "chatAllowForChat": "Cho phép trò chuyện",
   "chatSaveToDownloads": "Lưu vào phần tải xuống",
   "chatCopyPath": "Sao chép đường dẫn",
-  "chatOpenInDefaultApp": "Open in default app",
+  "chatOpenInDefaultApp": "Mở trong ứng dụng mặc định",
   "chatDownloadsFolderHint": "Thư mục Tải xuống/DSH-Go",
   "chatSavedToDownloadsPath": "Đã lưu vào Tải xuống/{path}",
   "chatSavedToPath": "Đã lưu vào {path}",
-  "chatDeliveredFiles": "{count, plural, =1{Delivered 1 file} other{Delivered {count} files}}",
-  "chatGeneratedFiles": "{count, plural, =1{Generated 1 file} other{Generated {count} files}}",
-  "chatAllFiles": "{count, plural, =1{1 file in total} other{All {count} files}}",
+  "chatDeliveredFiles": "{count, plural, =1{Đã gửi 1 tập tin} other{Đã gửi tệp {count}}}",
+  "chatGeneratedFiles": "{count, plural, =1{Đã tạo 1 tập tin} other{Đã tạo tệp {count}}}",
+  "chatAllFiles": "{count, plural, =1{Tổng cộng 1 tập tin} other{Tất cả các tệp {count}}}",
   "chatCollapseFileList": "Thu gọn danh sách tập tin",
-  "chatExpandAllFiles": "{count, plural, =1{Expand 1 file} other{Expand all {count} files}}",
+  "chatExpandAllFiles": "{count, plural, =1{Mở rộng 1 tệp} other{Mở rộng tất cả các tệp {count}}}",
   "chatDownloading": "Đang tải xuống…",
   "chatDownloadingPercent": "Đang tải xuống… {percent}%",
   "chatOpening": "Khai mạc…",
@@ -225,14 +225,14 @@
   "chatRemoveAttachment": "Xóa “{name}”",
   "chatAutoApproveCommands": "Cho phép lệnh tự động",
   "chatAutoApproving": "Tự động phê duyệt",
-  "chatViewMoreChanges": "{count, plural, =1{View changes, 1 more file} other{View changes, {count} more files}}",
+  "chatViewMoreChanges": "{count, plural, =1{Xem các thay đổi, thêm 1 tập tin} other{Xem các thay đổi, {count} các tệp khác}}",
   "chatViewChanges": "Xem các thay đổi",
-  "chatChangedFiles": "{count, plural, =1{Changed 1 file} other{Changed {count} files}}",
-  "chatMoreFiles": "{count, plural, =1{1 more file} other{{count} more files}}",
+  "chatChangedFiles": "{count, plural, =1{Đã thay đổi 1 tập tin} other{Đã thay đổi tệp {count}}}",
+  "chatMoreFiles": "{count, plural, =1{1 tập tin nữa} other{{count} thêm tệp}}",
   "chatFileChangeSemantics": "{path}, {added, plural, =1{1 line added} other{{added} lines added}}, {removed, plural, =1{1 line deleted} other{{removed} lines deleted}}",
   "chatNewFileSuffix": "Mới",
   "chatPathCopied": "Đã sao chép đường dẫn",
-  "chatCommandCompacted": "{count, plural, =1{Compacted 1 history item (~{tokens} tokens)} other{Compacted {count} history items (~{tokens} tokens)}}",
+  "chatCommandCompacted": "{count, plural, =1{Đã nén 1 mục lịch sử (~{tokens} mã thông báo)} other{Đã nén các mục lịch sử {count} (~{tokens} mã thông báo)}}",
   "chatCommandPermissionChanged": "Đã chuyển sang {name}",
   "chatCommandCurrentPermission": "Quyền hiện tại: {name}",
   "chatCommandUnknownPermission": "Không có quyền đặt trước như vậy",
@@ -293,7 +293,7 @@
   "chatSaveToPhotos": "Lưu vào Ảnh",
   "chatCopyAll": "Sao chép tất cả",
   "chatRequestRetrying": "Yêu cầu không thành công, đang thử lại",
-  "chatRequestRetryAttempt": "{count, plural, =1{Request failed, retrying (attempt 1)} other{Request failed, retrying (attempt {count})}}",
+  "chatRequestRetryAttempt": "{count, plural, =1{Yêu cầu không thành công, đang thử lại (lần thử 1)} other{Yêu cầu không thành công, đang thử lại (cố gắng {count})}}",
   "chatRequestRetryLimit": "Yêu cầu không thành công, đang thử lại ({count}/{max})",
   "chatSubscriptionExpired": "{name} đăng nhập đã hết hạn",
   "chatProviderKeyMissing": "Không có khóa API nào được đặt cho nhà cung cấp này",
@@ -301,11 +301,11 @@
   "chatStillOnApiKeyChannel": "Cuộc trò chuyện này vẫn chạy trên kênh khóa API",
   "chatUseDeepSeekAccount": "Sử dụng tài khoản DeepSeek",
   "chatMovedToDeepSeekAccount": "Không có khóa API; đã chuyển sang tài khoản DeepSeek của bạn",
-  "chatOutputLimitReached": "Output limit reached",
+  "chatOutputLimitReached": "Đã đạt đến giới hạn đầu ra",
   "chatTurnBlocked": "Lối rẽ này đã bị chặn",
   "chatTurnEngineRestarted": "Lượt này bị gián đoạn hoặc vẫn đang chạy trong quá trình động cơ khác",
   "chatSignInAgain": "Đăng nhập lại",
-  "chatQuestionsTitle": "{count, plural, =1{1 question for you} other{{count} questions for you}}",
+  "chatQuestionsTitle": "{count, plural, =1{1 câu hỏi dành cho bạn} other{{count} câu hỏi dành cho bạn}}",
   "chatOneQuestion": "Một câu hỏi dành cho bạn",
   "chatMultipleChoices": "Chọn bất kỳ",
   "chatCustomAnswer": "Câu trả lời khác",
@@ -320,7 +320,7 @@
   "chatViewOriginal": "Xem bản gốc",
   "chatViewTranslation": "Xem bản dịch",
   "chatTranslating": "Dịch thuật",
-  "chatToolFailures": "{count, plural, =1{{label}, 1 failed} other{{label}, {count} failed}}",
+  "chatToolFailures": "{count, plural, =1{{label}, 1 thất bại} other{{label}, {count} thất bại}}",
   "chatToolNeedsApproval": "Cần có sự phê duyệt để chạy",
   "chatCommand": "Lệnh",
   "chatToolLineRange": "· Dòng {first}⁠–⁠{last}",
@@ -335,9 +335,9 @@
   "chatToolDeclined": "Cuộc gọi công cụ này đã bị từ chối",
   "chatToolRunning": "Đang chạy…",
   "chatNoDetails": "Chưa có thông tin chi tiết",
-  "chatOutputHiddenLines": "{count, plural, =1{1 line hidden} other{{shown} lines hidden}}",
+  "chatOutputHiddenLines": "{count, plural, =1{ẩn 1 dòng} other{{shown} dòng ẩn}}",
   "chatOutputHiddenChars": "{count} ký tự bị ẩn",
-  "chatOutputSummary": "{count, plural, =1{1 line} other{{lines} lines}} · {chars} characters",
+  "chatOutputSummary": "{count, plural, =1{1 dòng} other{{lines} dòng}} · {chars} characters",
   "chatOutputViewAll": "Xem tất cả",
   "chatOutputCopyAll": "Sao chép tất cả",
   "chatOutputCopied": "Sao chép toàn văn",
@@ -357,11 +357,11 @@
   "chatErrModelUnsupported": "Mẫu này không có sẵn",
   "chatSwitchModel": "Chuyển đổi mô hình",
   "chatErrTurn": "Đã xảy ra lỗi ở lượt này",
-  "chatTurnSteps": "{count, plural, =1{1 step} other{{count} steps}}",
+  "chatTurnSteps": "{count, plural, =1{1 bước} other{{count} bước}}",
   "chatTurnFootnoteSemantics": "Lần rẽ này: {summary}, xem quỹ đạo rẽ",
-  "chatTurnToolCalls": "{count, plural, =1{1 tool call} other{{count} tool calls}}",
-  "chatTurnMessages": "{count, plural, =1{1 message} other{{count} messages}}",
-  "chatTurnThoughts": "{count, plural, =1{1 thinking block} other{{count} thinking blocks}}",
+  "chatTurnToolCalls": "{count, plural, =1{1 cuộc gọi công cụ} other{{count} lệnh gọi công cụ}}",
+  "chatTurnMessages": "{count, plural, =1{1 tin nhắn} other{{count} tin nhắn}}",
+  "chatTurnThoughts": "{count, plural, =1{1 khối suy nghĩ} other{{count} khối suy nghĩ}}",
   "chatMe": "tôi",
   "chatGoalSemantics": "Mục tiêu, {objective}",
   "chatGoalStateSemantics": "Mục tiêu, {objective}, {state}",
@@ -382,7 +382,7 @@
   },
   "chatTimelineTasks": "Nhiệm vụ",
   "chatTimelineReports": "Báo cáo",
-  "chatTimelineEmpty": "No task tree yet",
+  "chatTimelineEmpty": "Chưa có cây nhiệm vụ",
   "chatTimelineBlockedBy": "Bị chặn: {reason}",
   "@chatTimelineBlockedBy": {
     "placeholders": {
@@ -405,7 +405,7 @@
       }
     }
   },
-  "chatTimelineReportHours": "{hours, plural, =1{1 hour} other{{hours} hours}}",
+  "chatTimelineReportHours": "{hours, plural, =1{1 giờ} other{{hours} giờ}}",
   "@chatTimelineReportHours": {
     "placeholders": {
       "hours": {
@@ -430,7 +430,7 @@
       }
     }
   },
-  "chatTimelineTaskCount": "{count, plural, =1{1 task} other{{count} tasks}}",
+  "chatTimelineTaskCount": "{count, plural, =1{1 nhiệm vụ} other{{count} nhiệm vụ}}",
   "@chatTimelineTaskCount": {
     "placeholders": {
       "count": {
@@ -486,7 +486,7 @@
   "chatTimelineChronicleMilestones": "Cập nhật nhiệm vụ",
   "chatTimelineChronicleDiscussions": "Thảo luận",
   "chatTimelineChronicleEmpty": "Chưa có gì ở đây",
-  "chatTimelineCalls": "{count, plural, =1{1 call} other{{count} calls}}",
+  "chatTimelineCalls": "{count, plural, =1{1 cuộc gọi} other{{count} cuộc gọi}}",
   "@chatTimelineCalls": {
     "placeholders": {
       "count": {
@@ -494,7 +494,7 @@
       }
     }
   },
-  "chatTimelineMoved": "{count, plural, =1{1 task moved} other{{count} tasks moved}}",
+  "chatTimelineMoved": "{count, plural, =1{1 nhiệm vụ đã được chuyển} other{{count} nhiệm vụ đã được chuyển}}",
   "@chatTimelineMoved": {
     "placeholders": {
       "count": {
@@ -599,7 +599,7 @@
       }
     }
   },
-  "chatTimelineSpanDaysOnly": "{days, plural, =1{1 day} other{{days} days}}",
+  "chatTimelineSpanDaysOnly": "{days, plural, =1{1 ngày} other{{days} ngày}}",
   "@chatTimelineSpanDaysOnly": {
     "placeholders": {
       "days": {

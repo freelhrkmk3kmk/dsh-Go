@@ -156,7 +156,7 @@
     }
   },
   "porchNeighborBlock": "Hủy ghép nối và chặn",
-  "porchVisitTitle": "Pack a little bag",
+  "porchVisitTitle": "Đóng gói một chiếc túi nhỏ",
   "porchVisitTo": "Đến gặp {fish} tại {owner}'s",
   "@porchVisitTo": {
     "placeholders": {
@@ -235,15 +235,15 @@
   "porchPairIncoming": "Mã ghép nối đã đến",
   "porchPairIncomingBody": "Sau khi ghép nối, những người bạn đồng hành của bạn có thể đến thăm nhau và gửi bưu thiếp.",
   "porchPairNeedsCardFirst": "Đầu tiên hãy làm cho cô ấy một thẻ trang phục ở hiên phòng đồng hành, sau đó mở lại liên kết này.",
-  "porchSettings": "Pace & privacy",
+  "porchSettings": "Tốc độ và quyền riêng tư",
   "porchPace": "Tốc độ truy cập",
   "porchPaceAuto": "Cô ấy có thường xuyên đi ra ngoài một mình không?",
   "porchPaceManual": "Chỉ khi tôi gửi cô ấy",
   "porchPaceDaily": "Mỗi ngày",
   "porchPaceEvery3": "Cứ 3 ngày một lần",
   "porchPaceWeekly": "Hàng tuần",
-  "porchPaceCustom": "tùy chỉnh",
-  "porchPaceEveryDays": "{days, plural, one{Every day} other{Every {days} days}}",
+  "porchPaceCustom": "Tùy chỉnh",
+  "porchPaceEveryDays": "{days, plural, one{Mỗi ngày} other{Cứ {days} ngày}}",
   "@porchPaceEveryDays": {
     "placeholders": {
       "days": {
@@ -253,7 +253,7 @@
   },
   "porchPaceCap": "Hầu hết các chuyến thăm một người hàng xóm mỗi ngày",
   "porchPaceCapNone": "Không giới hạn",
-  "porchPaceCapTimes": "{count, plural, one{Once} other{{count} times}}",
+  "porchPaceCapTimes": "{count, plural, one{Một lần} other{{count} lần}}",
   "@porchPaceCapTimes": {
     "placeholders": {
       "count": {

@@ -14,7 +14,7 @@
   "systemActionsOnScreenTitle": "Chỉ hoạt động với DSH Go trên màn hình",
   "systemActionsOnScreenBody": "Hệ thống chặn các ứng dụng nền chạy những ứng dụng này. Sau khi mở một ứng dụng khác, AI sẽ tạm dừng cho đến khi bạn quay lại DSH Go.",
   "systemActionsCanTitle": "Nó có thể làm gì",
-  "systemActionsCanOpen": "Open an app or link",
+  "systemActionsCanOpen": "Mở một ứng dụng hoặc liên kết",
   "systemActionsCanOpenHint": "Ứng dụng theo tên gói, không theo tên hiển thị",
   "systemActionsCanPages": "Lịch, quay số, chia sẻ, điều hướng",
   "systemActionsCanPagesHint": "Mở trang hệ thống; bước cuối cùng là của bạn",

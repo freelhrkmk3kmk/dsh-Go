@@ -14,7 +14,7 @@
   "desktopStarting": "Bắt đầu",
   "desktopFailed": "Không chạy",
   "desktopFailedText": "Máy chủ trên máy tính này không khởi động",
-  "desktopDevicesOnline": "{count, plural, =1{1 device online} other{{count} devices online}}",
+  "desktopDevicesOnline": "{count, plural, =1{1 thiết bị trực tuyến} other{{count} thiết bị trực tuyến}}",
   "@desktopDevicesOnline": {
     "placeholders": {
       "count": {
@@ -102,7 +102,7 @@
   "desktopPhoneTitle": "Kết nối điện thoại của bạn",
   "desktopReadyTitle": "Đã hoàn tất",
   "desktopReadyText": "Kết nối điện thoại sau trong Thiết bị",
-  "desktopReadyAgents": "{count, plural, =1{1 agent ready} other{{count} agents ready}}",
+  "desktopReadyAgents": "{count, plural, =1{1 đại lý đã sẵn sàng} other{{count} đại lý đã sẵn sàng}}",
   "@desktopReadyAgents": {
     "placeholders": {
       "count": {
@@ -149,7 +149,7 @@
   "desktopSoundsSection": "Âm thanh",
   "desktopKeyPasteAttachment": "Dán hình ảnh hoặc tập tin",
   "desktopDropTitle": "Thả để đính kèm",
-  "desktopDropTitleCount": "{count, plural, =1{Drop to attach 1 file} other{Drop to attach {count} files}}",
+  "desktopDropTitleCount": "{count, plural, =1{Thả để đính kèm 1 file} other{Thả để đính kèm tập tin {count}}}",
   "@desktopDropTitleCount": {
     "placeholders": {
       "count": {

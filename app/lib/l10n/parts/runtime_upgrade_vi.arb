@@ -2,6 +2,6 @@
   "phoneRuntimeUpgradeBase": "Đã tạm dừng cập nhật: công cụ mới có thể không phù hợp với môi trường Linux của bạn. Mọi thứ bạn đã cài đặt vẫn nguyên vẹn.\n\nTạo bản sao lưu đầy đủ và liên hệ với nhà bảo trì để di chuyển—không đặt lại hoặc gỡ cài đặt ứng dụng.",
   "phoneRuntimeUpgradeManifest": "Không thể xác minh tệp kê khai cập nhật thời gian chạy. Cập nhật bị tạm dừng và môi trường của bạn vẫn nguyên vẹn. Kiểm tra APK và liên hệ với nhà bảo trì—không đặt lại.",
   "phoneRuntimeUpgradeInterrupted": "Quá trình nâng cấp thời gian chạy bị gián đoạn; dữ liệu và tập tin khôi phục của bạn được an toàn. Hãy thử cài đặt lại—nếu vẫn không thành công, hãy xuất chẩn đoán cho người bảo trì mà không cần đặt lại hoặc xóa các thư mục khôi phục.",
-  "phoneRuntimeUpgradeSymlink": "Cập nhật bị tạm dừng vì đường dẫn hệ thống sử dụng liên kết tượng trưng tùy chỉnh. Môi trường của bạn vẫn nguyên vẹn—sao lưu và liên hệ với nhà bảo trì.",
+  "phoneRuntimeUpgradeSymlink": "Cập nhật bị tạm dừng vì đường dẫn hệ thống sử dụng liên kết tượng trưng Tùy chỉnh. Môi trường của bạn vẫn nguyên vẹn—sao lưu và liên hệ với nhà bảo trì.",
   "phoneRuntimeUpgradeRunning": "Công cụ hoặc các tiến trình còn sót lại vẫn đang dừng, do đó bản cập nhật chưa bắt đầu. Dừng động cơ cục bộ, đợi dọn dẹp và thử lại—không cần thiết lập lại."
 }

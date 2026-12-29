@@ -10,7 +10,7 @@
   "workshopMineConsentTitle": "Một bước nữa",
   "workshopMineConsentMessage": "Hội thảo sẽ kiểm tra bạn là ai bằng thông tin đăng nhập GitHub của bạn. Đồng ý với điều đó để xem bài nộp của bạn.",
   "workshopMineConsentAction": "Xem chi tiết",
-  "workshopMineEmptyTitle": "No submissions yet",
+  "workshopMineEmptyTitle": "Chưa có bài nộp nào",
   "workshopMineEmptyMessage": "Làm thú cưng hay bạn đồng hành? Gửi nó cho người khác sử dụng.",
   "workshopMineEmptyFiltered": "Không có gì với trạng thái này",
   "workshopMineLoadFailed": "Không thể tải bài nộp của bạn",

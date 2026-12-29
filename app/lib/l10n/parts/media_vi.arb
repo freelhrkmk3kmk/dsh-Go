@@ -21,10 +21,10 @@
   "mediaCopyPrompt": "Sao chép lời nhắc",
   "mediaFileGone": "Tập tin đã biến mất",
   "mediaKindImage": "Hình ảnh",
-  "mediaKindVideo": "Video",
+  "mediaKindVideo": "Băng hình",
   "mediaTitleImage": "Hình ảnh mới",
   "mediaTitleVideo": "Video mới",
-  "mediaOpenElsewhere": "Open in another app",
+  "mediaOpenElsewhere": "Mở trong ứng dụng khác",
   "mediaShowInFiles": "Hiển thị trong tập tin",
   "mediaGenerating": "Đang tạo",
   "mediaGeneratingProgress": "Đang tạo · {progress}",
@@ -48,7 +48,7 @@
       }
     }
   },
-  "mediaCount": "{count, plural, =1{1 image} other{{count} images}}",
+  "mediaCount": "{count, plural, =1{1 hình ảnh} other{{count} hình ảnh}}",
   "@mediaCount": {
     "placeholders": {
       "count": {
@@ -99,7 +99,7 @@
   "mediaRevise": "Sửa lại",
   "mediaUpscale": "cao cấp",
   "mediaMakeVideo": "Làm một video",
-  "mediaDetailModel": "người mẫu",
+  "mediaDetailModel": "mô hình",
   "mediaDetailSize": "Kích thước",
   "mediaDetailCost": "Chi phí",
   "mediaDetailProvenance": "Xuất xứ",
@@ -124,7 +124,7 @@
       }
     }
   },
-  "mediaParamModel": "người mẫu",
+  "mediaParamModel": "mô hình",
   "mediaParamAspect": "Khía cạnh",
   "mediaParamCount": "Số",
   "mediaParamQuality": "chất lượng",
@@ -217,7 +217,7 @@
   "mediaSettingsReuseKeyHint": "Hình ảnh và video từ một nhà cung cấp có thể chia sẻ một khóa API; không cần phải nhập lại.",
   "mediaSettingsReuseKeyNone": "Chưa có dịch vụ nào khác từ nhà cung cấp này.",
   "mediaSettingsReuseKeyShared": "Đã chia sẻ",
-  "mediaSettingsModels": "Người mẫu",
+  "mediaSettingsModels": "Mô hình",
   "mediaSettingsModelsEmpty": "Danh mục không có mô hình cho giao thức này",
   "mediaSettingsModelKeepOne": "Giữ ít nhất một mô hình",
   "mediaSettingsModelMissing": "Không có trong danh mục",

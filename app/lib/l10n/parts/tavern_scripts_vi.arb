@@ -3,7 +3,7 @@
   "tavernScriptsEmpty": "Chưa có tập lệnh toàn cầu nào",
   "tavernScriptsEmptyMessage": "Nhập tập lệnh JSON từ Trình trợ giúp Tavern; những cái được bật sẽ chạy trên toàn bộ khung vẽ.",
   "tavernScriptsImport": "Nhập tập lệnh",
-  "tavernScriptsImported": "{count, plural, =1{Added a script to the library} other{Added {count} scripts to the library}}",
+  "tavernScriptsImported": "{count, plural, =1{Đã thêm tập lệnh vào thư viện} other{Đã thêm tập lệnh {count} vào thư viện}}",
   "@tavernScriptsImported": {
     "placeholders": {
       "count": {
@@ -40,7 +40,7 @@
   "tavernScriptSourceGlobal": "Toàn cầu",
   "tavernScriptSourcePreset": "cài sẵn",
   "tavernScriptSourceCard": "Thẻ",
-  "tavernChatScriptsSkipped": "{count, plural, =1{A script didn't run} other{{count} scripts didn't run}}",
+  "tavernChatScriptsSkipped": "{count, plural, =1{Một tập lệnh không chạy} other{{count} tập lệnh không chạy}}",
   "@tavernChatScriptsSkipped": {
     "placeholders": {
       "count": {

@@ -116,7 +116,7 @@
   "accessStateVisited": "Đã ghé thăm",
   "accessStateUnknown": "thiết lập",
   "accessSummaryAllSet": "Đã hoàn tất",
-  "accessSummaryLeft": "{count, plural, =1{1 still off} other{{count} still off}}",
+  "accessSummaryLeft": "{count, plural, =1{1 vẫn tắt} other{{count} vẫn tắt}}",
   "@accessSummaryLeft": {
     "placeholders": {
       "count": {

@@ -3,7 +3,7 @@
   "channelOfficialTitle": "Đăng nhập chính thức (OAuth)",
   "channelOfficialHint": "Tài khoản hoặc đăng ký riêng của đại lý",
   "channelOfficialGroup": "Đăng nhập chính thức",
-  "channelCustomGroup": "Kênh tùy chỉnh và bên thứ ba",
+  "channelCustomGroup": "Kênh Tùy chỉnh và bên thứ ba",
   "channelOauthSignedIn": "Đã đăng nhập",
   "channelOauthMissing": "Chưa đăng nhập",
   "channelOauthUnknown": "Không xác định",
@@ -56,7 +56,7 @@
   },
   "channelGateway": "Cổng địa phương",
   "channelGatewayOff": "Không chạy · bắt đầu khi tổng đài viên sử dụng kênh cổng",
-  "channelGatewayRoutes": "{count, plural, =1{1 route} other{{count} routes}}",
+  "channelGatewayRoutes": "{count, plural, =1{1 tuyến đường} other{{count} tuyến đường}}",
   "@channelGatewayRoutes": {
     "placeholders": {
       "count": {
@@ -72,7 +72,7 @@
       }
     }
   },
-  "channelGatewayFailovers": "{count, plural, =1{1 failover} other{{count} failovers}}",
+  "channelGatewayFailovers": "{count, plural, =1{1 lần chuyển đổi dự phòng} other{{count} chuyển đổi dự phòng}}",
   "@channelGatewayFailovers": {
     "placeholders": {
       "count": {
@@ -80,7 +80,7 @@
       }
     }
   },
-  "channelGatewayRequests": "{count, plural, =1{1 request} other{{count} requests}}",
+  "channelGatewayRequests": "{count, plural, =1{1 yêu cầu} other{{count} yêu cầu}}",
   "@channelGatewayRequests": {
     "placeholders": {
       "count": {
@@ -148,8 +148,8 @@
     }
   },
   "channelSlashLabel": "Chuyển kênh",
-  "channelSlashHint": "Chuyển đổi giữa kênh đăng nhập chính thức và kênh tùy chỉnh",
-  "channelSignInRow": "Khóa kênh / API tùy chỉnh",
+  "channelSlashHint": "Chuyển đổi giữa kênh đăng nhập chính thức và kênh Tùy chỉnh",
+  "channelSignInRow": "Khóa kênh / API Tùy chỉnh",
   "channelSignInRowHint": "Rơle, bộ tổng hợp hoặc khóa riêng của bạn, có thể chuyển đổi bằng cách đăng nhập chính thức bất kỳ lúc nào",
   "channelPreset": "cài đặt trước",
   "channelPresetHint": "Một lần nhấn sẽ điền địa chỉ và kiểu máy; mọi thứ vẫn có thể chỉnh sửa được",
@@ -197,10 +197,10 @@
       }
     }
   },
-  "channelHeaders": "Tiêu đề tùy chỉnh",
+  "channelHeaders": "Tiêu đề Tùy chỉnh",
   "channelHeadersHint": "Gửi đến nhà cung cấp với mọi yêu cầu",
   "channelExtraEnv": "Môi trường bổ sung",
-  "channelExtraEnvHint": "Đã thêm khi tác nhân ACP hoặc CLI tùy chỉnh khởi động",
+  "channelExtraEnvHint": "Đã thêm khi tác nhân ACP hoặc CLI Tùy chỉnh khởi động",
   "channelPairAdd": "Thêm",
   "channelPairValue": "giá trị",
   "channelUsers": "Sử dụng cho các đại lý này",

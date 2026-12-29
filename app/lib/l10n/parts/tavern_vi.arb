@@ -42,7 +42,7 @@
   "tavernContinueLast": "Tiếp tục nơi bạn đã dừng lại",
   "tavernStartNew": "Cuộc trò chuyện mới từ lời chào này",
   "tavernChats": "Trò chuyện",
-  "tavernMessageCount": "{count, plural, =1{1 message} other{{count} messages}}",
+  "tavernMessageCount": "{count, plural, =1{1 tin nhắn} other{{count} tin nhắn}}",
   "@tavernMessageCount": {
     "placeholders": {
       "count": {
@@ -72,7 +72,7 @@
   "tavernKeyMissing": "Chưa có mô hình nào: thêm khóa DeepSeek hoặc kênh",
   "tavernKeyMissingAction": "thiết lập",
   "tavernErrorBadKey": "Khóa API bị từ chối; kiểm tra nó trong Cài đặt",
-  "tavernErrorBusy": "Người mẫu đang bận; thử lại sau giây lát",
+  "tavernErrorBusy": "Mô hình đang bận; thử lại sau giây lát",
   "tavernErrorNetwork": "Không thể kết nối; kiểm tra mạng và thử lại",
   "tavernErrorTooLong": "Cuộc trò chuyện dài hơn bối cảnh của mô hình",
   "tavernCutShort": "Đạt giới hạn trả lời. Nhấn vào Tiếp tục hoặc tăng giới hạn trong cài đặt trước của cuộc trò chuyện này.",
@@ -96,7 +96,7 @@
     }
   },
   "tavernSettings": "Cài đặt quán rượu",
-  "tavernSettingsModel": "người mẫu",
+  "tavernSettingsModel": "mô hình",
   "tavernModelFlash": "đèn flash",
   "tavernModelPro": "V4 Pro",
   "tavernThinking": "suy nghĩ",
@@ -107,7 +107,7 @@
   "tavernDeleteChat": "Xóa cuộc trò chuyện",
   "tavernDeleteChatTitle": "Xóa cuộc trò chuyện này?",
   "tavernDeleteChatMessage": "Nó không thể được mang trở lại.",
-  "tavernDeleteFromTitle": "{count, plural, =1{Delete this message?} other{Delete these {count} messages?}}",
+  "tavernDeleteFromTitle": "{count, plural, =1{Xóa tin nhắn này?} other{Xóa những tin nhắn {count} này?}}",
   "@tavernDeleteFromTitle": {
     "placeholders": {
       "count": {
@@ -341,7 +341,7 @@
   "tavernFieldSystemPrompt": "Lời nhắc hệ thống",
   "tavernFieldPostHistory": "Hướng dẫn hậu lịch sử",
   "tavernFieldNotesNote": "Dành cho người đọc thẻ; không được gửi đến mô hình.",
-  "tavernEditKeeps": "{count, plural, =1{1 extra item (lorebook, extensions…) can’t be edited here—kept intact on save; existing chats stay unchanged.} other{{count} extra items (lorebook, extensions…) can’t be edited here—kept intact on save; existing chats stay unchanged.}}",
+  "tavernEditKeeps": "{count, plural, =1{Không thể chỉnh sửa thêm 1 mục (sách truyền thuyết, phần mở rộng…) ở đây—được giữ nguyên khi lưu; các cuộc trò chuyện hiện tại không thay đổi.} other{{count} các mục bổ sung (sách truyền thuyết, phần mở rộng...) không thể chỉnh sửa ở đây—được giữ nguyên khi lưu; các cuộc trò chuyện hiện tại không thay đổi.}}",
   "@tavernEditKeeps": {
     "placeholders": {
       "count": {
@@ -450,7 +450,7 @@
   "tavernInspectCost": "Chi phí ước tính",
   "tavernInspectCostPeak": "Theo giá niêm yết của DeepSeek, giờ cao điểm",
   "tavernInspectCostOffPeak": "Theo giá niêm yết của DeepSeek, thấp điểm (một nửa giá)",
-  "tavernInspectSegments": "{count, plural, =1{1 part sent} other{{count} parts sent}}",
+  "tavernInspectSegments": "{count, plural, =1{1 phần đã gửi} other{{count} phần đã gửi}}",
   "@tavernInspectSegments": {
     "placeholders": {
       "count": {
@@ -459,7 +459,7 @@
     }
   },
   "tavernInspectSegmentsNote": "Theo thứ tự được gửi. Nhấn để xem toàn văn; nhấn và giữ để sao chép.",
-  "tavernInspectWorld": "{count, plural, =1{1 lorebook entry matched} other{{count} lorebook entries matched}}",
+  "tavernInspectWorld": "{count, plural, =1{1 mục truyền thuyết trùng khớp} other{{count} mục trong truyện truyền thuyết trùng khớp}}",
   "@tavernInspectWorld": {
     "placeholders": {
       "count": {
@@ -475,7 +475,7 @@
       }
     }
   },
-  "tavernInspectExcluded": "{count, plural, =1{1 part left out} other{{count} parts left out}}",
+  "tavernInspectExcluded": "{count, plural, =1{bị bỏ sót 1 phần} other{{count} phần bị bỏ sót}}",
   "@tavernInspectExcluded": {
     "placeholders": {
       "count": {
@@ -487,7 +487,7 @@
   "tavernExcludeTrigger": "Không dành cho kiểu rẽ này",
   "tavernExcludeHidden": "Ẩn khỏi mô hình",
   "tavernExcludeSystem": "Thông báo hệ thống",
-  "tavernExcludeHistoryBudget": "Over the context budget",
+  "tavernExcludeHistoryBudget": "Ngân sách theo bối cảnh",
   "tavernExcludeExampleBudget": "Ví dụ về vượt ngân sách",
   "tavernRoleSystem": "Hệ thống",
   "tavernRoleUser": "bạn",
@@ -501,7 +501,7 @@
   "tavernWriteForMe": "Viết nó cho tôi",
   "tavernHide": "Ẩn khỏi mô hình",
   "tavernUnhide": "Hiển thị cho mô hình",
-  "tavernHiddenFromModel": "Người mẫu không thể nhìn thấy điều này",
+  "tavernHiddenFromModel": "Mô hình không thể nhìn thấy điều này",
   "tavernTrySample": "Dùng thử thẻ mẫu",
   "tavernImportChats": "Nhập cuộc trò chuyện",
   "tavernImportChatsSubtitle": "Các tệp .jsonl SillyTavern, một hoặc một số",
@@ -514,7 +514,7 @@
       }
     }
   },
-  "tavernImportedChats": "{count, plural, =1{Imported 1 chat} other{Imported {count} chats}}",
+  "tavernImportedChats": "{count, plural, =1{Đã nhập 1 cuộc trò chuyện} other{Đã nhập {count} cuộc trò chuyện}}",
   "@tavernImportedChats": {
     "placeholders": {
       "count": {
@@ -527,7 +527,7 @@
   "tavernExportChatFailed": "Không thể xuất cuộc trò chuyện này",
   "tavernLorebook": "Sách truyền thuyết",
   "tavernLorebookSubtitle": "Các mục riêng của thẻ",
-  "tavernLorebookEntries": "{count, plural, =1{1 entry} other{{count} entries}}",
+  "tavernLorebookEntries": "{count, plural, =1{1 mục} other{{count} mục}}",
   "@tavernLorebookEntries": {
     "placeholders": {
       "count": {
@@ -568,7 +568,7 @@
   "tavernQuickRepliesNote": "Hiển thị phía trên phần nhập: nhấn để gửi, nhấn và giữ để chỉnh sửa trước khi gửi.",
   "tavernQuickReplyAdd": "Thêm một",
   "tavernQuickReplyHint": "ví dụ: *nhìn xung quanh tìm người khác*",
-  "tavernQuickReplyCount": "{count, plural, =1{1 line} other{{count} lines}}",
+  "tavernQuickReplyCount": "{count, plural, =1{1 dòng} other{{count} dòng}}",
   "@tavernQuickReplyCount": {
     "placeholders": {
       "count": {
@@ -591,7 +591,7 @@
   "tavernDiceRoll": "cuộn",
   "tavernDiceAgain": "Cuộn lại",
   "tavernDiceUse": "Đặt nó vào hộp",
-  "tavernDiceLine": "🎲 {notation} rolled {total}{working}",
+  "tavernDiceLine": "🎲 {notation} đã cuộn {total}{working}",
   "@tavernDiceLine": {
     "placeholders": {
       "notation": {
@@ -636,7 +636,7 @@
     }
   },
   "tavernStorybookWhole": "Toàn bộ câu chuyện",
-  "tavernStorybookWholeNote": "{count, plural, =1{1 line} other{{count} lines}}; hidden messages are left out.",
+  "tavernStorybookWholeNote": "{count, plural, =1{1 dòng} other{{count} dòng}}; hidden messages are left out.",
   "@tavernStorybookWholeNote": {
     "placeholders": {
       "count": {
@@ -648,7 +648,7 @@
   "tavernStorybookText": "Văn bản thuần túy (TXT)",
   "tavernStorybookImage": "Hình ảnh dài",
   "tavernStorybookLatest": "mới nhất",
-  "tavernStorybookLines": "{count, plural, =1{1 line} other{{count} lines}}",
+  "tavernStorybookLines": "{count, plural, =1{1 dòng} other{{count} dòng}}",
   "@tavernStorybookLines": {
     "placeholders": {
       "count": {
@@ -658,7 +658,7 @@
   },
   "tavernStorybookSave": "Lưu vào ảnh",
   "tavernStorybookShare": "Chia sẻ hình ảnh",
-  "tavernStorybookEarlier": "{count, plural, =1{1 earlier line is} other{{count} earlier lines are}} left out of the image; export the e-book for all of it.",
+  "tavernStorybookEarlier": "{count, plural, =1{1 dòng trước đó là} other{{count} dòng trước đó là}} left out of the image; export the e-book for all of it.",
   "@tavernStorybookEarlier": {
     "placeholders": {
       "count": {
@@ -746,9 +746,9 @@
   "tavernStageStateNote": "Khi một lá bài xác định trạng thái của nó, các mối quan hệ, con số và vật dụng sẽ hiển thị ở đây.",
   "tavernStageDirectorEmpty": "Chưa có đạo diễn",
   "tavernStageDirectorNote": "Đạo diễn đọc câu chuyện, để lại gợi ý cho lượt tiếp theo và đưa ra ba gợi ý trên hộp.",
-  "tavernStageTurnNone": "No turn to look at yet",
+  "tavernStageTurnNone": "Chưa có lượt để nhìn vào",
   "tavernStageTokensIn": "Lời nhắc",
-  "tavernStageCache": "Lượt truy cập bộ đệm",
+  "tavernStageCache": "Trúng bộ nhớ đệm",
   "tavernStageTokensOut": "trả lời",
   "tavernStageWorld": "Mục Lorebook ở lượt này",
   "tavernStageWorldNone": "Không có mục nào xuất hiện ở lượt này",
@@ -802,7 +802,7 @@
       }
     }
   },
-  "tavernDeletedCount": "{count, plural, =1{Deleted 1 message} other{Deleted {count} messages}}",
+  "tavernDeletedCount": "{count, plural, =1{Đã xóa 1 tin nhắn} other{Đã xóa {count} tin nhắn}}",
   "@tavernDeletedCount": {
     "placeholders": {
       "count": {
@@ -885,7 +885,7 @@
       }
     }
   },
-  "tavernSearchChatFound": "{count, plural, =1{1 found} other{{count} found, newest first}}",
+  "tavernSearchChatFound": "{count, plural, =1{1 được tìm thấy} other{{count} được tìm thấy, mới nhất đầu tiên}}",
   "@tavernSearchChatFound": {
     "placeholders": {
       "count": {
@@ -1135,7 +1135,7 @@
   "tavernStorageOther": "Hình nền, sách truyền thuyết, biểu thức chính quy và cài đặt",
   "tavernStorageNote": "Chỉ được lưu trữ trên thiết bị này—sao lưu quán rượu trước khi chuyển đổi điện thoại hoặc gỡ cài đặt.",
   "tavernDefaultPresetEmpty": "Nhập giá trị đặt trước trong Thư viện > Cài đặt sẵn để chọn cái khác.",
-  "tavernQuickRepliesAdded": "{count, plural, =1{Added 1 quick reply} other{Added {count} quick replies}}",
+  "tavernQuickRepliesAdded": "{count, plural, =1{Đã thêm 1 câu trả lời nhanh} other{Đã thêm {count} câu trả lời nhanh}}",
   "@tavernQuickRepliesAdded": {
     "placeholders": {
       "count": {
@@ -1163,7 +1163,7 @@
       }
     }
   },
-  "tavernImportedChatsTo": "{count, plural, =1{Imported 1 chat to “{name}”} other{Imported {count} chats to “{name}”}}",
+  "tavernImportedChatsTo": "{count, plural, =1{Đã nhập 1 cuộc trò chuyện vào “{name}”} other{Đã nhập cuộc trò chuyện {count} vào “{name}”}}",
   "@tavernImportedChatsTo": {
     "placeholders": {
       "count": {
@@ -1203,7 +1203,7 @@
   "tavernIslandOffline": "Giữ các trang đó ngoại tuyến",
   "tavernIslandOfflineSubtitle": "Chỉ có hình ảnh và phông chữ bên trong thẻ; không có gì được tải từ internet",
   "tavernSessionUsage": "Cách sử dụng cuộc trò chuyện này",
-  "tavernSessionUsageNote": "{count, plural, =1{1 reply on this branch} other{{count} replies on this branch}}, added up; replaced alternatives not counted",
+  "tavernSessionUsageNote": "{count, plural, =1{1 trả lời trên chi nhánh này} other{{count} trả lời trên nhánh này}}, added up; replaced alternatives not counted",
   "@tavernSessionUsageNote": {
     "placeholders": {
       "count": {
@@ -1228,7 +1228,7 @@
       }
     }
   },
-  "tavernSessionUsageUnpriced": "{count, plural, =1{1 reply used a model not on the price list and isn't in the cost} other{{count} replies used a model not on the price list and aren't in the cost}}",
+  "tavernSessionUsageUnpriced": "{count, plural, =1{1 câu trả lời sử dụng model không có trong bảng giá và không có trong giá thành} other{{count} phản hồi sử dụng mẫu không có trong bảng giá và không có trong giá thành}}",
   "@tavernSessionUsageUnpriced": {
     "placeholders": {
       "count": {
@@ -1398,8 +1398,8 @@
   },
   "tavernStThemeNote": "Với màu “ST”, dấu ngoặc kép và *hành động* sử dụng bảng màu của nó (tự động điều chỉnh nếu quá mờ).",
   "tavernStThemeImport": "Nhập chủ đề ST",
-  "tavernStThemeImportNote": "Lấy màu trích dẫn và in nghiêng cũng như CSS tùy chỉnh của nó từ tệp chủ đề được xuất từ SillyTavern.",
-  "tavernStThemeCss": "Sử dụng CSS tùy chỉnh của nó",
+  "tavernStThemeImportNote": "Lấy màu trích dẫn và in nghiêng cũng như CSS Tùy chỉnh của nó từ tệp chủ đề được xuất từ SillyTavern.",
+  "tavernStThemeCss": "Sử dụng CSS Tùy chỉnh của nó",
   "tavernStThemeCssSubtitle": "Áp dụng cho toàn bộ khung vẽ dưới màu “ST”. Tắt nếu bố cục bị hỏng—màu sắc vẫn giữ nguyên.",
   "tavernStThemeRemove": "Xóa",
   "tavernStThemeImported": "Hiện đang sử dụng màu sắc của chủ đề ST “{name}”",
@@ -1410,7 +1410,7 @@
       }
     }
   },
-  "tavernStThemeNoColors": "“{name}” không có dấu ngoặc kép hoặc màu in nghiêng hoặc CSS tùy chỉnh để sử dụng",
+  "tavernStThemeNoColors": "“{name}” không có dấu ngoặc kép hoặc màu in nghiêng hoặc CSS Tùy chỉnh để sử dụng",
   "@tavernStThemeNoColors": {
     "placeholders": {
       "name": {
@@ -1557,7 +1557,7 @@
   "tavernRegexTryDraft": "Hãy thử điền vào",
   "tavernRegexDepthAny": "bất kỳ",
   "tavernCanvas": "Canvas toàn trang (dùng thử)",
-  "tavernCardScriptsHint": "{count, plural, =1{1 card script needs Whole-page canvas} other{{count} card scripts need Whole-page canvas}}",
+  "tavernCardScriptsHint": "{count, plural, =1{Tập lệnh 1 thẻ cần canvas toàn trang} other{Tập lệnh thẻ {count} cần canvas toàn trang}}",
   "@tavernCardScriptsHint": {
     "placeholders": {
       "count": {
@@ -1947,7 +1947,7 @@
     }
   },
   "tavernModelName": "Tên mẫu",
-  "tavernNumberCustom": "tùy chỉnh",
+  "tavernNumberCustom": "Tùy chỉnh",
   "tavernNumberType": "Nhập một số",
   "tavernNumberRange": "Nhập một số từ {min} đến {max}",
   "@tavernNumberRange": {

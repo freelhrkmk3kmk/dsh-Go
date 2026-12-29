@@ -43,7 +43,7 @@
   "harmonyCredentialsClearAction": "Xóa phím",
   "harmonyCredentialsCleared": "Đã xóa. Nhập chúng hoặc đăng nhập lại.",
   "harmonyCredentialsClearFailed": "Không thể xóa. Hãy thử lại.",
-  "harmonyIconChangeFailed": "Không thể thay đổi nó. Biểu tượng trình khởi chạy không thể thay đổi theo chủ đề tùy chỉnh hoặc trong bản sao ứng dụng.",
+  "harmonyIconChangeFailed": "Không thể thay đổi nó. Biểu tượng trình khởi chạy không thể thay đổi theo chủ đề Tùy chỉnh hoặc trong bản sao ứng dụng.",
   "harmonyEngineUnclean": "Thoát ra không sạch sẽ",
   "harmonyFailureUnclean": "Động cơ không thoát ra sạch sẽ",
   "harmonyFailureUncleanHint": "Không rõ nguyên nhân—hệ thống có thể đã đóng ứng dụng, bạn có thể đã vuốt ứng dụng đó đi hoặc động cơ bị hỏng.",

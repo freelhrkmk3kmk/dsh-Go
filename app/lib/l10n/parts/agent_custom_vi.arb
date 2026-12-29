@@ -1,10 +1,10 @@
 {
-  "agentCustomTitle": "Đại lý tùy chỉnh",
+  "agentCustomTitle": "Đại lý Tùy chỉnh",
   "agentCustomIntro": "Bất kỳ tác nhân dòng lệnh nào nói ACP đều có thể được thêm vào. Nó chạy trên máy chủ này.",
-  "agentCustomEmpty": "Chưa có đại lý tùy chỉnh",
+  "agentCustomEmpty": "Chưa có đại lý Tùy chỉnh",
   "agentCustomAdd": "Thêm đại lý",
   "agentCustomAdding": "Đang thêm…",
-  "agentCustomLoadFailed": "Không thể tải đại lý tùy chỉnh",
+  "agentCustomLoadFailed": "Không thể tải đại lý Tùy chỉnh",
   "agentCustomPresets": "chung",
   "agentCustomCommand": "Lệnh",
   "agentCustomCommandHelper": "Chạy trên máy chủ. Cài đặt nó ở đó đầu tiên.",

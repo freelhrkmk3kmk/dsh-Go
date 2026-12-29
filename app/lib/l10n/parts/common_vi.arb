@@ -38,7 +38,7 @@
   "commonStorageFull": "Không đủ dung lượng lưu trữ",
   "commonConnectionFailed": "Không thể kết nối",
   "commonCopyLink": "Sao chép liên kết",
-  "commonOpenWith": "Open in another app",
+  "commonOpenWith": "Mở trong ứng dụng khác",
   "commonOpenInWeb": "Mở trong DSH Web",
   "commonUntitledChat": "Trò chuyện không có tiêu đề",
   "commonNewChat": "Trò chuyện mới",
@@ -73,6 +73,6 @@
   "commonReply": "trả lời",
   "commonUpdate": "cập nhật",
   "commonViewLogs": "Xem nhật ký",
-  "commonItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "commonItemCount": "{count, plural, =1{1 mặt hàng} other{{count} mục}}",
   "commonMonthDay": "{month, select, 1{Jan} 2{Feb} 3{Mar} 4{Apr} 5{May} 6{Jun} 7{Jul} 8{Aug} 9{Sep} 10{Oct} 11{Nov} 12{Dec} other{{month}}} {day}"
 }

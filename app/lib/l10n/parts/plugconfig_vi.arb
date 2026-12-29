@@ -9,7 +9,7 @@
   "pluginConfigResetAll": "Đặt lại tất cả về mặc định",
   "pluginConfigResetAllTitle": "Đặt lại tất cả về mặc định?",
   "pluginConfigReset": "Đặt lại",
-  "pluginConfigChanges": "{count, plural, =1{1 change} other{{count} changes}}",
+  "pluginConfigChanges": "{count, plural, =1{1 thay đổi} other{{count} thay đổi}}",
   "@pluginConfigChanges": {
     "placeholders": {
       "count": {

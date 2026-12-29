@@ -5,7 +5,7 @@
   "viewUiTimerReset": "Đặt lại",
   "viewUiTimerPaused": "Đã tạm dừng",
   "viewUiTimerDone": "Hết giờ rồi",
-  "viewUiTimerDays": "{count, plural, =1{day} other{days}}",
+  "viewUiTimerDays": "{count, plural, =1{ngày} other{ngày}}",
   "@viewUiTimerDays": {
     "placeholders": {
       "count": {
@@ -15,7 +15,7 @@
   },
   "viewUiTimerLeftTitle": "Đếm ngược",
   "viewUiTimerSinceTitle": "Kể từ khi",
-  "viewUiTimerLeft": "{days, plural, =1{1 day} other{{days} days}} {rest} left",
+  "viewUiTimerLeft": "{days, plural, =1{1 ngày} other{{days} ngày}} {rest} left",
   "@viewUiTimerLeft": {
     "placeholders": {
       "days": {
@@ -26,7 +26,7 @@
       }
     }
   },
-  "viewUiTimerSince": "{days, plural, =1{1 day} other{{days} days}} {rest} ago",
+  "viewUiTimerSince": "{days, plural, =1{1 ngày} other{{days} ngày}} {rest} ago",
   "@viewUiTimerSince": {
     "placeholders": {
       "days": {

@@ -7,7 +7,7 @@
   "plugslotsSurfaceComposerStrip": "Dòng trạng thái",
   "plugslotsSurfacePanel": "Tấm",
   "plugslotsNativeUi": "Giao diện người dùng gốc",
-  "plugslotsIssueCount": "{count, plural, =1{1 problem} other{{count} problems}}",
+  "plugslotsIssueCount": "{count, plural, =1{1 vấn đề} other{{count} vấn đề}}",
   "@plugslotsIssueCount": {
     "placeholders": {
       "count": {

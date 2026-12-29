@@ -19,7 +19,7 @@
   "agentMcpPending": "Đang kết nối",
   "agentMcpNeedsAuth": "Cần đăng nhập",
   "agentMcpDisabled": "Tắt",
-  "agentMcpTools": "{count, plural, =1{1 tool} other{{count} tools}}",
+  "agentMcpTools": "{count, plural, =1{1 công cụ} other{{count} công cụ}}",
   "agentScopeProject": "dự án",
   "agentScopeUser": "người dùng",
   "agentScopeLocal": "Địa phương",

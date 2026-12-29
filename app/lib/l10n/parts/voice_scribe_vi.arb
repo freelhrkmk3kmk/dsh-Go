@@ -14,7 +14,7 @@
   "voiceScribeKeySet": "Bộ chìa khóa",
   "voiceScribeNoKey": "Không có chìa khóa",
   "voiceScribeHotwords": "Từ nóng",
-  "voiceScribeHotwordRules": "{count, plural, =1{1 rule} other{{count} rules}}",
+  "voiceScribeHotwordRules": "{count, plural, =1{1 quy tắc} other{{count} quy tắc}}",
   "@voiceScribeHotwordRules": {
     "placeholders": {
       "count": {

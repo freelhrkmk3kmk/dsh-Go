@@ -97,7 +97,7 @@
   "skydiveLiveGrants": "Được lưu tự động cho phiên trực tiếp tiếp theo",
   "skydiveOwnAppHint": "Có thể đọc cuộc trò chuyện, thay đổi cài đặt và nhấn Dừng hoặc Xác nhận.",
   "skydiveSystemUi": "Quyền và bảo mật hệ thống",
-  "skydiveProtectedHint": "Cho phép các ứng dụng trong danh sách được bảo vệ tích hợp. Tổn thất tài chính là có thể. Khối tùy chỉnh vẫn được áp dụng.",
+  "skydiveProtectedHint": "Cho phép các ứng dụng trong danh sách được bảo vệ tích hợp. Tổn thất tài chính là có thể. Khối Tùy chỉnh vẫn được áp dụng.",
   "skydiveSecretsHint": "Chỉ cho phép nhập vào các trường nhạy cảm ở chế độ trợ năng trên màn hình chính.",
   "skydiveAccessDisconnected": "Khả năng truy cập đang bật. Dịch vụ chưa được kết nối.",
   "skydiveSettingsHint": "Cho phép truy cập vào Cài đặt. Lời nhắc cấp phép có một công tắc riêng.",

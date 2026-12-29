@@ -86,7 +86,7 @@
     }
   },
   "mcpImportEmpty": "Nó không chứa máy chủ MCP",
-  "mcpImportAction": "{count, plural, =0{Import} =1{Import 1} other{Import {count}}}",
+  "mcpImportAction": "{count, plural, =0{Nhập khẩu} =1{Nhập khẩu 1} other{Nhập {count}}}",
   "@mcpImportAction": {
     "placeholders": {
       "count": {
@@ -94,7 +94,7 @@
       }
     }
   },
-  "mcpImportDone": "{count, plural, =1{Imported 1 server} other{Imported {count} servers}}",
+  "mcpImportDone": "{count, plural, =1{Đã nhập 1 máy chủ} other{Đã nhập máy chủ {count}}}",
   "@mcpImportDone": {
     "placeholders": {
       "count": {

@@ -179,7 +179,7 @@
       }
     }
   },
-  "tavernPackDraftId": "Pack ID",
+  "tavernPackDraftId": "Mã gói",
   "tavernPackDraftRoots": "Đường dẫn trạng thái để bao gồm",
   "tavernPackDraftRootsHint": "ví dụ: /hp /mục; trống rỗng vì tất cả",
   "tavernPackInstallMade": "Cài đặt tại đây",

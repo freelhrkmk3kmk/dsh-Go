@@ -19,7 +19,7 @@
   "fileSharingBannerExitAndStart": "Thoát ra và khởi động động cơ",
   "fileSharingBannerExitOnly": "Thoát bảo trì",
   "fileSharingMountGuideTitle": "Cách mount thư mục DSH Go",
-  "fileSharingMountGuideBody": "Hệ thống của bạn không hiển thị bộ chọn DocumentsUI tích hợp sẵn (phổ biến trên một số ROM Android tùy chỉnh). Gắn thủ công bằng trình quản lý tệp SAF:\n\n1. Mở Trình quản lý MT hoặc Tệp Vật liệu\n2. Chọn \"Thêm bộ nhớ cục bộ\" / \"Khung truy cập bộ nhớ\" trong thanh bên\n3. Chọn không gian làm việc DSH Go hoặc mục nhập rootfs để cấp quyền truy cập\n\nLưu ý: thư mục này sẽ không xuất hiện qua USB (MTP). Việc tắt nút chuyển sẽ ngay lập tức thu hồi quyền truy cập đối với các dấu trang đã lưu.",
+  "fileSharingMountGuideBody": "Hệ thống của bạn không hiển thị bộ chọn DocumentsUI tích hợp sẵn (phổ biến trên một số ROM Android Tùy chỉnh). Gắn thủ công bằng trình quản lý tệp SAF:\n\n1. Mở Trình quản lý MT hoặc Tệp Vật liệu\n2. Chọn \"Thêm bộ nhớ cục bộ\" / \"Khung truy cập bộ nhớ\" trong thanh bên\n3. Chọn không gian làm việc DSH Go hoặc mục nhập rootfs để cấp quyền truy cập\n\nLưu ý: thư mục này sẽ không xuất hiện qua USB (MTP). Việc tắt nút chuyển sẽ ngay lập tức thu hồi quyền truy cập đối với các dấu trang đã lưu.",
   "fileSharingMountGuideEnableFirst": "Trước tiên hãy bật chia sẻ không gian làm việc hoặc chế độ bảo trì Ubuntu rootfs, sau đó gắn kết từ trình quản lý tệp của bạn.",
   "fileSharingFailureAction": "Bảo trì Rootfs",
   "fileSharingEngineLocked": "Chế độ bảo trì Rootfs (khóa khởi động)",

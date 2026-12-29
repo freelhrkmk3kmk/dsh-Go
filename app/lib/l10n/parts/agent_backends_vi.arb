@@ -123,7 +123,7 @@
       }
     }
   },
-  "agentProvidersCustom": "Điểm cuối tùy chỉnh",
+  "agentProvidersCustom": "Điểm cuối Tùy chỉnh",
   "agentProvidersCustomHint": "URL và khóa dành cho dịch vụ sử dụng OpenAI hoặc API Anthropic",
   "agentProvidersNote": "Thông tin đăng nhập và khóa vẫn ở trên máy chủ và áp dụng cho các cuộc trò chuyện mới",
   "agentProvidersViaAccount": "Tài khoản",
@@ -176,7 +176,7 @@
     }
   },
   "agentProviderFailed": "Không thể kết nối",
-  "agentEndpointsTitle": "Điểm cuối tùy chỉnh",
+  "agentEndpointsTitle": "Điểm cuối Tùy chỉnh",
   "agentEndpointsSaved": "Điểm cuối đã lưu",
   "agentEndpointsAdd": "Thêm điểm cuối",
   "agentEndpointsEdit": "Chỉnh sửa điểm cuối",
@@ -184,7 +184,7 @@
   "agentEndpointsNote": "Sau khi lưu, các mô hình của nó sẽ xuất hiện trong danh sách mô hình của cuộc trò chuyện mới",
   "agentEndpointName": "Tên",
   "agentEndpointProtocol": "loại API",
-  "agentEndpointModels": "Người mẫu",
+  "agentEndpointModels": "Mô hình",
   "agentEndpointModelsHint": "Tên mô hình từ tài liệu của nhà cung cấp; ngăn cách một số bằng dấu phẩy",
   "agentEndpointModelsMissing": "Nhập ít nhất một tên mẫu máy",
   "agentEndpointSaved": "Đã lưu {name}",
@@ -206,7 +206,7 @@
     }
   },
   "modelChannelsOneHint": "Các cuộc trò chuyện mới chạy trên tài khoản hoặc trên một kênh bên dưới",
-  "modelChannelsManyHint": "Một số kênh cùng một lúc; chọn người mẫu trong cuộc trò chuyện",
+  "modelChannelsManyHint": "Một số kênh cùng một lúc; chọn mô hình trong cuộc trò chuyện",
   "modelChannelsKeys": "kênh API",
   "modelChannelsAdd": "Thêm kênh",
   "modelChannelsAddHint": "Khóa của nhà cung cấp hoặc điểm cuối và khóa của riêng bạn",
@@ -333,7 +333,7 @@
   "agentScanRescanning": "Đang quét…",
   "agentScanCliGroup": "CLI và đường dẫn",
   "agentScanExecutablePath": "Đường dẫn thực thi",
-  "agentScanSourceOverride": "Đường dẫn tùy chỉnh",
+  "agentScanSourceOverride": "Đường dẫn Tùy chỉnh",
   "agentScanSourceEnv": "Môi trường",
   "agentScanSourceNative": "Cài đặt gốc",
   "agentScanOffPathTag": "Đường dẫn tắt",
@@ -348,7 +348,7 @@
   },
   "agentScanInstallComponent": "Cài đặt thành phần",
   "agentScanBrokenFallback": "Đã tìm thấy tệp nhị phân nhưng việc kiểm tra nó không thành công. Hãy thử quét lại hoặc đặt đường dẫn thực thi bên dưới.",
-  "agentScanCustomPath": "Đường dẫn CLI tùy chỉnh",
+  "agentScanCustomPath": "Đường dẫn CLI Tùy chỉnh",
   "agentScanAutoDetect": "Tự động phát hiện",
   "agentScanCustomPathHint": "Nhập đường dẫn đầy đủ đến tệp thực thi. Để trống để khôi phục tính năng tự động phát hiện.",
   "agentScanBrowseFile": "Duyệt qua",

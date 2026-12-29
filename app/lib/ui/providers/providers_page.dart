@@ -116,6 +116,7 @@ class ProvidersPage extends ConsumerWidget {
                 _push(context, const ProviderFormPage());
               }
             },
+            onAddFreePack: () => _addFreeProviders(context, ref, snapshot),
           ),
       ],
     );
@@ -335,13 +336,21 @@ class LoginCapsule extends StatelessWidget {
 }
 
 class _CustomCard extends StatelessWidget {
-  const _CustomCard({this.snapshot, this.cached, required this.onOpen, required this.onAdd, required this.readOnly});
+  const _CustomCard({
+    this.snapshot,
+    this.cached,
+    required this.onOpen,
+    required this.onAdd,
+    this.onAddFreePack,
+    required this.readOnly,
+  });
 
   final ProvidersSnapshot? snapshot;
   final CachedProviders? cached;
   final bool readOnly;
   final ValueChanged<String> onOpen;
   final VoidCallback onAdd;
+  final VoidCallback? onAddFreePack;
 
   @override
   Widget build(BuildContext context) {
@@ -360,6 +369,8 @@ class _CustomCard extends StatelessWidget {
             ),
         ];
     final writable = !readOnly && (live?.writable ?? false);
+    final hasKilo = providers.any((p) => p.id == 'kilo-free');
+    final hasPolli = providers.any((p) => p.id == 'pollinations-free');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -371,6 +382,15 @@ class _CustomCard extends StatelessWidget {
                 key: ValueKey(p.id),
                 index: i,
                 child: _ProviderRow(provider: p, onTap: readOnly ? null : () => onOpen(p.id)),
+              ),
+            if (writable && onAddFreePack != null && (!hasKilo || !hasPolli))
+              ListPageRow(
+                icon: AppIcons.add,
+                iconColor: DshColors.of(context).success,
+                title: 'Thêm sẵn 15 model FREE (Kilo + Pollinations)',
+                subtitle: '14 model Kilo Gateway + openai-fast (không cần API key)',
+                chevron: false,
+                onTap: onAddFreePack,
               ),
             ListPageRow(
               icon: AppIcons.add,
@@ -384,6 +404,71 @@ class _CustomCard extends StatelessWidget {
         ),
         if (live != null && !live.writable) FeatureNote(l10n.engineProvidersReadOnly),
       ],
+    );
+  }
+}
+
+Future<void> _addFreeProviders(
+  BuildContext context,
+  WidgetRef ref,
+  ProvidersSnapshot snapshot,
+) async {
+  final backend = ref.read(providerBackendProvider);
+  final existing = {for (final p in snapshot.providers) p.id};
+  final messenger = ScaffoldMessenger.maybeOf(context);
+  try {
+    if (!existing.contains('kilo-free')) {
+      const refName = 'DSH_KILO_FREE_KEY';
+      await backend.storeKey(refName, 'harness-keyless');
+      await backend.create(
+        const ProviderProfile(
+          route: 'kilo-free',
+          displayName: 'Kilo Gateway (Free · 14 model)',
+          api: ProviderApi.openaiCompletions,
+          baseUrl: 'https://api.kilo.ai/api/gateway',
+          apiKeyEnv: refName,
+          models: [
+            ProviderModelSpec(id: 'kilo-auto/free', name: 'Kilo Auto Free'),
+            ProviderModelSpec(id: 'openrouter/free', name: 'OpenRouter Free'),
+            ProviderModelSpec(id: 'nvidia/nemotron-3.5-super-vl:free', name: 'Nemotron 3.5 Super VL (Free)'),
+            ProviderModelSpec(id: 'nvidia/nemotron-3.5-lightning:free', name: 'Nemotron 3.5 Lightning (Free)'),
+            ProviderModelSpec(id: 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free', name: 'Nemotron 3 Nano Reasoning (Free)'),
+            ProviderModelSpec(id: 'prime-intellect/intellect-4:free', name: 'Intellect 4 (Free)'),
+            ProviderModelSpec(id: 'upstage/solar-mini-4-5-free', name: 'Solar Mini 4.5 (Free)'),
+            ProviderModelSpec(id: 'recursive/flint-v1.1:free', name: 'Flint v1.1 (Free)'),
+            ProviderModelSpec(id: '~recursive/flint-latest:free', name: 'Flint Latest (Free)'),
+            ProviderModelSpec(id: 'scaledown/toolcall:free', name: 'ScaleDown ToolCall (Free)'),
+            ProviderModelSpec(id: 'liquid/lfm-3-1.7b:free', name: 'Liquid LFM 3 1.7B (Free)'),
+            ProviderModelSpec(id: 'particle-ai/particle-1:free', name: 'Particle 1 (Free)'),
+            ProviderModelSpec(id: 'reflection/beam-contributor', name: 'Beam Contributor (Free)'),
+            ProviderModelSpec(id: 'stealth/glyph-cluster', name: 'Glyph Cluster (Free)'),
+          ],
+        ),
+      );
+    }
+    if (!existing.contains('pollinations-free')) {
+      const refName = 'DSH_POLLINATIONS_FREE_KEY';
+      await backend.storeKey(refName, 'free');
+      await backend.create(
+        const ProviderProfile(
+          route: 'pollinations-free',
+          displayName: 'Pollinations (Free)',
+          api: ProviderApi.openaiCompletions,
+          baseUrl: 'https://text.pollinations.ai/openai',
+          apiKeyEnv: refName,
+          models: [
+            ProviderModelSpec(id: 'openai-fast', name: 'OpenAI Fast (Free)'),
+          ],
+        ),
+      );
+    }
+    ref.invalidate(customProvidersProvider);
+    messenger?.showSnackBar(
+      const SnackBar(content: Text('Đã thêm sẵn 15 model FREE (Kilo + Pollinations)!')),
+    );
+  } catch (e) {
+    messenger?.showSnackBar(
+      SnackBar(content: Text('Không thêm được preset free: $e')),
     );
   }
 }

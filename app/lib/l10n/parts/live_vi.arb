@@ -3,7 +3,7 @@
   "liveWorking": "Đang làm việc",
   "liveJuggling": "Các chất phụ tại nơi làm việc",
   "liveSweeping": "Thu gọn bối cảnh",
-  "liveRunsCount": "{count, plural, =1{1 chat running} other{{count} chats running}}",
+  "liveRunsCount": "{count, plural, =1{1 cuộc trò chuyện đang diễn ra} other{{count} cuộc trò chuyện đang chạy}}",
   "liveChipThinking": "suy nghĩ",
   "liveChipWorking": "Đang làm việc",
   "liveChipJuggling": "Người trợ giúp",

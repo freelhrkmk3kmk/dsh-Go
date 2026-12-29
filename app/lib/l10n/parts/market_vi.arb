@@ -100,7 +100,7 @@
   },
   "marketVerificationUnavailableTitle": "Không thể xác minh phiên bản",
   "marketVerificationUnavailableBody": "npm không trả về thông tin toàn vẹn. Quá trình cài đặt chưa bắt đầu. Hãy kiểm tra kết nối của bạn và thử lại.",
-  "marketCombinedCount": "{count, plural, =1{1 plugin} other{{count} plugins}}",
+  "marketCombinedCount": "{count, plural, =1{1 plugin} other{{count} plugin}}",
   "@marketCombinedCount": {
     "placeholders": {
       "count": {

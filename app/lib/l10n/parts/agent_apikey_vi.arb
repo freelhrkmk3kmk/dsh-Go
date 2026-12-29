@@ -36,7 +36,7 @@
   "agentApiKeyRemoveBody": "Key lưu trên Host cũng bị xóa. Các cuộc trò chuyện đã mở sẽ không bị ảnh hưởng.",
   "agentApiKeyProvider": "nhà cung cấp",
   "agentApiKeyOfficial": "chính thức",
-  "agentApiKeyCustom": "tùy chỉnh",
+  "agentApiKeyCustom": "Tùy chỉnh",
   "agentApiKeyCustomClaudeHint": "Điểm cuối tương thích với con người",
   "agentApiKeyCustomCodexHint": "Điểm cuối nói API phản hồi OpenAI",
   "agentApiKeyUrlInvalid": "Sử dụng địa chỉ https:// không có thông tin xác thực, truy vấn hoặc khóa trong đó",

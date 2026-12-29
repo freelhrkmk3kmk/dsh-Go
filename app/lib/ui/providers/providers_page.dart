@@ -370,7 +370,6 @@ class _CustomCard extends StatelessWidget {
         ];
     final writable = !readOnly && (live?.writable ?? false);
     final hasKilo = providers.any((p) => p.id == 'kilo-free');
-    final hasPolli = providers.any((p) => p.id == 'pollinations-free');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -383,12 +382,12 @@ class _CustomCard extends StatelessWidget {
                 index: i,
                 child: _ProviderRow(provider: p, onTap: readOnly ? null : () => onOpen(p.id)),
               ),
-            if (writable && onAddFreePack != null && (!hasKilo || !hasPolli))
+            if (writable && onAddFreePack != null && !hasKilo)
               ListPageRow(
                 icon: AppIcons.add,
                 iconColor: DshColors.of(context).success,
-                title: 'Thêm sẵn 15 model FREE (Kilo + Pollinations)',
-                subtitle: '14 model Kilo Gateway + openai-fast (không cần API key)',
+                title: 'Thêm sẵn 14 model FREE (Kilo Gateway)',
+                subtitle: 'Không cần API key — dùng luôn như Yingli/AndroidHarness',
                 chevron: false,
                 onTap: onAddFreePack,
               ),
@@ -428,6 +427,7 @@ Future<void> _addFreeProviders(
           api: 'openai-completions',
           baseUrl: 'https://api.kilo.ai/api/gateway',
           apiKeyEnv: refName,
+          headers: {'Authorization': ''},
           models: [
             ProviderModelSpec(id: 'kilo-auto/free', name: 'Kilo Auto Free'),
             ProviderModelSpec(id: 'openrouter/free', name: 'OpenRouter Free'),
@@ -447,25 +447,9 @@ Future<void> _addFreeProviders(
         ),
       );
     }
-    if (!existing.contains('pollinations-free')) {
-      const refName = 'DSH_POLLINATIONS_FREE_KEY';
-      await backend.storeKey(refName, 'free');
-      await backend.create(
-        const ProviderProfile(
-          route: 'pollinations-free',
-          displayName: 'Pollinations (Free)',
-          api: 'openai-completions',
-          baseUrl: 'https://text.pollinations.ai/openai',
-          apiKeyEnv: refName,
-          models: [
-            ProviderModelSpec(id: 'openai-fast', name: 'OpenAI Fast (Free)'),
-          ],
-        ),
-      );
-    }
     ref.invalidate(customProvidersProvider);
     messenger?.showSnackBar(
-      const SnackBar(content: Text('Đã thêm sẵn 15 model FREE (Kilo + Pollinations)!')),
+      const SnackBar(content: Text('Đã thêm sẵn 14 model FREE (Kilo Gateway)!')),
     );
   } catch (e) {
     messenger?.showSnackBar(
